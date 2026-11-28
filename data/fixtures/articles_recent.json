@@ -2,6 +2,19 @@
   "schema_version": "0.2.0",
   "articles": [
     {
+      "id": "530b055473493d3df13aff2d",
+      "title": "Südpfälzer CDU-Abgeordneter Gebhart fordert Reformen gegen Schuldenlast und gezieltere E-Auto-Förderung",
+      "url": "https://www.pfalz-express.de/suedpfaelzer-cdu-abgeordneter-gebhart-fordert-reformen-gegen-schuldenlast-und-gezieltere-e-auto-foerderung/",
+      "published_at": "2026-11-28T16:32:49Z",
+      "source_id": "pfalz-express",
+      "language": "de",
+      "summary": "Südpfälzer CDU-Abgeordneter Gebhart fordert Reformen gegen Schuldenlast und gezieltere E-Auto-Förderung Südpfalz/Berlin – Der südpfälzische CDU-Bundestagsabgeordnete Dr. Thomas Gebhart drängt angesichts der hohen Neuverschuldung des Bundes auf grundlegende Reformen. Auch bei der staatlichen Förderung von Elektroautos sieht er dringenden Änderungsbedarf. In seinem aktuellen Newsletter äußert sich G",
+      "tags": [
+        "politik"
+      ],
+      "regions": []
+    },
+    {
       "id": "ebbae625d60dcce25e873864",
       "title": "Ladepreise: ADAC rügt hohe Aufpreise an Schnellladern",
       "url": "https://www.golem.de/news/ladepreise-adac-ruegt-hohe-aufpreise-an-schnellladern-2611-215782.html",
@@ -91,17 +104,6 @@
       "tags": [
         "industrie"
       ],
-      "regions": []
-    },
-    {
-      "id": "1186b82c1414cf63be6792c2",
-      "title": "Landesdirektion genehmigt Bau von Mega-Batteriespeicher in Mittelsachsen",
-      "url": "https://www.tagesschau.de/inland/regional/sachsen/news-energiewende-dunkelflaute-stromversorgung,batterie-speicher-bau-100.html",
-      "published_at": "2026-11-26T14:19:17Z",
-      "source_id": "tagesschau-sn",
-      "language": "de",
-      "summary": "Landesdirektion genehmigt Bau von Mega-Batteriespeicher in Mittelsachsen Energiespeicher sichern vor allem in Zeiten, in denen Dunkelflaute herrscht, die Versorgung. In Freiberg entsteht jetzt einer der größten Speicher Deutschlands.",
-      "tags": [],
       "regions": []
     },
     {
