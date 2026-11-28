@@ -1,8 +1,21 @@
 {
   "schema_version": "0.3.0",
   "month": "2026-11",
-  "article_count": 171,
+  "article_count": 172,
   "articles": [
+    {
+      "id": "530b055473493d3df13aff2d",
+      "title": "Südpfälzer CDU-Abgeordneter Gebhart fordert Reformen gegen Schuldenlast und gezieltere E-Auto-Förderung",
+      "url": "https://www.pfalz-express.de/suedpfaelzer-cdu-abgeordneter-gebhart-fordert-reformen-gegen-schuldenlast-und-gezieltere-e-auto-foerderung/",
+      "published_at": "2026-11-28T16:32:49Z",
+      "source_id": "pfalz-express",
+      "language": "de",
+      "summary": "Südpfälzer CDU-Abgeordneter Gebhart fordert Reformen gegen Schuldenlast und gezieltere E-Auto-Förderung Südpfalz/Berlin – Der südpfälzische CDU-Bundestagsabgeordnete Dr. Thomas Gebhart drängt angesichts der hohen Neuverschuldung des Bundes auf grundlegende Reformen. Auch bei der staatlichen Förderung von Elektroautos sieht er dringenden Änderungsbedarf. In seinem aktuellen Newsletter äußert sich G",
+      "tags": [
+        "politik"
+      ],
+      "regions": []
+    },
     {
       "id": "ebbae625d60dcce25e873864",
       "title": "Ladepreise: ADAC rügt hohe Aufpreise an Schnellladern",

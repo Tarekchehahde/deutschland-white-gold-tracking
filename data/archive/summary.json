@@ -1,8 +1,8 @@
 {
   "schema_version": "0.3.0",
-  "generated_at_utc": "2026-11-28T14:11:08Z",
+  "generated_at_utc": "2026-11-28T23:41:35Z",
   "archive_article_cap": 3500,
-  "total_in_archive": 1079,
+  "total_in_archive": 1080,
   "articles_per_month": {
     "2026-05": 100,
     "2026-06": 162,
@@ -10,9 +10,22 @@
     "2026-08": 125,
     "2026-09": 175,
     "2026-10": 176,
-    "2026-11": 171
+    "2026-11": 172
   },
   "recent_for_ui": [
+    {
+      "id": "530b055473493d3df13aff2d",
+      "title": "Südpfälzer CDU-Abgeordneter Gebhart fordert Reformen gegen Schuldenlast und gezieltere E-Auto-Förderung",
+      "url": "https://www.pfalz-express.de/suedpfaelzer-cdu-abgeordneter-gebhart-fordert-reformen-gegen-schuldenlast-und-gezieltere-e-auto-foerderung/",
+      "published_at": "2026-11-28T16:32:49Z",
+      "source_id": "pfalz-express",
+      "language": "de",
+      "summary": "Südpfälzer CDU-Abgeordneter Gebhart fordert Reformen gegen Schuldenlast und gezieltere E-Auto-Förderung Südpfalz/Berlin – Der südpfälzische CDU-Bundestagsabgeordnete Dr. Thomas Gebhart drängt angesichts der hohen Neuverschuldung des Bundes auf grundlegende Reformen. Auch bei der staatlichen Förderung von Elektroautos sieht er dringenden Änderungsbedarf. In seinem aktuellen Newsletter äußert sich G",
+      "tags": [
+        "politik"
+      ],
+      "regions": []
+    },
     {
       "id": "ebbae625d60dcce25e873864",
       "title": "Ladepreise: ADAC rügt hohe Aufpreise an Schnellladern",
@@ -4578,17 +4591,6 @@
       "tags": [
         "industrie"
       ],
-      "regions": []
-    },
-    {
-      "id": "f9479c2fd9e5bb27262dba47",
-      "title": "Elektro-SUV: Skoda Epiq macht den Umstieg leicht",
-      "url": "https://www.golem.de/news/elektro-suv-skoda-epiq-macht-den-umstieg-leicht-2609-213316.html",
-      "published_at": "2026-09-23T07:30:02Z",
-      "source_id": "golem-rss",
-      "language": "de",
-      "summary": "Elektro-SUV: Skoda Epiq macht den Umstieg leicht Mit dem Epiq rundet Skoda sein Angebot an Elektro-SUVs nach unten ab. Gegenüber dem ID.Polo kann er bei aller Familienähnlichkeit punkten. Ein Test von Franz W. Rother ( Elektroauto , Test )",
-      "tags": [],
       "regions": []
     }
   ]
