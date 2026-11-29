@@ -1,8 +1,8 @@
 {
   "schema_version": "0.2.0",
   "articles_per_day": {
-    "2026-11-26": 4,
-    "2026-11-27": 4,
+    "2026-11-26": 3,
+    "2026-11-27": 3,
     "2026-11-28": 3
   },
   "tag_counts": {
@@ -10,7 +10,7 @@
     "politik": 2
   },
   "by_source_category": {
-    "national": 10,
+    "national": 8,
     "regional": 1
   }
 }
