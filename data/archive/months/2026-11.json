@@ -1,8 +1,89 @@
 {
   "schema_version": "0.3.0",
   "month": "2026-11",
-  "article_count": 174,
+  "article_count": 181,
   "articles": [
+    {
+      "id": "2ea6af8aa89a286cc8d4fa2d",
+      "title": "GAC: Chinesischer Batteriehersteller zündet Handgranate unter E-Auto",
+      "url": "https://www.golem.de/news/gac-chinesischer-batteriehersteller-zuendet-handgranate-unter-e-auto-2611-215830.html",
+      "published_at": "2026-11-30T16:11:02Z",
+      "source_id": "golem-rss",
+      "language": "de",
+      "summary": "GAC: Chinesischer Batteriehersteller zündet Handgranate unter E-Auto In einer Reihe von Tests wollte der chinesische Hersteller GAC zeigen, wie robust seine Batterien sind. Am Ende wird eine Handgranate gezündet. ( Elektroauto , Akku )",
+      "tags": [],
+      "regions": []
+    },
+    {
+      "id": "0f200231c2983b2f80981218",
+      "title": "Lichtblick: Monopole verteuern öffentliche Elektroauto-Ladesäulen",
+      "url": "https://www.pv-magazine.de/2026/11/30/lichtblick-monopole-verteuern-oeffentliche-elektroauto-ladesaeulen/",
+      "published_at": "2026-11-30T13:43:33Z",
+      "source_id": "pv-magazine-de",
+      "language": "de",
+      "summary": "Lichtblick: Monopole verteuern öffentliche Elektroauto-Ladesäulen Der Energieanbieter hat in seinem aktuellen Ladesäulencheck Durchschnittspreise von 52 Cent je Kilowattstunde ermittelt, für Schnellladen sogar 61 Cent. Öffentliches Laden sei mitunter teuer als Tanken. Als Ursache sieht Lichtblick mangelnden Wettbewerb durch lokale Monopole.",
+      "tags": [],
+      "regions": []
+    },
+    {
+      "id": "9bf669d4082c2f7aa5dadf60",
+      "title": "Klimaschutz: Fantasieverbräuche von Plug-in-Hybriden länger zulässig",
+      "url": "https://www.golem.de/news/klimaschutz-fantasieverbraeuche-von-plug-in-hybriden-laenger-zulaessig-2611-215816.html",
+      "published_at": "2026-11-30T12:46:02Z",
+      "source_id": "golem-rss",
+      "language": "de",
+      "summary": "Klimaschutz: Fantasieverbräuche von Plug-in-Hybriden länger zulässig Die EU wollte die CO2-Emissionen von Plug-in-Hybriden dem realen Verbrauch anpassen. Doch die Autoindustrie rebellierte mit Erfolg. ( Plugin-Hybrid , Elektroauto )",
+      "tags": [
+        "umwelt"
+      ],
+      "regions": []
+    },
+    {
+      "id": "4211adf2128b161d91ef4dbe",
+      "title": "Spatenstich für 400-Megawatt-Batteriespeicher in Stadorf",
+      "url": "https://www.pv-magazine.de/2026/11/30/spatenstich-fuer-400-megawatt-batteriespeicher-in-stadorf/",
+      "published_at": "2026-11-30T12:20:00Z",
+      "source_id": "pv-magazine-de",
+      "language": "de",
+      "summary": "Spatenstich für 400-Megawatt-Batteriespeicher in Stadorf Elements Green feiert den ersten Baubeginn eines Projekts in Deutschland. Der Spatenstich folgt rund zwei Wochen nach dem Netzanschlussvertrag. Der Speicher mit 1600 Megawattstunden Kapazität soll 2028 in Betrieb gehen.",
+      "tags": [],
+      "regions": []
+    },
+    {
+      "id": "0e14899d44ed370c48dd6c71",
+      "title": "Suena Energy liefert Grünstrom-Benchmark für Photovoltaik+Speicher-Anlagen",
+      "url": "https://www.pv-magazine.de/2026/11/30/suena-energy-liefert-gruenstrom-benchmark-fuer-photovoltaikspeicher-anlagen/",
+      "published_at": "2026-11-30T11:32:13Z",
+      "source_id": "pv-magazine-de",
+      "language": "de",
+      "summary": "Suena Energy liefert Grünstrom-Benchmark für Photovoltaik+Speicher-Anlagen Das Hamburger Unternehmen hat reale Vermarktungserlöse seines kompletten Grünstrom-Portfolios ausgewertet, das Photovoltaik-Anlagen mit rund einem Gigawatt Leistung und Batteriespeicher mit 330 Megawatt umfasst. Zwischen Mai und Oktober 2026 gab es einen durchschnittlichen zusätzlichen Erlös von annualisiert 124.200 Euro je",
+      "tags": [
+        "industrie"
+      ],
+      "regions": []
+    },
+    {
+      "id": "e86d9b5eb6af7b590bb1136a",
+      "title": "Photovoltaik und Batteriespeicher in Co-Location: Der Retrofit-Boom lässt auf sich warten",
+      "url": "https://www.pv-magazine.de/2026/11/30/photovoltaik-und-batteriespeicher-in-co-location-der-retrofit-boom-laesst-auf-sich-warten/",
+      "published_at": "2026-11-30T09:20:00Z",
+      "source_id": "pv-magazine-de",
+      "language": "de",
+      "summary": "Photovoltaik und Batteriespeicher in Co-Location: Der Retrofit-Boom lässt auf sich warten Es gibt mehr als nur eine Analyse, die gute Gründe zum Nachrüsten von Photovoltaik-Großanlagen mit Batteriespeichern liefert. Theoretisch ist dies zumindest für Anlagen ab ungefähr Baujahr 2023 fast schon zwingend. Trotzdem gibt es keinen Run auf Retrofit-Speicher – jedenfalls noch nicht.",
+      "tags": [],
+      "regions": []
+    },
+    {
+      "id": "5d2e8d4302d8706b3f0e8c28",
+      "title": "Montag: Humanoider Roboter von Samsung, VW-Elektroautos bald als Stromspeicher",
+      "url": "https://www.heise.de/news/Montag-Humanoider-Roboter-von-Samsung-VW-Elektroautos-bald-als-Stromspeicher-11541956.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "published_at": "2026-11-30T05:15:00Z",
+      "source_id": "heise-news",
+      "language": "de",
+      "summary": "Montag: Humanoider Roboter von Samsung, VW-Elektroautos bald als Stromspeicher Samsungs Haushaltsroboter zur CES + VW-Wallbox für bidirektionales Laden + Kritik an der ePA + Nvidia-GPUs in China + Abfluss von Kreditkartendaten mit WebRTC",
+      "tags": [],
+      "regions": []
+    },
     {
       "id": "4ced2dcca197efa427616483",
       "title": "Energiewende: Denkfabrik fordert weniger Mehrwertsteuer auf Strom",
