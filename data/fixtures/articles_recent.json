@@ -2,16 +2,27 @@
   "schema_version": "0.2.0",
   "articles": [
     {
-      "id": "530b055473493d3df13aff2d",
-      "title": "Südpfälzer CDU-Abgeordneter Gebhart fordert Reformen gegen Schuldenlast und gezieltere E-Auto-Förderung",
-      "url": "https://www.pfalz-express.de/suedpfaelzer-cdu-abgeordneter-gebhart-fordert-reformen-gegen-schuldenlast-und-gezieltere-e-auto-foerderung/",
-      "published_at": "2026-11-28T16:32:49Z",
-      "source_id": "pfalz-express",
+      "id": "4ced2dcca197efa427616483",
+      "title": "Energiewende: Denkfabrik fordert weniger Mehrwertsteuer auf Strom",
+      "url": "https://www.volksfreund.de/nachrichten/wirtschaft/denkfabrik-fordert-weniger-mehrwertsteuer-auf-strom_aid-159210083",
+      "published_at": "2026-11-29T23:01:04Z",
+      "source_id": "volksfreund",
       "language": "de",
-      "summary": "Südpfälzer CDU-Abgeordneter Gebhart fordert Reformen gegen Schuldenlast und gezieltere E-Auto-Förderung Südpfalz/Berlin – Der südpfälzische CDU-Bundestagsabgeordnete Dr. Thomas Gebhart drängt angesichts der hohen Neuverschuldung des Bundes auf grundlegende Reformen. Auch bei der staatlichen Förderung von Elektroautos sieht er dringenden Änderungsbedarf. In seinem aktuellen Newsletter äußert sich G",
+      "summary": "Energiewende: Denkfabrik fordert weniger Mehrwertsteuer auf Strom Haushalte mit Wärmepumpe und Elektroauto spüren den Anstieg der Diesel- und Heizölpreise kaum. Doch eine Analyse der Denkfabrik Ember sieht einen Haken bei den Stromkosten.",
       "tags": [
-        "politik"
+        "industrie"
       ],
+      "regions": []
+    },
+    {
+      "id": "24bc76961c800a0198df2263",
+      "title": "E-Auto als Stromspeicher: VW-Tochter startet V2G-Angebot",
+      "url": "https://www.heise.de/news/E-Auto-als-Stromspeicher-VW-Tochter-startet-V2G-Angebot-11541776.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "published_at": "2026-11-29T16:56:00Z",
+      "source_id": "heise-news",
+      "language": "de",
+      "summary": "E-Auto als Stromspeicher: VW-Tochter startet V2G-Angebot Für knapp 2000 Euro verkauft Elli künftig eine DC-Wallbox für VW, Cupra und Škoda. Ein Ansteckbonus von bis zu 720 Euro im Jahr soll die Stromkosten senken.",
+      "tags": [],
       "regions": []
     },
     {
@@ -34,19 +45,6 @@
       "language": "de",
       "summary": "E-Barometer: VWs Anteil beim E-Auto-Umstieg mehr als halbiert Tesla führt jetzt das HUK-Ranking an. Auch Skoda und BMW verlieren Anteile, während Opel zulegt. ( Elektroauto , Tesla )",
       "tags": [],
-      "regions": []
-    },
-    {
-      "id": "7f2bae56fe98c2c326179ffa",
-      "title": "MENNEKES Erfahrungen: Was Tests und Kundenstimmen über die Wallboxen vom Erfinder des Typ-2-Steckers zeigen",
-      "url": "https://t3n.de/news/mennekes-erfahrungen-was-tests-und-kundenstimmen-ueber-die-wallboxen-vom-erfinder-des-typ-2-steckers-zeigen-1775248/",
-      "published_at": "2026-11-27T12:30:54Z",
-      "source_id": "t3n-news",
-      "language": "de",
-      "summary": "MENNEKES Erfahrungen: Was Tests und Kundenstimmen über die Wallboxen vom Erfinder des Typ-2-Steckers zeigen Viele Fahrerinnen und Fahrer von Elektroautos kennen den Namen MENNEKES vom Ladekabel: Der Typ-2-Stecker, seit 2014 europäischer Ladestandard, ist als MENNEKES Stecker bekannt geworden. Entwickelt hat ihn das Familienunternehmen aus Kirchhundem im Sauerland, das heute auch Wallboxen für das ",
-      "tags": [
-        "industrie"
-      ],
       "regions": []
     },
     {

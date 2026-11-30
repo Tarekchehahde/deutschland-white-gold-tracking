@@ -1,8 +1,8 @@
 {
   "schema_version": "0.3.0",
-  "generated_at_utc": "2026-11-29T14:14:04Z",
+  "generated_at_utc": "2026-11-30T00:18:48Z",
   "archive_article_cap": 3500,
-  "total_in_archive": 1080,
+  "total_in_archive": 1082,
   "articles_per_month": {
     "2026-05": 100,
     "2026-06": 162,
@@ -10,9 +10,33 @@
     "2026-08": 125,
     "2026-09": 175,
     "2026-10": 176,
-    "2026-11": 172
+    "2026-11": 174
   },
   "recent_for_ui": [
+    {
+      "id": "4ced2dcca197efa427616483",
+      "title": "Energiewende: Denkfabrik fordert weniger Mehrwertsteuer auf Strom",
+      "url": "https://www.volksfreund.de/nachrichten/wirtschaft/denkfabrik-fordert-weniger-mehrwertsteuer-auf-strom_aid-159210083",
+      "published_at": "2026-11-29T23:01:04Z",
+      "source_id": "volksfreund",
+      "language": "de",
+      "summary": "Energiewende: Denkfabrik fordert weniger Mehrwertsteuer auf Strom Haushalte mit Wärmepumpe und Elektroauto spüren den Anstieg der Diesel- und Heizölpreise kaum. Doch eine Analyse der Denkfabrik Ember sieht einen Haken bei den Stromkosten.",
+      "tags": [
+        "industrie"
+      ],
+      "regions": []
+    },
+    {
+      "id": "24bc76961c800a0198df2263",
+      "title": "E-Auto als Stromspeicher: VW-Tochter startet V2G-Angebot",
+      "url": "https://www.heise.de/news/E-Auto-als-Stromspeicher-VW-Tochter-startet-V2G-Angebot-11541776.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "published_at": "2026-11-29T16:56:00Z",
+      "source_id": "heise-news",
+      "language": "de",
+      "summary": "E-Auto als Stromspeicher: VW-Tochter startet V2G-Angebot Für knapp 2000 Euro verkauft Elli künftig eine DC-Wallbox für VW, Cupra und Škoda. Ein Ansteckbonus von bis zu 720 Euro im Jahr soll die Stromkosten senken.",
+      "tags": [],
+      "regions": []
+    },
     {
       "id": "530b055473493d3df13aff2d",
       "title": "Südpfälzer CDU-Abgeordneter Gebhart fordert Reformen gegen Schuldenlast und gezieltere E-Auto-Förderung",
@@ -4567,30 +4591,6 @@
       "language": "de",
       "summary": "Den FCA-Standard wird es nicht geben Flexible Netzanschlussvereinbarungen werden aktuell heiß diskutiert. Eon kam just zur Intersolar mit einer Vorlage für einen Standard-FCA bei seinen Verteilnetzbetreibern heraus und hat damit erst einmal für Empörung gesorgt. Mit dem Blueprint von Green Flexibility gibt es mittlerweile ein standardisiertes Alternativmodell. Doch es zeigt sich: Vieles spricht me",
       "tags": [],
-      "regions": []
-    },
-    {
-      "id": "24e7fdcf1272e887d2d860ac",
-      "title": "Nissan Pixo: Kleines Elektroauto für den Stadtverkehr",
-      "url": "https://www.heise.de/news/Nissan-Pixo-Kleines-Elektroauto-fuer-den-Stadtverkehr-11462898.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "published_at": "2026-09-23T09:25:00Z",
-      "source_id": "heise-news",
-      "language": "de",
-      "summary": "Nissan Pixo: Kleines Elektroauto für den Stadtverkehr Nissan stellt den Pixo vor, einen elektrischen Kleinstwagen, der sich auf Stadtnutzung konzentriert und rund 20.000 Euro kosten dürfte.",
-      "tags": [],
-      "regions": []
-    },
-    {
-      "id": "5b2b75d21af8d70d7ef50b5a",
-      "title": "Sponsored: Integrierte Energielösungen im Fokus auf der JA Roadshow 2026 „Journey Ahead“",
-      "url": "https://www.pv-magazine.de/2026/09/23/sponsored-integrierte-energieloesungen-im-fokus-auf-der-ja-roadshow-2026-journey-ahead/",
-      "published_at": "2026-09-23T09:00:00Z",
-      "source_id": "pv-magazine-de",
-      "language": "de",
-      "summary": "Sponsored: Integrierte Energielösungen im Fokus auf der JA Roadshow 2026 „Journey Ahead“ Da Energieunabhängigkeit in ganz Europa zunehmend an Bedeutung gewinnt, bringt die erste Roadshow von JA, die „Journey Ahead: JA Roadshow 2026“ das wachsende Portfolio des Unternehmens an Photovoltaik- und Energiespeicherlösungen direkt zu den Kunden. An den einzelnen Stationen will JA zeigen, wie die Technolo",
-      "tags": [
-        "industrie"
-      ],
       "regions": []
     }
   ]
