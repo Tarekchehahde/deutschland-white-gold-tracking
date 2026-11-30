@@ -1,8 +1,8 @@
 {
   "schema_version": "0.3.0",
-  "generated_at_utc": "2026-11-30T00:18:48Z",
+  "generated_at_utc": "2026-11-30T16:54:04Z",
   "archive_article_cap": 3500,
-  "total_in_archive": 1082,
+  "total_in_archive": 1089,
   "articles_per_month": {
     "2026-05": 100,
     "2026-06": 162,
@@ -10,9 +10,90 @@
     "2026-08": 125,
     "2026-09": 175,
     "2026-10": 176,
-    "2026-11": 174
+    "2026-11": 181
   },
   "recent_for_ui": [
+    {
+      "id": "2ea6af8aa89a286cc8d4fa2d",
+      "title": "GAC: Chinesischer Batteriehersteller zündet Handgranate unter E-Auto",
+      "url": "https://www.golem.de/news/gac-chinesischer-batteriehersteller-zuendet-handgranate-unter-e-auto-2611-215830.html",
+      "published_at": "2026-11-30T16:11:02Z",
+      "source_id": "golem-rss",
+      "language": "de",
+      "summary": "GAC: Chinesischer Batteriehersteller zündet Handgranate unter E-Auto In einer Reihe von Tests wollte der chinesische Hersteller GAC zeigen, wie robust seine Batterien sind. Am Ende wird eine Handgranate gezündet. ( Elektroauto , Akku )",
+      "tags": [],
+      "regions": []
+    },
+    {
+      "id": "0f200231c2983b2f80981218",
+      "title": "Lichtblick: Monopole verteuern öffentliche Elektroauto-Ladesäulen",
+      "url": "https://www.pv-magazine.de/2026/11/30/lichtblick-monopole-verteuern-oeffentliche-elektroauto-ladesaeulen/",
+      "published_at": "2026-11-30T13:43:33Z",
+      "source_id": "pv-magazine-de",
+      "language": "de",
+      "summary": "Lichtblick: Monopole verteuern öffentliche Elektroauto-Ladesäulen Der Energieanbieter hat in seinem aktuellen Ladesäulencheck Durchschnittspreise von 52 Cent je Kilowattstunde ermittelt, für Schnellladen sogar 61 Cent. Öffentliches Laden sei mitunter teuer als Tanken. Als Ursache sieht Lichtblick mangelnden Wettbewerb durch lokale Monopole.",
+      "tags": [],
+      "regions": []
+    },
+    {
+      "id": "9bf669d4082c2f7aa5dadf60",
+      "title": "Klimaschutz: Fantasieverbräuche von Plug-in-Hybriden länger zulässig",
+      "url": "https://www.golem.de/news/klimaschutz-fantasieverbraeuche-von-plug-in-hybriden-laenger-zulaessig-2611-215816.html",
+      "published_at": "2026-11-30T12:46:02Z",
+      "source_id": "golem-rss",
+      "language": "de",
+      "summary": "Klimaschutz: Fantasieverbräuche von Plug-in-Hybriden länger zulässig Die EU wollte die CO2-Emissionen von Plug-in-Hybriden dem realen Verbrauch anpassen. Doch die Autoindustrie rebellierte mit Erfolg. ( Plugin-Hybrid , Elektroauto )",
+      "tags": [
+        "umwelt"
+      ],
+      "regions": []
+    },
+    {
+      "id": "4211adf2128b161d91ef4dbe",
+      "title": "Spatenstich für 400-Megawatt-Batteriespeicher in Stadorf",
+      "url": "https://www.pv-magazine.de/2026/11/30/spatenstich-fuer-400-megawatt-batteriespeicher-in-stadorf/",
+      "published_at": "2026-11-30T12:20:00Z",
+      "source_id": "pv-magazine-de",
+      "language": "de",
+      "summary": "Spatenstich für 400-Megawatt-Batteriespeicher in Stadorf Elements Green feiert den ersten Baubeginn eines Projekts in Deutschland. Der Spatenstich folgt rund zwei Wochen nach dem Netzanschlussvertrag. Der Speicher mit 1600 Megawattstunden Kapazität soll 2028 in Betrieb gehen.",
+      "tags": [],
+      "regions": []
+    },
+    {
+      "id": "0e14899d44ed370c48dd6c71",
+      "title": "Suena Energy liefert Grünstrom-Benchmark für Photovoltaik+Speicher-Anlagen",
+      "url": "https://www.pv-magazine.de/2026/11/30/suena-energy-liefert-gruenstrom-benchmark-fuer-photovoltaikspeicher-anlagen/",
+      "published_at": "2026-11-30T11:32:13Z",
+      "source_id": "pv-magazine-de",
+      "language": "de",
+      "summary": "Suena Energy liefert Grünstrom-Benchmark für Photovoltaik+Speicher-Anlagen Das Hamburger Unternehmen hat reale Vermarktungserlöse seines kompletten Grünstrom-Portfolios ausgewertet, das Photovoltaik-Anlagen mit rund einem Gigawatt Leistung und Batteriespeicher mit 330 Megawatt umfasst. Zwischen Mai und Oktober 2026 gab es einen durchschnittlichen zusätzlichen Erlös von annualisiert 124.200 Euro je",
+      "tags": [
+        "industrie"
+      ],
+      "regions": []
+    },
+    {
+      "id": "e86d9b5eb6af7b590bb1136a",
+      "title": "Photovoltaik und Batteriespeicher in Co-Location: Der Retrofit-Boom lässt auf sich warten",
+      "url": "https://www.pv-magazine.de/2026/11/30/photovoltaik-und-batteriespeicher-in-co-location-der-retrofit-boom-laesst-auf-sich-warten/",
+      "published_at": "2026-11-30T09:20:00Z",
+      "source_id": "pv-magazine-de",
+      "language": "de",
+      "summary": "Photovoltaik und Batteriespeicher in Co-Location: Der Retrofit-Boom lässt auf sich warten Es gibt mehr als nur eine Analyse, die gute Gründe zum Nachrüsten von Photovoltaik-Großanlagen mit Batteriespeichern liefert. Theoretisch ist dies zumindest für Anlagen ab ungefähr Baujahr 2023 fast schon zwingend. Trotzdem gibt es keinen Run auf Retrofit-Speicher – jedenfalls noch nicht.",
+      "tags": [],
+      "regions": []
+    },
+    {
+      "id": "5d2e8d4302d8706b3f0e8c28",
+      "title": "Montag: Humanoider Roboter von Samsung, VW-Elektroautos bald als Stromspeicher",
+      "url": "https://www.heise.de/news/Montag-Humanoider-Roboter-von-Samsung-VW-Elektroautos-bald-als-Stromspeicher-11541956.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "published_at": "2026-11-30T05:15:00Z",
+      "source_id": "heise-news",
+      "language": "de",
+      "summary": "Montag: Humanoider Roboter von Samsung, VW-Elektroautos bald als Stromspeicher Samsungs Haushaltsroboter zur CES + VW-Wallbox für bidirektionales Laden + Kritik an der ePA + Nvidia-GPUs in China + Abfluss von Kreditkartendaten mit WebRTC",
+      "tags": [],
+      "regions": []
+    },
     {
       "id": "4ced2dcca197efa427616483",
       "title": "Energiewende: Denkfabrik fordert weniger Mehrwertsteuer auf Strom",
@@ -4511,85 +4592,6 @@
       "source_id": "golem-rss",
       "language": "de",
       "summary": "Bestellbutton: Autokäufer scheitert vor Gericht trotz falscher Beschriftung Ein Autokäufer hat mehr als ein Jahr später sein Geld zurückverlangt und sich dabei auf einen falsch beschrifteten Bestellbutton berufen - ohne Erfolg. ( Onlinehandel , Elektroauto )",
-      "tags": [],
-      "regions": []
-    },
-    {
-      "id": "554f4dc82f19609f37328678",
-      "title": "SUV: Bentley Torcal fährt mit 653 kW in die Elektro-Ära",
-      "url": "https://www.golem.de/news/suv-bentley-torcal-faehrt-mit-653-kw-in-die-elektro-aera-2609-213375.html",
-      "published_at": "2026-09-24T05:38:01Z",
-      "source_id": "golem-rss",
-      "language": "de",
-      "summary": "SUV: Bentley Torcal fährt mit 653 kW in die Elektro-Ära Der Bentley Torcal ist der erste Elektro-SUV der Marke. Er hat bis zu 653 kW (888 PS) und verfügt über einen 113-kWh-Akku. ( Elektroauto , OLED )",
-      "tags": [],
-      "regions": []
-    },
-    {
-      "id": "eba71b3faeb82bda3d3c19ac",
-      "title": "Elektro-Kleinstwagen: Twingo-Ableger Nissan Pixo vorgestellt",
-      "url": "https://www.golem.de/news/elektro-kleinstwagen-twingo-ableger-nissan-pixo-vorgestellt-2609-213367.html",
-      "published_at": "2026-09-23T15:17:02Z",
-      "source_id": "golem-rss",
-      "language": "de",
-      "summary": "Elektro-Kleinstwagen: Twingo-Ableger Nissan Pixo vorgestellt Der Nissan Pixo ist noch kleiner als der Micra und deutlich schwächer motorisiert. ( Elektroauto , Auto )",
-      "tags": [],
-      "regions": []
-    },
-    {
-      "id": "66d159f103e02cc1a3447aec",
-      "title": "CO2-Ausstieg der Bundesregierung: Ja zur Wärmepumpe, nein zum Verbrenner",
-      "url": "https://www.golem.de/news/co2-ausstieg-der-bundesregierung-ja-zur-waermepumpe-nein-zum-verbrenner-2609-213362.html",
-      "published_at": "2026-09-23T14:23:02Z",
-      "source_id": "golem-rss",
-      "language": "de",
-      "summary": "CO2-Ausstieg der Bundesregierung: Ja zur Wärmepumpe, nein zum Verbrenner Die Bundesregierung beschließt den Fahrplan zur Energiewende. Er wird auf der UN-Generalversammlung vorgestellt und hält Überraschungen bereit. ( Energiewende , Elektroauto )",
-      "tags": [
-        "politik"
-      ],
-      "regions": []
-    },
-    {
-      "id": "bd773773dd99394663a43e9b",
-      "title": "Ceer Motors: Saudi-Arabien zeigt futuristische Elektroautos mit 850 PS",
-      "url": "https://www.golem.de/news/ceer-motors-saudi-arabien-zeigt-futuristische-elektroautos-mit-850-ps-2609-213360.html",
-      "published_at": "2026-09-23T13:38:01Z",
-      "source_id": "golem-rss",
-      "language": "de",
-      "summary": "Ceer Motors: Saudi-Arabien zeigt futuristische Elektroautos mit 850 PS Zusammen mit BMW und Foxconn hat Saudi-Arabien eigene E-Autos entwickelt - inklusive Gebetszeiten-Benachrichtigung und Mekka-Kompass. ( Elektroauto , Foxconn )",
-      "tags": [],
-      "regions": []
-    },
-    {
-      "id": "d4caf4f42b42ea360ef1bad0",
-      "title": "Elektromobilität: Geely will E-Autos in vier Minuten laden",
-      "url": "https://www.golem.de/news/elektromobilitaet-geely-will-e-autos-in-vier-minuten-laden-2609-213359.html",
-      "published_at": "2026-09-23T13:14:02Z",
-      "source_id": "golem-rss",
-      "language": "de",
-      "summary": "Elektromobilität: Geely will E-Autos in vier Minuten laden Geely stellt Ladesäulen mit 2,2 Megawatt vor und übertrifft damit BYD. Als erstes Auto unterstützt der Galaxy E5 die Technik. ( BYD , Elektroauto )",
-      "tags": [],
-      "regions": []
-    },
-    {
-      "id": "42ee33dcc81c1656966feb4f",
-      "title": "Gericht weist Klage ab: Auto online bestellt: Kein Recht auf Widerruf",
-      "url": "https://www.faz.net/aktuell/rhein-main/frankfurt/auto-online-bestellt-gericht-verneint-recht-auf-widerruf-accg-201255496.html",
-      "published_at": "2026-09-23T10:51:52Z",
-      "source_id": "faz-aktuell",
-      "language": "de",
-      "summary": "Gericht weist Klage ab: Auto online bestellt: Kein Recht auf Widerruf Ein Mann kauft für mehr als 60.000 Euro online ein Elektroauto und will die Bestellung widerrufen. Das Oberlandesgericht Frankfurt weist seine Klage aber ab. Das sind die Gründe.",
-      "tags": [],
-      "regions": []
-    },
-    {
-      "id": "9e51c2540515fd6b2a5f5b8a",
-      "title": "Den FCA-Standard wird es nicht geben",
-      "url": "https://www.pv-magazine.de/2026/09/23/den-fca-standard-wird-es-nicht-geben/",
-      "published_at": "2026-09-23T10:03:00Z",
-      "source_id": "pv-magazine-de",
-      "language": "de",
-      "summary": "Den FCA-Standard wird es nicht geben Flexible Netzanschlussvereinbarungen werden aktuell heiß diskutiert. Eon kam just zur Intersolar mit einer Vorlage für einen Standard-FCA bei seinen Verteilnetzbetreibern heraus und hat damit erst einmal für Empörung gesorgt. Mit dem Blueprint von Green Flexibility gibt es mittlerweile ein standardisiertes Alternativmodell. Doch es zeigt sich: Vieles spricht me",
       "tags": [],
       "regions": []
     }
