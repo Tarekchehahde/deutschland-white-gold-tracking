@@ -2,6 +2,19 @@
   "schema_version": "0.2.0",
   "articles": [
     {
+      "id": "3c2c60d607b002a9c8ceed5e",
+      "title": "Solyco und Batteriespeicherhersteller SAJ geben Partnerschaft bekannt",
+      "url": "https://www.pv-magazine.de/2026/12/01/solyco-und-batteriespeicherhersteller-saj-geben-partnerschaft-bekannt/",
+      "published_at": "2026-12-01T08:17:00Z",
+      "source_id": "pv-magazine-de",
+      "language": "de",
+      "summary": "Solyco und Batteriespeicherhersteller SAJ geben Partnerschaft bekannt Die beiden Unternehmen gründen ein „Speicherkompetenzteam“ und wollen künftig bei Vertrieb und Service kooperieren. Die strategische Partnerschaft startet mit einem gemeinsamen Messestand auf der Sustainable Solutions.",
+      "tags": [
+        "industrie"
+      ],
+      "regions": []
+    },
+    {
       "id": "2ea6af8aa89a286cc8d4fa2d",
       "title": "GAC: Chinesischer Batteriehersteller zündet Handgranate unter E-Auto",
       "url": "https://www.golem.de/news/gac-chinesischer-batteriehersteller-zuendet-handgranate-unter-e-auto-2611-215830.html",
@@ -90,17 +103,6 @@
       "source_id": "heise-news",
       "language": "de",
       "summary": "E-Auto als Stromspeicher: VW-Tochter startet V2G-Angebot Für knapp 2000 Euro verkauft Elli künftig eine DC-Wallbox für VW, Cupra und Škoda. Ein Ansteckbonus von bis zu 720 Euro im Jahr soll die Stromkosten senken.",
-      "tags": [],
-      "regions": []
-    },
-    {
-      "id": "dd4d29814e6e65f77ddb0457",
-      "title": "Co-Location: Wer bis Ende 2026 handeln muss",
-      "url": "https://www.pv-magazine.de/2026/11/27/co-location-wer-bis-ende-2026-handeln-muss/",
-      "published_at": "2026-11-27T10:56:00Z",
-      "source_id": "pv-magazine-de",
-      "language": "de",
-      "summary": "Co-Location: Wer bis Ende 2026 handeln muss Der Vertrauensschutz bei der geplanten AgNes-Reform bei einer rechtzeitigen finalen Investitionsentscheidung ist nicht nur für Stand-alone-Großspeicher relevant, sondern auch für Photovoltaikanlagen mit und ohne Batteriespeicher. Rechtsanwältin Margarete von Oppen, Partnerin bei Orka, beantwortet Fragen von Teilnehmern des pv magazine Webinar+ vom 28. Se",
       "tags": [],
       "regions": []
     }

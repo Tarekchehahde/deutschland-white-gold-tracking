@@ -1,12 +1,12 @@
 {
   "schema_version": "0.2.0",
   "articles_per_day": {
-    "2026-11-27": 1,
     "2026-11-29": 1,
-    "2026-11-30": 7
+    "2026-11-30": 7,
+    "2026-12-01": 1
   },
   "tag_counts": {
-    "industrie": 1,
+    "industrie": 2,
     "umwelt": 1
   },
   "by_source_category": {

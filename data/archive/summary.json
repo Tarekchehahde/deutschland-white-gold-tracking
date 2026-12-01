@@ -1,8 +1,8 @@
 {
   "schema_version": "0.3.0",
-  "generated_at_utc": "2026-11-30T16:54:04Z",
+  "generated_at_utc": "2026-12-01T08:31:52Z",
   "archive_article_cap": 3500,
-  "total_in_archive": 1089,
+  "total_in_archive": 1090,
   "articles_per_month": {
     "2026-05": 100,
     "2026-06": 162,
@@ -10,9 +10,23 @@
     "2026-08": 125,
     "2026-09": 175,
     "2026-10": 176,
-    "2026-11": 181
+    "2026-11": 181,
+    "2026-12": 1
   },
   "recent_for_ui": [
+    {
+      "id": "3c2c60d607b002a9c8ceed5e",
+      "title": "Solyco und Batteriespeicherhersteller SAJ geben Partnerschaft bekannt",
+      "url": "https://www.pv-magazine.de/2026/12/01/solyco-und-batteriespeicherhersteller-saj-geben-partnerschaft-bekannt/",
+      "published_at": "2026-12-01T08:17:00Z",
+      "source_id": "pv-magazine-de",
+      "language": "de",
+      "summary": "Solyco und Batteriespeicherhersteller SAJ geben Partnerschaft bekannt Die beiden Unternehmen gründen ein „Speicherkompetenzteam“ und wollen künftig bei Vertrieb und Service kooperieren. Die strategische Partnerschaft startet mit einem gemeinsamen Messestand auf der Sustainable Solutions.",
+      "tags": [
+        "industrie"
+      ],
+      "regions": []
+    },
     {
       "id": "2ea6af8aa89a286cc8d4fa2d",
       "title": "GAC: Chinesischer Batteriehersteller zündet Handgranate unter E-Auto",
@@ -4581,17 +4595,6 @@
       "source_id": "heise-news",
       "language": "de",
       "summary": "Renault zeigt Designstudie R8-Gordini-Coupé als Elektroauto Renault zeigt eine neue Interpretation des legendären 8 Gordini als zweisitziges Elektro-Coupé mit 200 kW und Heckantrieb. In Serie geht er aber nicht.",
-      "tags": [],
-      "regions": []
-    },
-    {
-      "id": "33d9fd0edf7a26fb606b0d21",
-      "title": "Bestellbutton: Autokäufer scheitert vor Gericht trotz falscher Beschriftung",
-      "url": "https://www.golem.de/news/bestellbutton-autokaeufer-scheitert-vor-gericht-trotz-falscher-beschriftung-2609-213382.html",
-      "published_at": "2026-09-24T06:59:02Z",
-      "source_id": "golem-rss",
-      "language": "de",
-      "summary": "Bestellbutton: Autokäufer scheitert vor Gericht trotz falscher Beschriftung Ein Autokäufer hat mehr als ein Jahr später sein Geld zurückverlangt und sich dabei auf einen falsch beschrifteten Bestellbutton berufen - ohne Erfolg. ( Onlinehandel , Elektroauto )",
       "tags": [],
       "regions": []
     }
