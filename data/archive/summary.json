@@ -1,8 +1,8 @@
 {
   "schema_version": "0.3.0",
-  "generated_at_utc": "2026-12-01T08:31:52Z",
+  "generated_at_utc": "2026-12-01T23:51:33Z",
   "archive_article_cap": 3500,
-  "total_in_archive": 1090,
+  "total_in_archive": 1094,
   "articles_per_month": {
     "2026-05": 100,
     "2026-06": 162,
@@ -10,10 +10,67 @@
     "2026-08": 125,
     "2026-09": 175,
     "2026-10": 176,
-    "2026-11": 181,
-    "2026-12": 1
+    "2026-11": 180,
+    "2026-12": 6
   },
   "recent_for_ui": [
+    {
+      "id": "1ef2d539de4454ece0c10d37",
+      "title": "Batteriespeicher-Bereich von Varta Storage wird übernommen",
+      "url": "https://www.pv-magazine.de/2026/12/01/batteriespeicher-bereich-von-varta-storage-wird-uebernommen/",
+      "published_at": "2026-12-01T13:39:28Z",
+      "source_id": "pv-magazine-de",
+      "language": "de",
+      "summary": "Batteriespeicher-Bereich von Varta Storage wird übernommen Der Teilbereich ESS für private und gewerbliche stationäre Energiespeichersysteme wird von einem Konsortium des Technologieunternehmens Kontron und des Batteriespezialisten Banner übernommen. Der Standort Nördlingen wird zwar weitergeführt, ein Drittel der Beschäftigten aber gekündigt.",
+      "tags": [
+        "industrie"
+      ],
+      "regions": []
+    },
+    {
+      "id": "67300e3813b732fde9622ebe",
+      "title": "54 neue Netzanschlüsse im ersten Reifegradverfahren der Übertragungsnetzbetreiber vergeben – davon 35 für große Batteriespeicher und 12 für Rechenzentren",
+      "url": "https://www.pv-magazine.de/2026/12/01/54-neue-netzanschluesse-im-ersten-reifegradverfahren-der-uebertragungsnetzbetreiber-vergeben-35-fuer-grosse-batteriespeicher-und-12-fuer-rechenzentren/",
+      "published_at": "2026-12-01T12:22:33Z",
+      "source_id": "pv-magazine-de",
+      "language": "de",
+      "summary": "54 neue Netzanschlüsse im ersten Reifegradverfahren der Übertragungsnetzbetreiber vergeben – davon 35 für große Batteriespeicher und 12 für Rechenzentren Die Anschlussleistung der Batteriespeicher, die ein Netzanschlussangebot erhalten, liegt bei insgesamt 12,4 Gigawatt. Insgesamt erhielten die Übertragungsnetzbetreiber fast 350 Netzanschlussbegehren und fordern nun von der Politik erneut eine Kon",
+      "tags": [],
+      "regions": []
+    },
+    {
+      "id": "43079ee05ece148e85f63903",
+      "title": "Studie zu Verbrenner-Aus: Neue Fahrzeugklasse dämpft Hochlauf der E-Mobilität",
+      "url": "https://www.golem.de/news/studie-zu-verbrenner-aus-neue-fahrzeugklasse-daempft-hochlauf-der-e-mobilitaet-2612-215859.html",
+      "published_at": "2026-12-01T12:11:02Z",
+      "source_id": "golem-rss",
+      "language": "de",
+      "summary": "Studie zu Verbrenner-Aus: Neue Fahrzeugklasse dämpft Hochlauf der E-Mobilität Aus 100 Prozent Elektroautos ab 2035 könnten nur noch 70 Prozent werden. Doch es gibt viele Unwägbarkeiten bei den Berechnungen. ( Verbrennerverbot , Auto )",
+      "tags": [],
+      "regions": []
+    },
+    {
+      "id": "e8f15b45c7a203ad9d7ca17b",
+      "title": "Aus für Kölner Werk: Ford beendet Autoproduktion in Deutschland",
+      "url": "https://www.golem.de/news/aus-fuer-koelner-werk-ford-beendet-autoproduktion-in-deutschland-2612-215856.html",
+      "published_at": "2026-12-01T10:50:02Z",
+      "source_id": "golem-rss",
+      "language": "de",
+      "summary": "Aus für Kölner Werk: Ford beendet Autoproduktion in Deutschland Die Produktion von Elektroautos in Köln rentiert sich für Ford nicht. Dort soll jedoch das europäische Entwicklungszentrum bleiben. ( Ford , Technologie )",
+      "tags": [],
+      "regions": []
+    },
+    {
+      "id": "3ab4245e98f00ae20f34625c",
+      "title": "heise+ | Ladetarife für Elektroautos im Vergleich",
+      "url": "https://www.heise.de/news/Ladetarife-fuer-Elektroautos-im-Vergleich-7180518.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
+      "published_at": "2026-12-01T08:51:00Z",
+      "source_id": "heise-news",
+      "language": "de",
+      "summary": "heise+ | Ladetarife für Elektroautos im Vergleich Die Preise an Ladesäulen unterscheiden sich enorm. Wer per Roaming lädt, zahlt unter Umständen 40 Cent/kWh mehr. Einige Fußnoten sollten Sie deshalb kennen.",
+      "tags": [],
+      "regions": []
+    },
     {
       "id": "3c2c60d607b002a9c8ceed5e",
       "title": "Solyco und Batteriespeicherhersteller SAJ geben Partnerschaft bekannt",
@@ -2117,17 +2174,6 @@
       "source_id": "golem-rss",
       "language": "de",
       "summary": "Symbiotic Drive: Auch BMW stellt Selbstfahrassistenten vor Nach Mercedes-Benz bringt auch BMW einen neuen Fahrassistenten nach Deutschland. Symbiotic Drive soll auch in der Stadt abbiegen können. ( BMW , Elektroauto )",
-      "tags": [],
-      "regions": []
-    },
-    {
-      "id": "3ab4245e98f00ae20f34625c",
-      "title": "heise+ | Ladetarife für Elektroautos im Vergleich",
-      "url": "https://www.heise.de/news/Ladetarife-fuer-Elektroautos-im-Vergleich-7180518.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
-      "published_at": "2026-11-02T09:01:00Z",
-      "source_id": "heise-news",
-      "language": "de",
-      "summary": "heise+ | Ladetarife für Elektroautos im Vergleich Die Preise an Ladesäulen unterscheiden sich enorm. Wer mit Gleichstrom lädt, zahlt unter Umständen 40 Cent/kWh mehr. Einige Fußnoten sollten Sie deshalb kennen.",
       "tags": [],
       "regions": []
     },
@@ -4551,50 +4597,6 @@
       "source_id": "dw-wirtschaft",
       "language": "de",
       "summary": "Warum Batteriespeicher in Bulgarien boomen In Bulgarien wird viel privates Geld investiert, um Batteriespeicher für Solarstrom zu bauen. Inzwischen ist das Land Vorreiter in Südosteuropa.",
-      "tags": [],
-      "regions": []
-    },
-    {
-      "id": "f48fc2e1c47bfcf188888ab9",
-      "title": "Elektroautos überholen Verbrenner bei VW-Bestellungen in Deutschland",
-      "url": "https://www.heise.de/news/VW-verschiebt-Produktion-Weniger-Verbrenner-mehr-Elektroautos-in-Deutschland-11464498.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "published_at": "2026-09-24T13:39:00Z",
-      "source_id": "heise-news",
-      "language": "de",
-      "summary": "Elektroautos überholen Verbrenner bei VW-Bestellungen in Deutschland Volkswagen passt seine deutsche Produktion an: In Wolfsburg entfallen Sonderschichten für Verbrenner, Emden und Zwickau sollen mehr Elektroautos bauen.",
-      "tags": [],
-      "regions": []
-    },
-    {
-      "id": "048ddfd5b24c33d947a69129",
-      "title": "Wie ausgewechselt: Warum Afrikas Lieferfahrer und Taxis elektrisch fahren",
-      "url": "https://t3n.de/news/wie-ausgewechselt-warum-afrikas-lieferfahrer-und-taxis-elektrisch-fahren-1764505/",
-      "published_at": "2026-09-24T12:30:47Z",
-      "source_id": "t3n-news",
-      "language": "de",
-      "summary": "Wie ausgewechselt: Warum Afrikas Lieferfahrer und Taxis elektrisch fahren Ostafrika entwickelt sich zum Hotspot von Elektromobilität. Vor allem Motorräder mit Wechselakkus werden zu den Arbeitspferden für den Waren- und Personenverkehr. Clinton Landon hält mit seinem elektrischen Motorrad vor einem Schrank, der an eine Paketstation erinnert. Er öffnet eine Klappe an der Tankattrappe seines Motorra",
-      "tags": [],
-      "regions": []
-    },
-    {
-      "id": "ada15248038b8f43a07f6962",
-      "title": "Weniger Photovoltaik-Anlagen und Elektroautos in AfD-Hochburgen",
-      "url": "https://www.pv-magazine.de/2026/09/24/weniger-photovoltaik-anlagen-und-elektroautos-in-afd-hochburgen/",
-      "published_at": "2026-09-24T10:30:00Z",
-      "source_id": "pv-magazine-de",
-      "language": "de",
-      "summary": "Weniger Photovoltaik-Anlagen und Elektroautos in AfD-Hochburgen Eine Studie der Universität Freiburg zeigt, dass die Verbreitung von E-Autos und Photovoltaik-Anlagen mit steigenden Stimmenanteilen für die AfD in der Folgezeit langsamer verläuft. Je weiter rechts sich Befragte politisch einordnen, desto weniger sind sie im Durchschnitt bereit, E-Autos oder Photovoltaik-Anlagen anzuschaffen.",
-      "tags": [],
-      "regions": []
-    },
-    {
-      "id": "fc1c44254eec97932a1eab2b",
-      "title": "Renault zeigt Designstudie R8-Gordini-Coupé als Elektroauto",
-      "url": "https://www.heise.de/news/Renault-zeigt-Designstudie-R8-Gordini-Coupe-als-Elektroauto-11464098.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "published_at": "2026-09-24T10:14:00Z",
-      "source_id": "heise-news",
-      "language": "de",
-      "summary": "Renault zeigt Designstudie R8-Gordini-Coupé als Elektroauto Renault zeigt eine neue Interpretation des legendären 8 Gordini als zweisitziges Elektro-Coupé mit 200 kW und Heckantrieb. In Serie geht er aber nicht.",
       "tags": [],
       "regions": []
     }

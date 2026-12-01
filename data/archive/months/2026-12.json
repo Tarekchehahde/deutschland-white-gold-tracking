@@ -1,8 +1,65 @@
 {
   "schema_version": "0.3.0",
   "month": "2026-12",
-  "article_count": 1,
+  "article_count": 6,
   "articles": [
+    {
+      "id": "1ef2d539de4454ece0c10d37",
+      "title": "Batteriespeicher-Bereich von Varta Storage wird übernommen",
+      "url": "https://www.pv-magazine.de/2026/12/01/batteriespeicher-bereich-von-varta-storage-wird-uebernommen/",
+      "published_at": "2026-12-01T13:39:28Z",
+      "source_id": "pv-magazine-de",
+      "language": "de",
+      "summary": "Batteriespeicher-Bereich von Varta Storage wird übernommen Der Teilbereich ESS für private und gewerbliche stationäre Energiespeichersysteme wird von einem Konsortium des Technologieunternehmens Kontron und des Batteriespezialisten Banner übernommen. Der Standort Nördlingen wird zwar weitergeführt, ein Drittel der Beschäftigten aber gekündigt.",
+      "tags": [
+        "industrie"
+      ],
+      "regions": []
+    },
+    {
+      "id": "67300e3813b732fde9622ebe",
+      "title": "54 neue Netzanschlüsse im ersten Reifegradverfahren der Übertragungsnetzbetreiber vergeben – davon 35 für große Batteriespeicher und 12 für Rechenzentren",
+      "url": "https://www.pv-magazine.de/2026/12/01/54-neue-netzanschluesse-im-ersten-reifegradverfahren-der-uebertragungsnetzbetreiber-vergeben-35-fuer-grosse-batteriespeicher-und-12-fuer-rechenzentren/",
+      "published_at": "2026-12-01T12:22:33Z",
+      "source_id": "pv-magazine-de",
+      "language": "de",
+      "summary": "54 neue Netzanschlüsse im ersten Reifegradverfahren der Übertragungsnetzbetreiber vergeben – davon 35 für große Batteriespeicher und 12 für Rechenzentren Die Anschlussleistung der Batteriespeicher, die ein Netzanschlussangebot erhalten, liegt bei insgesamt 12,4 Gigawatt. Insgesamt erhielten die Übertragungsnetzbetreiber fast 350 Netzanschlussbegehren und fordern nun von der Politik erneut eine Kon",
+      "tags": [],
+      "regions": []
+    },
+    {
+      "id": "43079ee05ece148e85f63903",
+      "title": "Studie zu Verbrenner-Aus: Neue Fahrzeugklasse dämpft Hochlauf der E-Mobilität",
+      "url": "https://www.golem.de/news/studie-zu-verbrenner-aus-neue-fahrzeugklasse-daempft-hochlauf-der-e-mobilitaet-2612-215859.html",
+      "published_at": "2026-12-01T12:11:02Z",
+      "source_id": "golem-rss",
+      "language": "de",
+      "summary": "Studie zu Verbrenner-Aus: Neue Fahrzeugklasse dämpft Hochlauf der E-Mobilität Aus 100 Prozent Elektroautos ab 2035 könnten nur noch 70 Prozent werden. Doch es gibt viele Unwägbarkeiten bei den Berechnungen. ( Verbrennerverbot , Auto )",
+      "tags": [],
+      "regions": []
+    },
+    {
+      "id": "e8f15b45c7a203ad9d7ca17b",
+      "title": "Aus für Kölner Werk: Ford beendet Autoproduktion in Deutschland",
+      "url": "https://www.golem.de/news/aus-fuer-koelner-werk-ford-beendet-autoproduktion-in-deutschland-2612-215856.html",
+      "published_at": "2026-12-01T10:50:02Z",
+      "source_id": "golem-rss",
+      "language": "de",
+      "summary": "Aus für Kölner Werk: Ford beendet Autoproduktion in Deutschland Die Produktion von Elektroautos in Köln rentiert sich für Ford nicht. Dort soll jedoch das europäische Entwicklungszentrum bleiben. ( Ford , Technologie )",
+      "tags": [],
+      "regions": []
+    },
+    {
+      "id": "3ab4245e98f00ae20f34625c",
+      "title": "heise+ | Ladetarife für Elektroautos im Vergleich",
+      "url": "https://www.heise.de/news/Ladetarife-fuer-Elektroautos-im-Vergleich-7180518.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
+      "published_at": "2026-12-01T08:51:00Z",
+      "source_id": "heise-news",
+      "language": "de",
+      "summary": "heise+ | Ladetarife für Elektroautos im Vergleich Die Preise an Ladesäulen unterscheiden sich enorm. Wer per Roaming lädt, zahlt unter Umständen 40 Cent/kWh mehr. Einige Fußnoten sollten Sie deshalb kennen.",
+      "tags": [],
+      "regions": []
+    },
     {
       "id": "3c2c60d607b002a9c8ceed5e",
       "title": "Solyco und Batteriespeicherhersteller SAJ geben Partnerschaft bekannt",

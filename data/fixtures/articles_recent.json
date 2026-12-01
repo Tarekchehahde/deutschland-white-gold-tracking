@@ -2,6 +2,63 @@
   "schema_version": "0.2.0",
   "articles": [
     {
+      "id": "1ef2d539de4454ece0c10d37",
+      "title": "Batteriespeicher-Bereich von Varta Storage wird übernommen",
+      "url": "https://www.pv-magazine.de/2026/12/01/batteriespeicher-bereich-von-varta-storage-wird-uebernommen/",
+      "published_at": "2026-12-01T13:39:28Z",
+      "source_id": "pv-magazine-de",
+      "language": "de",
+      "summary": "Batteriespeicher-Bereich von Varta Storage wird übernommen Der Teilbereich ESS für private und gewerbliche stationäre Energiespeichersysteme wird von einem Konsortium des Technologieunternehmens Kontron und des Batteriespezialisten Banner übernommen. Der Standort Nördlingen wird zwar weitergeführt, ein Drittel der Beschäftigten aber gekündigt.",
+      "tags": [
+        "industrie"
+      ],
+      "regions": []
+    },
+    {
+      "id": "67300e3813b732fde9622ebe",
+      "title": "54 neue Netzanschlüsse im ersten Reifegradverfahren der Übertragungsnetzbetreiber vergeben – davon 35 für große Batteriespeicher und 12 für Rechenzentren",
+      "url": "https://www.pv-magazine.de/2026/12/01/54-neue-netzanschluesse-im-ersten-reifegradverfahren-der-uebertragungsnetzbetreiber-vergeben-35-fuer-grosse-batteriespeicher-und-12-fuer-rechenzentren/",
+      "published_at": "2026-12-01T12:22:33Z",
+      "source_id": "pv-magazine-de",
+      "language": "de",
+      "summary": "54 neue Netzanschlüsse im ersten Reifegradverfahren der Übertragungsnetzbetreiber vergeben – davon 35 für große Batteriespeicher und 12 für Rechenzentren Die Anschlussleistung der Batteriespeicher, die ein Netzanschlussangebot erhalten, liegt bei insgesamt 12,4 Gigawatt. Insgesamt erhielten die Übertragungsnetzbetreiber fast 350 Netzanschlussbegehren und fordern nun von der Politik erneut eine Kon",
+      "tags": [],
+      "regions": []
+    },
+    {
+      "id": "43079ee05ece148e85f63903",
+      "title": "Studie zu Verbrenner-Aus: Neue Fahrzeugklasse dämpft Hochlauf der E-Mobilität",
+      "url": "https://www.golem.de/news/studie-zu-verbrenner-aus-neue-fahrzeugklasse-daempft-hochlauf-der-e-mobilitaet-2612-215859.html",
+      "published_at": "2026-12-01T12:11:02Z",
+      "source_id": "golem-rss",
+      "language": "de",
+      "summary": "Studie zu Verbrenner-Aus: Neue Fahrzeugklasse dämpft Hochlauf der E-Mobilität Aus 100 Prozent Elektroautos ab 2035 könnten nur noch 70 Prozent werden. Doch es gibt viele Unwägbarkeiten bei den Berechnungen. ( Verbrennerverbot , Auto )",
+      "tags": [],
+      "regions": []
+    },
+    {
+      "id": "e8f15b45c7a203ad9d7ca17b",
+      "title": "Aus für Kölner Werk: Ford beendet Autoproduktion in Deutschland",
+      "url": "https://www.golem.de/news/aus-fuer-koelner-werk-ford-beendet-autoproduktion-in-deutschland-2612-215856.html",
+      "published_at": "2026-12-01T10:50:02Z",
+      "source_id": "golem-rss",
+      "language": "de",
+      "summary": "Aus für Kölner Werk: Ford beendet Autoproduktion in Deutschland Die Produktion von Elektroautos in Köln rentiert sich für Ford nicht. Dort soll jedoch das europäische Entwicklungszentrum bleiben. ( Ford , Technologie )",
+      "tags": [],
+      "regions": []
+    },
+    {
+      "id": "3ab4245e98f00ae20f34625c",
+      "title": "heise+ | Ladetarife für Elektroautos im Vergleich",
+      "url": "https://www.heise.de/news/Ladetarife-fuer-Elektroautos-im-Vergleich-7180518.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
+      "published_at": "2026-12-01T08:51:00Z",
+      "source_id": "heise-news",
+      "language": "de",
+      "summary": "heise+ | Ladetarife für Elektroautos im Vergleich Die Preise an Ladesäulen unterscheiden sich enorm. Wer per Roaming lädt, zahlt unter Umständen 40 Cent/kWh mehr. Einige Fußnoten sollten Sie deshalb kennen.",
+      "tags": [],
+      "regions": []
+    },
+    {
       "id": "3c2c60d607b002a9c8ceed5e",
       "title": "Solyco und Batteriespeicherhersteller SAJ geben Partnerschaft bekannt",
       "url": "https://www.pv-magazine.de/2026/12/01/solyco-und-batteriespeicherhersteller-saj-geben-partnerschaft-bekannt/",
@@ -12,98 +69,6 @@
       "tags": [
         "industrie"
       ],
-      "regions": []
-    },
-    {
-      "id": "2ea6af8aa89a286cc8d4fa2d",
-      "title": "GAC: Chinesischer Batteriehersteller zündet Handgranate unter E-Auto",
-      "url": "https://www.golem.de/news/gac-chinesischer-batteriehersteller-zuendet-handgranate-unter-e-auto-2611-215830.html",
-      "published_at": "2026-11-30T16:11:02Z",
-      "source_id": "golem-rss",
-      "language": "de",
-      "summary": "GAC: Chinesischer Batteriehersteller zündet Handgranate unter E-Auto In einer Reihe von Tests wollte der chinesische Hersteller GAC zeigen, wie robust seine Batterien sind. Am Ende wird eine Handgranate gezündet. ( Elektroauto , Akku )",
-      "tags": [],
-      "regions": []
-    },
-    {
-      "id": "0f200231c2983b2f80981218",
-      "title": "Lichtblick: Monopole verteuern öffentliche Elektroauto-Ladesäulen",
-      "url": "https://www.pv-magazine.de/2026/11/30/lichtblick-monopole-verteuern-oeffentliche-elektroauto-ladesaeulen/",
-      "published_at": "2026-11-30T13:43:33Z",
-      "source_id": "pv-magazine-de",
-      "language": "de",
-      "summary": "Lichtblick: Monopole verteuern öffentliche Elektroauto-Ladesäulen Der Energieanbieter hat in seinem aktuellen Ladesäulencheck Durchschnittspreise von 52 Cent je Kilowattstunde ermittelt, für Schnellladen sogar 61 Cent. Öffentliches Laden sei mitunter teuer als Tanken. Als Ursache sieht Lichtblick mangelnden Wettbewerb durch lokale Monopole.",
-      "tags": [],
-      "regions": []
-    },
-    {
-      "id": "9bf669d4082c2f7aa5dadf60",
-      "title": "Klimaschutz: Fantasieverbräuche von Plug-in-Hybriden länger zulässig",
-      "url": "https://www.golem.de/news/klimaschutz-fantasieverbraeuche-von-plug-in-hybriden-laenger-zulaessig-2611-215816.html",
-      "published_at": "2026-11-30T12:46:02Z",
-      "source_id": "golem-rss",
-      "language": "de",
-      "summary": "Klimaschutz: Fantasieverbräuche von Plug-in-Hybriden länger zulässig Die EU wollte die CO2-Emissionen von Plug-in-Hybriden dem realen Verbrauch anpassen. Doch die Autoindustrie rebellierte mit Erfolg. ( Plugin-Hybrid , Elektroauto )",
-      "tags": [
-        "umwelt"
-      ],
-      "regions": []
-    },
-    {
-      "id": "4211adf2128b161d91ef4dbe",
-      "title": "Spatenstich für 400-Megawatt-Batteriespeicher in Stadorf",
-      "url": "https://www.pv-magazine.de/2026/11/30/spatenstich-fuer-400-megawatt-batteriespeicher-in-stadorf/",
-      "published_at": "2026-11-30T12:20:00Z",
-      "source_id": "pv-magazine-de",
-      "language": "de",
-      "summary": "Spatenstich für 400-Megawatt-Batteriespeicher in Stadorf Elements Green feiert den ersten Baubeginn eines Projekts in Deutschland. Der Spatenstich folgt rund zwei Wochen nach dem Netzanschlussvertrag. Der Speicher mit 1600 Megawattstunden Kapazität soll 2028 in Betrieb gehen.",
-      "tags": [],
-      "regions": []
-    },
-    {
-      "id": "0e14899d44ed370c48dd6c71",
-      "title": "Suena Energy liefert Grünstrom-Benchmark für Photovoltaik+Speicher-Anlagen",
-      "url": "https://www.pv-magazine.de/2026/11/30/suena-energy-liefert-gruenstrom-benchmark-fuer-photovoltaikspeicher-anlagen/",
-      "published_at": "2026-11-30T11:32:13Z",
-      "source_id": "pv-magazine-de",
-      "language": "de",
-      "summary": "Suena Energy liefert Grünstrom-Benchmark für Photovoltaik+Speicher-Anlagen Das Hamburger Unternehmen hat reale Vermarktungserlöse seines kompletten Grünstrom-Portfolios ausgewertet, das Photovoltaik-Anlagen mit rund einem Gigawatt Leistung und Batteriespeicher mit 330 Megawatt umfasst. Zwischen Mai und Oktober 2026 gab es einen durchschnittlichen zusätzlichen Erlös von annualisiert 124.200 Euro je",
-      "tags": [
-        "industrie"
-      ],
-      "regions": []
-    },
-    {
-      "id": "e86d9b5eb6af7b590bb1136a",
-      "title": "Photovoltaik und Batteriespeicher in Co-Location: Der Retrofit-Boom lässt auf sich warten",
-      "url": "https://www.pv-magazine.de/2026/11/30/photovoltaik-und-batteriespeicher-in-co-location-der-retrofit-boom-laesst-auf-sich-warten/",
-      "published_at": "2026-11-30T09:20:00Z",
-      "source_id": "pv-magazine-de",
-      "language": "de",
-      "summary": "Photovoltaik und Batteriespeicher in Co-Location: Der Retrofit-Boom lässt auf sich warten Es gibt mehr als nur eine Analyse, die gute Gründe zum Nachrüsten von Photovoltaik-Großanlagen mit Batteriespeichern liefert. Theoretisch ist dies zumindest für Anlagen ab ungefähr Baujahr 2023 fast schon zwingend. Trotzdem gibt es keinen Run auf Retrofit-Speicher – jedenfalls noch nicht.",
-      "tags": [],
-      "regions": []
-    },
-    {
-      "id": "5d2e8d4302d8706b3f0e8c28",
-      "title": "Montag: Humanoider Roboter von Samsung, VW-Elektroautos bald als Stromspeicher",
-      "url": "https://www.heise.de/news/Montag-Humanoider-Roboter-von-Samsung-VW-Elektroautos-bald-als-Stromspeicher-11541956.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "published_at": "2026-11-30T05:15:00Z",
-      "source_id": "heise-news",
-      "language": "de",
-      "summary": "Montag: Humanoider Roboter von Samsung, VW-Elektroautos bald als Stromspeicher Samsungs Haushaltsroboter zur CES + VW-Wallbox für bidirektionales Laden + Kritik an der ePA + Nvidia-GPUs in China + Abfluss von Kreditkartendaten mit WebRTC",
-      "tags": [],
-      "regions": []
-    },
-    {
-      "id": "24bc76961c800a0198df2263",
-      "title": "E-Auto als Stromspeicher: VW-Tochter startet V2G-Angebot",
-      "url": "https://www.heise.de/news/E-Auto-als-Stromspeicher-VW-Tochter-startet-V2G-Angebot-11541776.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "published_at": "2026-11-29T16:56:00Z",
-      "source_id": "heise-news",
-      "language": "de",
-      "summary": "E-Auto als Stromspeicher: VW-Tochter startet V2G-Angebot Für knapp 2000 Euro verkauft Elli künftig eine DC-Wallbox für VW, Cupra und Škoda. Ein Ansteckbonus von bis zu 720 Euro im Jahr soll die Stromkosten senken.",
-      "tags": [],
       "regions": []
     }
   ]
