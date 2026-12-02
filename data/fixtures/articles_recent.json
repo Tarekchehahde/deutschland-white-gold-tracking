@@ -2,72 +2,119 @@
   "schema_version": "0.2.0",
   "articles": [
     {
-      "id": "1ef2d539de4454ece0c10d37",
-      "title": "Batteriespeicher-Bereich von Varta Storage wird übernommen",
-      "url": "https://www.pv-magazine.de/2026/12/01/batteriespeicher-bereich-von-varta-storage-wird-uebernommen/",
-      "published_at": "2026-12-01T13:39:28Z",
+      "id": "25226097bfc71f5346081f20",
+      "title": "Sigenergy optimiert Heim- und Balkonspeicher gemeinsam",
+      "url": "https://www.pv-magazine.de/2026/12/02/sigenergy-optimiert-heim-und-balkonspeicher-gemeinsam/",
+      "published_at": "2026-12-02T14:58:56Z",
       "source_id": "pv-magazine-de",
       "language": "de",
-      "summary": "Batteriespeicher-Bereich von Varta Storage wird übernommen Der Teilbereich ESS für private und gewerbliche stationäre Energiespeichersysteme wird von einem Konsortium des Technologieunternehmens Kontron und des Batteriespezialisten Banner übernommen. Der Standort Nördlingen wird zwar weitergeführt, ein Drittel der Beschäftigten aber gekündigt.",
+      "summary": "Sigenergy optimiert Heim- und Balkonspeicher gemeinsam Die integrierte Steuerung der beiden Batteriespeicher erfolgt über ein zentrales Energiemanagementsystem. Es soll Problem der gegenseitigen Ladung und Entladung lösen.",
+      "tags": [],
+      "regions": []
+    },
+    {
+      "id": "8c52e2b38de82c4e998f8e86",
+      "title": "Tesla versechsfacht Zulassungen in Frankreich knapp, E-Autos bei 47 Prozent",
+      "url": "https://www.heise.de/news/Tesla-versechsfacht-Zulassungen-in-Frankreich-knapp-E-Autos-bei-47-Prozent-11546015.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "published_at": "2026-12-02T13:46:00Z",
+      "source_id": "heise-news",
+      "language": "de",
+      "summary": "Tesla versechsfacht Zulassungen in Frankreich knapp, E-Autos bei 47 Prozent Das Tesla Model Y war im November das meistzugelassene Auto Frankreichs. Elektroautos überholten im Monatsvergleich erstmals die Hybride.",
+      "tags": [],
+      "regions": []
+    },
+    {
+      "id": "f81be4cbf22b7618bd19863e",
+      "title": "Finanzierungsrunde für Re-Twin Energy unter Führung von EnBW",
+      "url": "https://www.pv-magazine.de/2026/12/02/finanzierungsrunde-fuer-re-twin-energy-unter-fuehrung-von-enbw/",
+      "published_at": "2026-12-02T13:09:52Z",
+      "source_id": "pv-magazine-de",
+      "language": "de",
+      "summary": "Finanzierungsrunde für Re-Twin Energy unter Führung von EnBW Das auf KI-gestützte Wirtschaftlichkeitsprognosen für Batteriespeicher gestützte Unternehmen hat 4,5 Millionen Euro akquiriert. Damit will es sein Angebot – schnelle Erlösprognosen für in Planung oder in Betrieb befindliche Batteriespeicher durch digitale Zwillinge – ausbauen und in weiteren europäischen Märkten anbieten.",
       "tags": [
         "industrie"
       ],
       "regions": []
     },
     {
-      "id": "67300e3813b732fde9622ebe",
-      "title": "54 neue Netzanschlüsse im ersten Reifegradverfahren der Übertragungsnetzbetreiber vergeben – davon 35 für große Batteriespeicher und 12 für Rechenzentren",
-      "url": "https://www.pv-magazine.de/2026/12/01/54-neue-netzanschluesse-im-ersten-reifegradverfahren-der-uebertragungsnetzbetreiber-vergeben-35-fuer-grosse-batteriespeicher-und-12-fuer-rechenzentren/",
-      "published_at": "2026-12-01T12:22:33Z",
+      "id": "b89fc12b51a5d514f1c9bd2c",
+      "title": "Hamburg: Carsharing-Anbieter Miles tauscht E-Autos gegen Diesel und Benziner",
+      "url": "https://www.spiegel.de/mobilitaet/hamburg-carsharing-anbieter-miles-tauscht-e-autos-gegen-diesel-und-benziner-a-95ceeb70-e1f2-4d72-881f-fb04a1b6284d",
+      "published_at": "2026-12-02T12:55:00Z",
+      "source_id": "spiegel-schlagzeilen",
+      "language": "de",
+      "summary": "Hamburg: Carsharing-Anbieter Miles tauscht E-Autos gegen Diesel und Benziner Kaum Nachfrage und Bedenken beim Laden: In Hamburg sind Leih-Elektroautos offenbar so unbeliebt, dass ein Anbieter vorerst wieder auf Diesel und Benziner setzt.",
+      "tags": [],
+      "regions": []
+    },
+    {
+      "id": "9fc667074a97410adbb7198e",
+      "title": "Granulat mit geheimer Zutat: Fränkisches Startup hat neue Formel für Großspeicher – ohne Lithium",
+      "url": "https://t3n.de/news/granulat-startup-grossspeicher-lithium-1771808/",
+      "published_at": "2026-12-02T12:55:00Z",
+      "source_id": "t3n-news",
+      "language": "de",
+      "summary": "Granulat mit geheimer Zutat: Fränkisches Startup hat neue Formel für Großspeicher – ohne Lithium Das Startup CMBlu aus Alzenau will mit organischen Molekülen die Speicherlücke der Energiewende schließen. Mit der „Solid Flow“-Technik will es gegen die immer günstigeren Lithium-Batterien bestehen. Was dahinter steckt, soll ein Besuch im Werk klären. Um die entscheidende Innovation zu zeigen, muss Na",
+      "tags": [],
+      "regions": []
+    },
+    {
+      "id": "0bea6b6ab421dfbbfaaa2275",
+      "title": "Sponsored: Huawei bringt All-in-One-Batteriespeicher mit Siliziumkarbid-Leistungselektronik nach Europa",
+      "url": "https://www.pv-magazine.de/2026/12/02/sponsored-huawei-bringt-all-in-one-batteriespeicher-mit-siliziumkarbid-leistungselektronik-nach-europa/",
+      "published_at": "2026-12-02T10:30:00Z",
       "source_id": "pv-magazine-de",
       "language": "de",
-      "summary": "54 neue Netzanschlüsse im ersten Reifegradverfahren der Übertragungsnetzbetreiber vergeben – davon 35 für große Batteriespeicher und 12 für Rechenzentren Die Anschlussleistung der Batteriespeicher, die ein Netzanschlussangebot erhalten, liegt bei insgesamt 12,4 Gigawatt. Insgesamt erhielten die Übertragungsnetzbetreiber fast 350 Netzanschlussbegehren und fordern nun von der Politik erneut eine Kon",
+      "summary": "Sponsored: Huawei bringt All-in-One-Batteriespeicher mit Siliziumkarbid-Leistungselektronik nach Europa „Luterra S2“ heißt der neue All-in-One-Batteriespeicher von Huawei. Durch den Einsatz der effizienten Siliziumkarbid-Leistungselektronik erreicht der integrierte Wechselrichter einen Spitzenwirkungsgrad von über 99 Prozent und das System eine Round-Trip-Effizienz von 90 Prozent. Gleichzeitig red",
       "tags": [],
       "regions": []
     },
     {
-      "id": "43079ee05ece148e85f63903",
-      "title": "Studie zu Verbrenner-Aus: Neue Fahrzeugklasse dämpft Hochlauf der E-Mobilität",
-      "url": "https://www.golem.de/news/studie-zu-verbrenner-aus-neue-fahrzeugklasse-daempft-hochlauf-der-e-mobilitaet-2612-215859.html",
-      "published_at": "2026-12-01T12:11:02Z",
-      "source_id": "golem-rss",
+      "id": "b522a79146800cd3f3c931f7",
+      "title": "Lösung für VARTA-Standort Nördlingen gefunden",
+      "url": "https://www.swr.de/swraktuell/baden-wuerttemberg/ulm/loesung-fuer-varta-standort-noerdlingen-gefunden-100.html",
+      "published_at": "2026-12-02T10:20:45Z",
+      "source_id": "swr-aktuell-rss",
       "language": "de",
-      "summary": "Studie zu Verbrenner-Aus: Neue Fahrzeugklasse dämpft Hochlauf der E-Mobilität Aus 100 Prozent Elektroautos ab 2035 könnten nur noch 70 Prozent werden. Doch es gibt viele Unwägbarkeiten bei den Berechnungen. ( Verbrennerverbot , Auto )",
+      "summary": "Lösung für VARTA-Standort Nördlingen gefunden Ein Firmenverbund um die österreichische Kontron AG übernimmt den Bereich Energiespeicherlösungen der VARTA-Tochter \"VARTA Storage GmbH\". Nicht alle Beschäftigten werden übernommen.",
       "tags": [],
       "regions": []
     },
     {
-      "id": "e8f15b45c7a203ad9d7ca17b",
-      "title": "Aus für Kölner Werk: Ford beendet Autoproduktion in Deutschland",
-      "url": "https://www.golem.de/news/aus-fuer-koelner-werk-ford-beendet-autoproduktion-in-deutschland-2612-215856.html",
-      "published_at": "2026-12-01T10:50:02Z",
-      "source_id": "golem-rss",
-      "language": "de",
-      "summary": "Aus für Kölner Werk: Ford beendet Autoproduktion in Deutschland Die Produktion von Elektroautos in Köln rentiert sich für Ford nicht. Dort soll jedoch das europäische Entwicklungszentrum bleiben. ( Ford , Technologie )",
-      "tags": [],
-      "regions": []
-    },
-    {
-      "id": "3ab4245e98f00ae20f34625c",
-      "title": "heise+ | Ladetarife für Elektroautos im Vergleich",
-      "url": "https://www.heise.de/news/Ladetarife-fuer-Elektroautos-im-Vergleich-7180518.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
-      "published_at": "2026-12-01T08:51:00Z",
-      "source_id": "heise-news",
-      "language": "de",
-      "summary": "heise+ | Ladetarife für Elektroautos im Vergleich Die Preise an Ladesäulen unterscheiden sich enorm. Wer per Roaming lädt, zahlt unter Umständen 40 Cent/kWh mehr. Einige Fußnoten sollten Sie deshalb kennen.",
-      "tags": [],
-      "regions": []
-    },
-    {
-      "id": "3c2c60d607b002a9c8ceed5e",
-      "title": "Solyco und Batteriespeicherhersteller SAJ geben Partnerschaft bekannt",
-      "url": "https://www.pv-magazine.de/2026/12/01/solyco-und-batteriespeicherhersteller-saj-geben-partnerschaft-bekannt/",
-      "published_at": "2026-12-01T08:17:00Z",
+      "id": "482e371205ba8919ca1011a4",
+      "title": "Baywa re wird eigenständig und heißt künftig Neo re",
+      "url": "https://www.pv-magazine.de/2026/12/02/baywa-re-wird-eigenstaendig-und-heisst-kuenftig-neo-re/",
+      "published_at": "2026-12-02T09:01:51Z",
       "source_id": "pv-magazine-de",
       "language": "de",
-      "summary": "Solyco und Batteriespeicherhersteller SAJ geben Partnerschaft bekannt Die beiden Unternehmen gründen ein „Speicherkompetenzteam“ und wollen künftig bei Vertrieb und Service kooperieren. Die strategische Partnerschaft startet mit einem gemeinsamen Messestand auf der Sustainable Solutions.",
+      "summary": "Baywa re wird eigenständig und heißt künftig Neo re Die Namensänderung soll die Eigenständigkeit des Unternehmens im Rahmen der Umstrukturierung der Baywa AG kenntlich machen. Das Kerngeschäft bleibt die Entwicklung von Windkraft-, Photovoltaik- und Batteriespeicherprojekten. Für Kunden, Partner und Investoren ändert sich dem Unternehmen zufolge nichts.",
       "tags": [
         "industrie"
+      ],
+      "regions": []
+    },
+    {
+      "id": "4fbf0a9128ae2e82bb601113",
+      "title": "AgNes und Batteriespeicher – Wie lässt sich die Investitionsentscheidung nachweisen?",
+      "url": "https://www.pv-magazine.de/2026/12/02/agnes-und-batteriespeicher-wie-laesst-sich-die-investitionsentscheidung-nachweisen/",
+      "published_at": "2026-12-02T08:44:00Z",
+      "source_id": "pv-magazine-de",
+      "language": "de",
+      "summary": "AgNes und Batteriespeicher – Wie lässt sich die Investitionsentscheidung nachweisen? Nach dem AgNes-Entwurf hängt die Netzentgeltbefreiung für neue Batteriespeicher unter anderem davon ab, ob die endgültige Investitionsentscheidung rechtzeitig getroffen und nachgewiesen wird. Welche Form der Nachweis haben soll, bleibt offen. Eine sachverständige Stellungnahme eines Wirtschaftsprüfers kann helfen,",
+      "tags": [],
+      "regions": []
+    },
+    {
+      "id": "c9584f605027dd0413ae6a3a",
+      "title": "Exovolt und Emerald übernehmen 80 Prozent der Anteile von my-PV",
+      "url": "https://www.pv-magazine.de/2026/12/02/exovolt-und-emerald-uebernehmen-80-prozent-der-anteile-von-my-pv/",
+      "published_at": "2026-12-02T08:05:00Z",
+      "source_id": "pv-magazine-de",
+      "language": "de",
+      "summary": "Exovolt und Emerald übernehmen 80 Prozent der Anteile von my-PV Der Spezialist für Wärmesysteme mit Photovoltaik erhofft sich durch den Einstieg des indischen Batteriespeicher-Anbieters und der britischen Investmentgesellschaft eine Basis für die nächste Wachstumsphase. Der Standort in Österreich soll erhalten bleiben, die Unternehmensführung wechselt nicht. Es wird aber ein Beirat mit den neuen M",
+      "tags": [
+        "industrie",
+        "politik"
       ],
       "regions": []
     }
