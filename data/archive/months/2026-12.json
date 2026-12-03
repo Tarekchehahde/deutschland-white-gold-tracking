@@ -1,8 +1,43 @@
 {
   "schema_version": "0.3.0",
   "month": "2026-12",
-  "article_count": 16,
+  "article_count": 19,
   "articles": [
+    {
+      "id": "e538cb9e3dd3cd6087bccf35",
+      "title": "Warum Univercell nicht nach MV ging: Karls-Chef Robert Dahl erklärt die Entscheidung für den Raum Kiel",
+      "url": "https://www.rnd.de/wirtschaft/warum-univercell-nicht-nach-mv-ging-karls-chef-robert-dahl-erklaert-die-entscheidung-fuer-den-raum-CWDXAFLZ7BDDTN7N3Z3ONDKWE4.html",
+      "published_at": "2026-12-02T19:03:11Z",
+      "source_id": "rnd-wirtschaft",
+      "language": "de",
+      "summary": "Warum Univercell nicht nach MV ging: Karls-Chef Robert Dahl erklärt die Entscheidung für den Raum Kiel Karls-Chef Robert Dahl hat vor sechs Jahren in das Start-up Univercell in Schleswig-Holstein investiert. Aus einer kleinen Testproduktion ist ein international agierender Batteriezellen-Hersteller geworden. Was Dahl damals überzeugte und warum es mit einem Standort in MV nicht klappte.",
+      "tags": [],
+      "regions": []
+    },
+    {
+      "id": "7b5f80fe09b91fcf14249b20",
+      "title": "Rolle rückwärts: Miles ersetzt in Hamburg E-Autos durch Verbrenner",
+      "url": "https://www.golem.de/news/rolle-rueckwaerts-miles-ersetzt-in-hamburg-e-autos-durch-verbrenner-2612-215941.html",
+      "published_at": "2026-12-02T18:18:02Z",
+      "source_id": "golem-rss",
+      "language": "de",
+      "summary": "Rolle rückwärts: Miles ersetzt in Hamburg E-Autos durch Verbrenner Kaum Nachfrage und Unsicherheit beim Laden: Miles will seine letzten rund 100 Elektroautos in Hamburg vorerst durch Benziner und Diesel ersetzen. ( Mobilität , Auto )",
+      "tags": [],
+      "regions": []
+    },
+    {
+      "id": "8dd083408766bafaac2269ed",
+      "title": "Nach Ford-Aus in Köln: Welche deutsche Autofabrik trifft es als Nächstes?",
+      "url": "https://www.golem.de/news/nach-ford-aus-in-koeln-welche-deutsche-autofabrik-trifft-es-als-naechstes-2612-215925.html",
+      "published_at": "2026-12-02T15:33:01Z",
+      "source_id": "golem-rss",
+      "language": "de",
+      "summary": "Nach Ford-Aus in Köln: Welche deutsche Autofabrik trifft es als Nächstes? Nach fast 100 Jahren will Ford die Autoproduktion in Köln beenden. Das liegt an Ford selbst, ist aber eine Warnung für den Standort Deutschland. Eine Analyse von Friedhelm Greis ( Auto , Elektroauto )",
+      "tags": [
+        "industrie"
+      ],
+      "regions": []
+    },
     {
       "id": "25226097bfc71f5346081f20",
       "title": "Sigenergy optimiert Heim- und Balkonspeicher gemeinsam",
@@ -10,7 +45,7 @@
       "published_at": "2026-12-02T14:58:56Z",
       "source_id": "pv-magazine-de",
       "language": "de",
-      "summary": "Sigenergy optimiert Heim- und Balkonspeicher gemeinsam Die integrierte Steuerung der beiden Batteriespeicher erfolgt über ein zentrales Energiemanagementsystem. Es soll Problem der gegenseitigen Ladung und Entladung lösen.",
+      "summary": "Sigenergy optimiert Heim- und Balkonspeicher gemeinsam Die integrierte Steuerung der beiden Batteriespeicher erfolgt über ein zentrales Energiemanagementsystem. Es soll das Problem der gegenseitigen Ladung und Entladung lösen.",
       "tags": [],
       "regions": []
     },

@@ -1,8 +1,8 @@
 {
   "schema_version": "0.3.0",
-  "generated_at_utc": "2026-12-02T15:07:35Z",
+  "generated_at_utc": "2026-12-03T05:00:03Z",
   "archive_article_cap": 3500,
-  "total_in_archive": 1104,
+  "total_in_archive": 1107,
   "articles_per_month": {
     "2026-05": 100,
     "2026-06": 162,
@@ -11,9 +11,44 @@
     "2026-09": 175,
     "2026-10": 176,
     "2026-11": 180,
-    "2026-12": 16
+    "2026-12": 19
   },
   "recent_for_ui": [
+    {
+      "id": "e538cb9e3dd3cd6087bccf35",
+      "title": "Warum Univercell nicht nach MV ging: Karls-Chef Robert Dahl erklärt die Entscheidung für den Raum Kiel",
+      "url": "https://www.rnd.de/wirtschaft/warum-univercell-nicht-nach-mv-ging-karls-chef-robert-dahl-erklaert-die-entscheidung-fuer-den-raum-CWDXAFLZ7BDDTN7N3Z3ONDKWE4.html",
+      "published_at": "2026-12-02T19:03:11Z",
+      "source_id": "rnd-wirtschaft",
+      "language": "de",
+      "summary": "Warum Univercell nicht nach MV ging: Karls-Chef Robert Dahl erklärt die Entscheidung für den Raum Kiel Karls-Chef Robert Dahl hat vor sechs Jahren in das Start-up Univercell in Schleswig-Holstein investiert. Aus einer kleinen Testproduktion ist ein international agierender Batteriezellen-Hersteller geworden. Was Dahl damals überzeugte und warum es mit einem Standort in MV nicht klappte.",
+      "tags": [],
+      "regions": []
+    },
+    {
+      "id": "7b5f80fe09b91fcf14249b20",
+      "title": "Rolle rückwärts: Miles ersetzt in Hamburg E-Autos durch Verbrenner",
+      "url": "https://www.golem.de/news/rolle-rueckwaerts-miles-ersetzt-in-hamburg-e-autos-durch-verbrenner-2612-215941.html",
+      "published_at": "2026-12-02T18:18:02Z",
+      "source_id": "golem-rss",
+      "language": "de",
+      "summary": "Rolle rückwärts: Miles ersetzt in Hamburg E-Autos durch Verbrenner Kaum Nachfrage und Unsicherheit beim Laden: Miles will seine letzten rund 100 Elektroautos in Hamburg vorerst durch Benziner und Diesel ersetzen. ( Mobilität , Auto )",
+      "tags": [],
+      "regions": []
+    },
+    {
+      "id": "8dd083408766bafaac2269ed",
+      "title": "Nach Ford-Aus in Köln: Welche deutsche Autofabrik trifft es als Nächstes?",
+      "url": "https://www.golem.de/news/nach-ford-aus-in-koeln-welche-deutsche-autofabrik-trifft-es-als-naechstes-2612-215925.html",
+      "published_at": "2026-12-02T15:33:01Z",
+      "source_id": "golem-rss",
+      "language": "de",
+      "summary": "Nach Ford-Aus in Köln: Welche deutsche Autofabrik trifft es als Nächstes? Nach fast 100 Jahren will Ford die Autoproduktion in Köln beenden. Das liegt an Ford selbst, ist aber eine Warnung für den Standort Deutschland. Eine Analyse von Friedhelm Greis ( Auto , Elektroauto )",
+      "tags": [
+        "industrie"
+      ],
+      "regions": []
+    },
     {
       "id": "25226097bfc71f5346081f20",
       "title": "Sigenergy optimiert Heim- und Balkonspeicher gemeinsam",
@@ -21,7 +56,7 @@
       "published_at": "2026-12-02T14:58:56Z",
       "source_id": "pv-magazine-de",
       "language": "de",
-      "summary": "Sigenergy optimiert Heim- und Balkonspeicher gemeinsam Die integrierte Steuerung der beiden Batteriespeicher erfolgt über ein zentrales Energiemanagementsystem. Es soll Problem der gegenseitigen Ladung und Entladung lösen.",
+      "summary": "Sigenergy optimiert Heim- und Balkonspeicher gemeinsam Die integrierte Steuerung der beiden Batteriespeicher erfolgt über ein zentrales Energiemanagementsystem. Es soll das Problem der gegenseitigen Ladung und Entladung lösen.",
       "tags": [],
       "regions": []
     },
@@ -4566,43 +4601,6 @@
       "language": "de",
       "summary": "Premiere im Oktober: VW ID.Tiguan löst ID.4 und ID.5 ab VW kehrt mit einem weiteren Elektroauto zu den etablierten Modellnamen zurück. Den ID.5 scheint es künftig jedoch nicht mehr zu geben. ( Elektroauto , Auto )",
       "tags": [],
-      "regions": []
-    },
-    {
-      "id": "22b849d569fd3ab9b4fc8752",
-      "title": "heise+ | Erste Proberunde im VW ID. Tiguan, dem Nachfolger von VW ID.4 und ID.5",
-      "url": "https://www.heise.de/news/Erste-Proberunde-im-VW-ID-Tiguan-dem-Nachfolger-von-VW-ID-4-und-ID-5-11467955.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
-      "published_at": "2026-09-28T11:57:00Z",
-      "source_id": "heise-news",
-      "language": "de",
-      "summary": "heise+ | Erste Proberunde im VW ID. Tiguan, dem Nachfolger von VW ID.4 und ID.5 Volkswagen ersetzt Anfang 2027 seine Elektroauto-Modelle VW ID.4 und ID.5 durch den VW ID. Tiguan. Das Elektro-SUV basiert weiterhin auf der MEB-Plattform.",
-      "tags": [
-        "exploration"
-      ],
-      "regions": []
-    },
-    {
-      "id": "166f3fbdd37392f8eaa788a8",
-      "title": "Video: Wie Großbatteriespeicher private Investition in PV-Akkus beeinflussen",
-      "url": "https://www.heise.de/news/Video-Grossbatteriespeicher-nuetzlich-nicht-das-Ende-dynamischer-Stromtarife-11467997.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "published_at": "2026-09-28T11:00:00Z",
-      "source_id": "heise-news",
-      "language": "de",
-      "summary": "Video: Wie Großbatteriespeicher private Investition in PV-Akkus beeinflussen Großbatteriespeicher übertreffen sich mit Rekordmeldungen. Werden dynamische Stromtarife und private Arbitrage-Stromspeicher dadurch unrentabel?",
-      "tags": [],
-      "regions": []
-    },
-    {
-      "id": "7c7026675c347f076b9b837c",
-      "title": "Tarifvertrag wird abgelehnt: Tesla-Angestellte in Grünheide bekommen mehr Geld",
-      "url": "https://www.golem.de/news/tarifvertrag-wird-abgelehnt-tesla-angestellte-in-gruenheide-bekommen-mehr-geld-2609-213491.html",
-      "published_at": "2026-09-28T10:55:02Z",
-      "source_id": "golem-rss",
-      "language": "de",
-      "summary": "Tarifvertrag wird abgelehnt: Tesla-Angestellte in Grünheide bekommen mehr Geld Die Gehälter im deutschen Tesla-Autowerk bei Berlin steigen. Das Unternehmen sieht die Beschäftigten bessergestellt, als wenn es einen Tarifvertrag gäbe. ( Gigafactory Berlin , Elektroauto )",
-      "tags": [
-        "industrie"
-      ],
       "regions": []
     }
   ]
