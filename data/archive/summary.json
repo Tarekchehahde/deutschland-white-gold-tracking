@@ -1,8 +1,8 @@
 {
   "schema_version": "0.3.0",
-  "generated_at_utc": "2026-12-03T05:00:03Z",
+  "generated_at_utc": "2026-12-03T19:31:58Z",
   "archive_article_cap": 3500,
-  "total_in_archive": 1107,
+  "total_in_archive": 1113,
   "articles_per_month": {
     "2026-05": 100,
     "2026-06": 162,
@@ -11,9 +11,77 @@
     "2026-09": 175,
     "2026-10": 176,
     "2026-11": 180,
-    "2026-12": 19
+    "2026-12": 25
   },
   "recent_for_ui": [
+    {
+      "id": "f5551742049bee1c4d64a88e",
+      "title": "Sinnlos und verzichtbar: Wie Elektro-SUVs den Klimavorteil verschlingen",
+      "url": "https://www.rnd.de/wirtschaft/sinnlos-und-verzichtbar-wie-elektro-suvs-den-klimavorteil-verschlingen-6VUFTVAIOVDRPCQIDCADWESIDU.html",
+      "published_at": "2026-12-03T19:00:24Z",
+      "source_id": "rnd-wirtschaft",
+      "language": "de",
+      "summary": "Sinnlos und verzichtbar: Wie Elektro-SUVs den Klimavorteil verschlingen Auch unter reinen Elektroautos ist der Anteil sogenannter Sport Utility Vehicles am höchsten. Das konterkariert die eigentlichen Ziele der E-Mobilität.",
+      "tags": [
+        "umwelt"
+      ],
+      "regions": []
+    },
+    {
+      "id": "6409e9a29bf3b28f41123e6e",
+      "title": "Made in Europe: Nur jedes dritte E-Auto in der EU derzeit förderfähig",
+      "url": "https://www.golem.de/news/made-in-europe-nur-jedes-dritte-e-auto-in-der-eu-derzeit-foerderfaehig-2612-215994.html",
+      "published_at": "2026-12-03T17:12:01Z",
+      "source_id": "golem-rss",
+      "language": "de",
+      "summary": "Made in Europe: Nur jedes dritte E-Auto in der EU derzeit förderfähig Die EU will die Förderung von E-Autos an eine lokale Produktion knüpfen. Doch nur die wenigsten Autos erfüllen die Bedingungen. ( Elektroauto , Akku )",
+      "tags": [],
+      "regions": []
+    },
+    {
+      "id": "23c9c04e99a034f3426bd487",
+      "title": "Elektroauto kaufen: Elektro verdrängt Hybrid als beliebtesten Pkw-Antrieb in Deutschland",
+      "url": "https://www.spiegel.de/mobilitaet/elektroauto-kaufen-elektro-verdraengt-hybrid-als-beliebtesten-pkw-antrieb-in-deutschland-a-98c109a0-98e3-4c8f-bfc8-adc303a11887",
+      "published_at": "2026-12-03T16:31:00Z",
+      "source_id": "spiegel-schlagzeilen",
+      "language": "de",
+      "summary": "Elektroauto kaufen: Elektro verdrängt Hybrid als beliebtesten Pkw-Antrieb in Deutschland Fast zwei Fünftel aller Neuwagen hatten in Deutschland zuletzt einen reinen Elektroantrieb – das ist ein Rekord. Damit ist die Batterietechnik bei Pkw jetzt die Nummer eins.",
+      "tags": [],
+      "regions": []
+    },
+    {
+      "id": "34437fa8aa5667a6b744a264",
+      "title": "Europäische KI-Souveränität: Vodafone und Ionos lassen deutschen Gigafactory-Plan platzen",
+      "url": "https://www.golem.de/news/europaeische-ki-souveraenitaet-vodafone-und-ionos-lassen-deutschen-gigafactory-plan-platzen-2612-215985.html",
+      "published_at": "2026-12-03T15:05:02Z",
+      "source_id": "golem-rss",
+      "language": "de",
+      "summary": "Europäische KI-Souveränität: Vodafone und Ionos lassen deutschen Gigafactory-Plan platzen Kurz vor Ablauf der Bewerbungsfrist für die geplanten europäischen KI-Rechenzentren verliert der Baukonzern Hochtief seine zentralen Telekommunikations- und Cloud-Partner. ( Souveränität , Vodafone )",
+      "tags": [],
+      "regions": []
+    },
+    {
+      "id": "e65ca6d17d44175f3ac36598",
+      "title": "Zulassungsstatistik: Elektroautos überflügeln sogar Hybridfahrzeuge",
+      "url": "https://www.golem.de/news/zulassungsstatistik-elektroautos-ueberfluegeln-sogar-hybridfahrzeuge-2612-215977.html",
+      "published_at": "2026-12-03T13:17:01Z",
+      "source_id": "golem-rss",
+      "language": "de",
+      "summary": "Zulassungsstatistik: Elektroautos überflügeln sogar Hybridfahrzeuge Im November 2026 wurden fast 100.000 reine Elektroautos zugelassen. Das waren mehr Fahrzeuge als sämtliche Hybrid-Modelle zusammen. ( Elektroauto , Tesla )",
+      "tags": [],
+      "regions": []
+    },
+    {
+      "id": "82b7e3af35a55021be75c43c",
+      "title": "13.000 Tonnen Fracht: Elektro-Frachtschiff nutzt Akku, Segel und Panels",
+      "url": "https://www.golem.de/news/13-000-tonnen-fracht-elektro-frachtschiff-nutzt-akku-segel-und-panels-2612-215971.html",
+      "published_at": "2026-12-03T12:32:02Z",
+      "source_id": "golem-rss",
+      "language": "de",
+      "summary": "13.000 Tonnen Fracht: Elektro-Frachtschiff nutzt Akku, Segel und Panels Ein noch mit Dieselaggregat ausgestattetes Transportschiff wird zum derzeit größten Elektroschiff umgerüstet. Sein Einsatzgebiet macht das möglich. ( Elektromobilität , Verkehr )",
+      "tags": [],
+      "regions": []
+    },
     {
       "id": "e538cb9e3dd3cd6087bccf35",
       "title": "Warum Univercell nicht nach MV ging: Karls-Chef Robert Dahl erklärt die Entscheidung für den Raum Kiel",
@@ -4534,72 +4602,6 @@
       "source_id": "sueddeutsche-wirtschaft",
       "language": "de",
       "summary": "Elektromobilität: Chinesischer Batteriepartner kommt für VW-Partnerschaft nach Europa Europas größter Autobauer und der chinesische Batteriezellhersteller Gotion bauen ihre Zusammenarbeit aus. Im spanischen Valencia soll ein europäisches Produktionszentrum entstehen. VW spricht von einem „Durchbruch“.",
-      "tags": [],
-      "regions": []
-    },
-    {
-      "id": "eded50107800346721957239",
-      "title": "Bosch streicht die Hälfte seiner Stellen im Nürnberger Werk",
-      "url": "https://www.rnd.de/wirtschaft/bosch-streicht-die-haelfte-seiner-stellen-im-nuernberger-werk-BUNICSJFYJBY7BNITLJU5MB3OA.html",
-      "published_at": "2026-09-28T15:13:48Z",
-      "source_id": "rnd-wirtschaft",
-      "language": "de",
-      "summary": "Bosch streicht die Hälfte seiner Stellen im Nürnberger Werk Bosch streicht am Standort Nürnberg 900 von 1800 Stellen – die Hälfte der Belegschaft. Der Abbau soll bis 2029 erfolgen und kommt zusätzlich zu den bereits angekündigten 22.000 Stellen konzernweit. Grund ist der Wandel zur Elektromobilität und Druck durch chinesische Konkurrenz.",
-      "tags": [],
-      "regions": []
-    },
-    {
-      "id": "7d86728188d49133eb38d4f9",
-      "title": "Kasachstan bietet Deutschland Rohstoff-Partnerschaft an",
-      "url": "https://www.pfalz-express.de/kasachstan-bietet-deutschland-rohstoff-partnerschaft-an/",
-      "published_at": "2026-09-28T13:28:52Z",
-      "source_id": "pfalz-express",
-      "language": "de",
-      "summary": "Kasachstan bietet Deutschland Rohstoff-Partnerschaft an Berlin &#8211; Kasachstans Präsident Kassym-Schomart Tokajew bietet Deutschland eine engere Rohstoff- und Industriekooperation an. &#8222;Kasachstan fördert bereits 21 der 34 für Europa strategisch wichtigen Rohstoffe, darunter Lithium, Silizium, Kobalt, Niob, Wolfram und Kupfer&#8220;, schreibt Tokajew in einem Gastbeitrag für das &#8222;Han",
-      "tags": [],
-      "regions": []
-    },
-    {
-      "id": "37579c936845e64d3310db24",
-      "title": "Grünheide: Tesla erhöht Gehälter um bis zu fünf Prozent – keine Tarifbindung",
-      "url": "https://www.rnd.de/panorama/gruenheide-tesla-erhoeht-gehaelter-um-bis-zu-fuenf-prozent-keine-tarifbindung-4LX7Z7QSDZAQBAIFU5FXNPUEAU.html",
-      "published_at": "2026-09-28T13:08:37Z",
-      "source_id": "rnd-wirtschaft",
-      "language": "de",
-      "summary": "Grünheide: Tesla erhöht Gehälter um bis zu fünf Prozent – keine Tarifbindung Der US-Elektroautobauer hebt die Entgelte in seiner Gigafactory in Brandenburg erneut an – um durchschnittlich vier bis fünf Prozent. Rund 11.000 Beschäftigte profitieren davon. Das Einstiegsgehalt in der Produktion liegt damit bei 45.750 Euro im Jahr.",
-      "tags": [],
-      "regions": []
-    },
-    {
-      "id": "6db85c24db359562fd3e5cdf",
-      "title": "Fraunhofer ISE: Batteriespeicher könnten EEG-Förderbedarf stark senken",
-      "url": "https://www.pv-magazine.de/2026/09/28/fraunhofer-ise-batteriespeicher-koennten-eeg-foerderbedarf-stark-senken/",
-      "published_at": "2026-09-28T12:56:44Z",
-      "source_id": "pv-magazine-de",
-      "language": "de",
-      "summary": "Fraunhofer ISE: Batteriespeicher könnten EEG-Förderbedarf stark senken Eine Simulation des Fraunhofer ISE zeigt, dass zusätzliche 20 Gigawatt Speicherleistung die Zahl der Stunden mit negativen Strompreisen verglichen mit 2025 mehr als halbieren würden. Der Marktwert Solar stiege um gut ein Drittel. In der Folge würde der EEG-Förderbedarf rechnerisch um bis zu 1,2 Milliarden Euro jährlich zurückge",
-      "tags": [],
-      "regions": []
-    },
-    {
-      "id": "fb46b41526802dc6940c1bbe",
-      "title": "Wenn der Installateur den Batteriespeicher tauschen muss",
-      "url": "https://www.pv-magazine.de/2026/09/28/wenn-der-installateur-den-batteriespeicher-tauschen-muss/",
-      "published_at": "2026-09-28T12:15:00Z",
-      "source_id": "pv-magazine-de",
-      "language": "de",
-      "summary": "Wenn der Installateur den Batteriespeicher tauschen muss Viele Umstände können dazu führen, dass Akkus getauscht oder Speichersysteme abgebaut werden müssen. Je nach Situation ergeben sich dann Pflichten für Installateure.",
-      "tags": [],
-      "regions": []
-    },
-    {
-      "id": "02de11d98ffe580b7df9a94b",
-      "title": "Premiere im Oktober: VW ID.Tiguan löst ID.4 und ID.5 ab",
-      "url": "https://www.golem.de/news/premiere-im-oktober-vw-id-tiguan-loest-id-4-und-id-5-ab-2609-213496.html",
-      "published_at": "2026-09-28T11:59:02Z",
-      "source_id": "golem-rss",
-      "language": "de",
-      "summary": "Premiere im Oktober: VW ID.Tiguan löst ID.4 und ID.5 ab VW kehrt mit einem weiteren Elektroauto zu den etablierten Modellnamen zurück. Den ID.5 scheint es künftig jedoch nicht mehr zu geben. ( Elektroauto , Auto )",
       "tags": [],
       "regions": []
     }
