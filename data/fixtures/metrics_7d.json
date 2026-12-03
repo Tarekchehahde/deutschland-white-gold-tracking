@@ -1,14 +1,13 @@
 {
   "schema_version": "0.2.0",
   "articles_per_day": {
-    "2026-12-02": 10
+    "2026-12-02": 11
   },
   "tag_counts": {
-    "industrie": 3,
+    "industrie": 4,
     "politik": 1
   },
   "by_source_category": {
-    "broadcast": 1,
-    "national": 9
+    "national": 11
   }
 }
