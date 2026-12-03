@@ -2,6 +2,74 @@
   "schema_version": "0.3.0",
   "articles": [
     {
+      "id": "f5551742049bee1c4d64a88e",
+      "title": "Sinnlos und verzichtbar: Wie Elektro-SUVs den Klimavorteil verschlingen",
+      "url": "https://www.rnd.de/wirtschaft/sinnlos-und-verzichtbar-wie-elektro-suvs-den-klimavorteil-verschlingen-6VUFTVAIOVDRPCQIDCADWESIDU.html",
+      "published_at": "2026-12-03T19:00:24Z",
+      "source_id": "rnd-wirtschaft",
+      "language": "de",
+      "summary": "Sinnlos und verzichtbar: Wie Elektro-SUVs den Klimavorteil verschlingen Auch unter reinen Elektroautos ist der Anteil sogenannter Sport Utility Vehicles am höchsten. Das konterkariert die eigentlichen Ziele der E-Mobilität.",
+      "tags": [
+        "umwelt"
+      ],
+      "regions": []
+    },
+    {
+      "id": "6409e9a29bf3b28f41123e6e",
+      "title": "Made in Europe: Nur jedes dritte E-Auto in der EU derzeit förderfähig",
+      "url": "https://www.golem.de/news/made-in-europe-nur-jedes-dritte-e-auto-in-der-eu-derzeit-foerderfaehig-2612-215994.html",
+      "published_at": "2026-12-03T17:12:01Z",
+      "source_id": "golem-rss",
+      "language": "de",
+      "summary": "Made in Europe: Nur jedes dritte E-Auto in der EU derzeit förderfähig Die EU will die Förderung von E-Autos an eine lokale Produktion knüpfen. Doch nur die wenigsten Autos erfüllen die Bedingungen. ( Elektroauto , Akku )",
+      "tags": [],
+      "regions": []
+    },
+    {
+      "id": "23c9c04e99a034f3426bd487",
+      "title": "Elektroauto kaufen: Elektro verdrängt Hybrid als beliebtesten Pkw-Antrieb in Deutschland",
+      "url": "https://www.spiegel.de/mobilitaet/elektroauto-kaufen-elektro-verdraengt-hybrid-als-beliebtesten-pkw-antrieb-in-deutschland-a-98c109a0-98e3-4c8f-bfc8-adc303a11887",
+      "published_at": "2026-12-03T16:31:00Z",
+      "source_id": "spiegel-schlagzeilen",
+      "language": "de",
+      "summary": "Elektroauto kaufen: Elektro verdrängt Hybrid als beliebtesten Pkw-Antrieb in Deutschland Fast zwei Fünftel aller Neuwagen hatten in Deutschland zuletzt einen reinen Elektroantrieb – das ist ein Rekord. Damit ist die Batterietechnik bei Pkw jetzt die Nummer eins.",
+      "tags": [],
+      "regions": []
+    },
+    {
+      "id": "34437fa8aa5667a6b744a264",
+      "title": "Europäische KI-Souveränität: Vodafone und Ionos lassen deutschen Gigafactory-Plan platzen",
+      "url": "https://www.golem.de/news/europaeische-ki-souveraenitaet-vodafone-und-ionos-lassen-deutschen-gigafactory-plan-platzen-2612-215985.html",
+      "published_at": "2026-12-03T15:05:02Z",
+      "source_id": "golem-rss",
+      "language": "de",
+      "summary": "Europäische KI-Souveränität: Vodafone und Ionos lassen deutschen Gigafactory-Plan platzen Kurz vor Ablauf der Bewerbungsfrist für die geplanten europäischen KI-Rechenzentren verliert der Baukonzern Hochtief seine zentralen Telekommunikations- und Cloud-Partner. ( Souveränität , Vodafone )",
+      "tags": [],
+      "regions": []
+    },
+    {
+      "id": "e65ca6d17d44175f3ac36598",
+      "title": "Zulassungsstatistik: Elektroautos überflügeln sogar Hybridfahrzeuge",
+      "url": "https://www.golem.de/news/zulassungsstatistik-elektroautos-ueberfluegeln-sogar-hybridfahrzeuge-2612-215977.html",
+      "published_at": "2026-12-03T13:17:01Z",
+      "source_id": "golem-rss",
+      "language": "de",
+      "summary": "Zulassungsstatistik: Elektroautos überflügeln sogar Hybridfahrzeuge Im November 2026 wurden fast 100.000 reine Elektroautos zugelassen. Das waren mehr Fahrzeuge als sämtliche Hybrid-Modelle zusammen. ( Elektroauto , Tesla )",
+      "tags": [],
+      "regions": []
+    },
+    {
+      "id": "82b7e3af35a55021be75c43c",
+      "title": "13.000 Tonnen Fracht: Elektro-Frachtschiff nutzt Akku, Segel und Panels",
+      "url": "https://www.golem.de/news/13-000-tonnen-fracht-elektro-frachtschiff-nutzt-akku-segel-und-panels-2612-215971.html",
+      "published_at": "2026-12-03T12:32:02Z",
+      "source_id": "golem-rss",
+      "language": "de",
+      "summary": "13.000 Tonnen Fracht: Elektro-Frachtschiff nutzt Akku, Segel und Panels Ein noch mit Dieselaggregat ausgestattetes Transportschiff wird zum derzeit größten Elektroschiff umgerüstet. Sein Einsatzgebiet macht das möglich. ( Elektromobilität , Verkehr )",
+      "tags": [],
+      "regions": []
+    },
+    {
       "id": "e538cb9e3dd3cd6087bccf35",
       "title": "Warum Univercell nicht nach MV ging: Karls-Chef Robert Dahl erklärt die Entscheidung für den Raum Kiel",
       "url": "https://www.rnd.de/wirtschaft/warum-univercell-nicht-nach-mv-ging-karls-chef-robert-dahl-erklaert-die-entscheidung-fuer-den-raum-CWDXAFLZ7BDDTN7N3Z3ONDKWE4.html",
