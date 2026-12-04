@@ -2,6 +2,30 @@
   "schema_version": "0.2.0",
   "articles": [
     {
+      "id": "3135c412f91903a9f309d6f2",
+      "title": "Zölle: EU-Kommission will Brexit-Zölle auf europäische E-Autos abwehren",
+      "url": "https://www.zeit.de/wirtschaft/2026-12/exportzoelle-elektroautos-grossbritannien-eu-kommission-brexit",
+      "published_at": "2026-12-04T03:27:42Z",
+      "source_id": "zeit-wirtschaft",
+      "language": "de",
+      "summary": "Zölle: EU-Kommission will Brexit-Zölle auf europäische E-Autos abwehren Die Briten kaufen mehr als ein Drittel aller europäischen Elektroautos. Ab 1. Januar wären auf diese Exporte zehn Prozent Zoll fällig. Die EU will das verhindern.",
+      "tags": [
+        "politik"
+      ],
+      "regions": []
+    },
+    {
+      "id": "c300091aeb6042f812683021",
+      "title": "Gewinne einen SolarFlow 2400 AC von Zendure und nutze Solarstrom flexibel",
+      "url": "https://t3n.de/news/t3n-adventskalender-tuerchen-4-2026-1123052/",
+      "published_at": "2026-12-03T23:00:00Z",
+      "source_id": "t3n-news",
+      "language": "de",
+      "summary": "Gewinne einen SolarFlow 2400 AC von Zendure und nutze Solarstrom flexibel Ein Gewinn, der auch lange nach den Feiertagen Freude macht: Mit etwas Glück kannst du den SolarFlow 2400 AC von Zendure gewinnen – einen intelligenten Batteriespeicher für bestehende Photovoltaikanlagen. Wer eigenen Solarstrom erzeugt, möchte möglichst viel davon selbst nutzen. Der SolarFlow 2400 AC speichert überschüssige ",
+      "tags": [],
+      "regions": []
+    },
+    {
       "id": "f5551742049bee1c4d64a88e",
       "title": "Sinnlos und verzichtbar: Wie Elektro-SUVs den Klimavorteil verschlingen",
       "url": "https://www.rnd.de/wirtschaft/sinnlos-und-verzichtbar-wie-elektro-suvs-den-klimavorteil-verschlingen-6VUFTVAIOVDRPCQIDCADWESIDU.html",
@@ -22,17 +46,6 @@
       "source_id": "golem-rss",
       "language": "de",
       "summary": "Made in Europe: Nur jedes dritte E-Auto in der EU derzeit förderfähig Die EU will die Förderung von E-Autos an eine lokale Produktion knüpfen. Doch nur die wenigsten Autos erfüllen die Bedingungen. ( Elektroauto , Akku )",
-      "tags": [],
-      "regions": []
-    },
-    {
-      "id": "23c9c04e99a034f3426bd487",
-      "title": "Elektroauto kaufen: Elektro verdrängt Hybrid als beliebtesten Pkw-Antrieb in Deutschland",
-      "url": "https://www.spiegel.de/mobilitaet/elektroauto-kaufen-elektro-verdraengt-hybrid-als-beliebtesten-pkw-antrieb-in-deutschland-a-98c109a0-98e3-4c8f-bfc8-adc303a11887",
-      "published_at": "2026-12-03T16:31:00Z",
-      "source_id": "spiegel-schlagzeilen",
-      "language": "de",
-      "summary": "Elektroauto kaufen: Elektro verdrängt Hybrid als beliebtesten Pkw-Antrieb in Deutschland Fast zwei Fünftel aller Neuwagen hatten in Deutschland zuletzt einen reinen Elektroantrieb – das ist ein Rekord. Damit ist die Batterietechnik bei Pkw jetzt die Nummer eins.",
       "tags": [],
       "regions": []
     },
@@ -70,6 +83,17 @@
       "regions": []
     },
     {
+      "id": "de2caca6eec189fbbfdf8d36",
+      "title": "Wenn der Autokauf nicht warten kann: So klappt es mit der schnellen Finanzierung",
+      "url": "https://t3n.de/news/autokredit-schnelle-auszahlung-1776317/",
+      "published_at": "2026-12-03T12:30:52Z",
+      "source_id": "t3n-news",
+      "language": "de",
+      "summary": "Wenn der Autokauf nicht warten kann: So klappt es mit der schnellen Finanzierung Ein Elektroauto zum Spottpreis, kaum Kilometer, guter Akkuzustand: Solche Angebote bleiben selten lange online. Wer dafür einen Kredit braucht, sollte wissen, wie sich die Auszahlung beschleunigen lässt. 24 bis 72 Stunden gelten nach Bewilligung als gängiger Auszahlungszeitraum für Autokredite, wenn alle Unterlagen vo",
+      "tags": [],
+      "regions": []
+    },
+    {
       "id": "e538cb9e3dd3cd6087bccf35",
       "title": "Warum Univercell nicht nach MV ging: Karls-Chef Robert Dahl erklärt die Entscheidung für den Raum Kiel",
       "url": "https://www.rnd.de/wirtschaft/warum-univercell-nicht-nach-mv-ging-karls-chef-robert-dahl-erklaert-die-entscheidung-fuer-den-raum-CWDXAFLZ7BDDTN7N3Z3ONDKWE4.html",
@@ -102,17 +126,6 @@
       "tags": [
         "industrie"
       ],
-      "regions": []
-    },
-    {
-      "id": "9fc667074a97410adbb7198e",
-      "title": "Granulat mit geheimer Zutat: Fränkisches Startup hat neue Formel für Großspeicher – ohne Lithium",
-      "url": "https://t3n.de/news/granulat-startup-grossspeicher-lithium-1771808/",
-      "published_at": "2026-12-02T12:55:00Z",
-      "source_id": "t3n-news",
-      "language": "de",
-      "summary": "Granulat mit geheimer Zutat: Fränkisches Startup hat neue Formel für Großspeicher – ohne Lithium Das Startup CMBlu aus Alzenau will mit organischen Molekülen die Speicherlücke der Energiewende schließen. Mit der „Solid Flow“-Technik will es gegen die immer günstigeren Lithium-Batterien bestehen. Was dahinter steckt, soll ein Besuch im Werk klären. Um die entscheidende Innovation zu zeigen, muss Na",
-      "tags": [],
       "regions": []
     }
   ]

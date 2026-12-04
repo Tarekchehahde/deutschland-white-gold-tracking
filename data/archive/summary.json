@@ -1,8 +1,8 @@
 {
   "schema_version": "0.3.0",
-  "generated_at_utc": "2026-12-03T19:31:58Z",
+  "generated_at_utc": "2026-12-04T05:56:48Z",
   "archive_article_cap": 3500,
-  "total_in_archive": 1113,
+  "total_in_archive": 1116,
   "articles_per_month": {
     "2026-05": 100,
     "2026-06": 162,
@@ -11,9 +11,33 @@
     "2026-09": 175,
     "2026-10": 176,
     "2026-11": 180,
-    "2026-12": 25
+    "2026-12": 28
   },
   "recent_for_ui": [
+    {
+      "id": "3135c412f91903a9f309d6f2",
+      "title": "Zölle: EU-Kommission will Brexit-Zölle auf europäische E-Autos abwehren",
+      "url": "https://www.zeit.de/wirtschaft/2026-12/exportzoelle-elektroautos-grossbritannien-eu-kommission-brexit",
+      "published_at": "2026-12-04T03:27:42Z",
+      "source_id": "zeit-wirtschaft",
+      "language": "de",
+      "summary": "Zölle: EU-Kommission will Brexit-Zölle auf europäische E-Autos abwehren Die Briten kaufen mehr als ein Drittel aller europäischen Elektroautos. Ab 1. Januar wären auf diese Exporte zehn Prozent Zoll fällig. Die EU will das verhindern.",
+      "tags": [
+        "politik"
+      ],
+      "regions": []
+    },
+    {
+      "id": "c300091aeb6042f812683021",
+      "title": "Gewinne einen SolarFlow 2400 AC von Zendure und nutze Solarstrom flexibel",
+      "url": "https://t3n.de/news/t3n-adventskalender-tuerchen-4-2026-1123052/",
+      "published_at": "2026-12-03T23:00:00Z",
+      "source_id": "t3n-news",
+      "language": "de",
+      "summary": "Gewinne einen SolarFlow 2400 AC von Zendure und nutze Solarstrom flexibel Ein Gewinn, der auch lange nach den Feiertagen Freude macht: Mit etwas Glück kannst du den SolarFlow 2400 AC von Zendure gewinnen – einen intelligenten Batteriespeicher für bestehende Photovoltaikanlagen. Wer eigenen Solarstrom erzeugt, möchte möglichst viel davon selbst nutzen. Der SolarFlow 2400 AC speichert überschüssige ",
+      "tags": [],
+      "regions": []
+    },
     {
       "id": "f5551742049bee1c4d64a88e",
       "title": "Sinnlos und verzichtbar: Wie Elektro-SUVs den Klimavorteil verschlingen",
@@ -79,6 +103,17 @@
       "source_id": "golem-rss",
       "language": "de",
       "summary": "13.000 Tonnen Fracht: Elektro-Frachtschiff nutzt Akku, Segel und Panels Ein noch mit Dieselaggregat ausgestattetes Transportschiff wird zum derzeit größten Elektroschiff umgerüstet. Sein Einsatzgebiet macht das möglich. ( Elektromobilität , Verkehr )",
+      "tags": [],
+      "regions": []
+    },
+    {
+      "id": "de2caca6eec189fbbfdf8d36",
+      "title": "Wenn der Autokauf nicht warten kann: So klappt es mit der schnellen Finanzierung",
+      "url": "https://t3n.de/news/autokredit-schnelle-auszahlung-1776317/",
+      "published_at": "2026-12-03T12:30:52Z",
+      "source_id": "t3n-news",
+      "language": "de",
+      "summary": "Wenn der Autokauf nicht warten kann: So klappt es mit der schnellen Finanzierung Ein Elektroauto zum Spottpreis, kaum Kilometer, guter Akkuzustand: Solche Angebote bleiben selten lange online. Wer dafür einen Kredit braucht, sollte wissen, wie sich die Auszahlung beschleunigen lässt. 24 bis 72 Stunden gelten nach Bewilligung als gängiger Auszahlungszeitraum für Autokredite, wenn alle Unterlagen vo",
       "tags": [],
       "regions": []
     },
@@ -4569,39 +4604,6 @@
       "source_id": "golem-rss",
       "language": "de",
       "summary": "Elektroauto: Tesla Roadster wird wieder verschoben - diesmal wegen Wetter In McGregor, Texas, wird es ungemütlich - daher wird die Präsentation des neuen Tesla Roadsters erneut verschoben, um ganze zwei Wochen. ( Tesla , Elektroauto )",
-      "tags": [],
-      "regions": []
-    },
-    {
-      "id": "36400d10bcfe27b31cbf2367",
-      "title": "Auslastung von Ladesäulen für E-Autos nimmt zu",
-      "url": "https://www.heise.de/news/Auslastung-von-Ladesaeulen-fuer-E-Autos-nimmt-zu-11469064.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "published_at": "2026-09-29T07:15:00Z",
-      "source_id": "heise-news",
-      "language": "de",
-      "summary": "Auslastung von Ladesäulen für E-Autos nimmt zu Wer mit einem Elektroauto eine freie Ladesäule sucht, hat es in der Regel nicht schwer. Nun melden Betreiber, dass die Auslastung der Ladepunkte steigt.",
-      "tags": [],
-      "regions": []
-    },
-    {
-      "id": "6bfb92ea94f45edd94625f84",
-      "title": "Elektroautos: VW vereinbart Milliardenpakt mit Batteriepartner aus China",
-      "url": "https://www.golem.de/news/elektroautos-vw-vereinbart-milliardenpakt-mit-batteriepartner-aus-china-2609-213513.html",
-      "published_at": "2026-09-29T07:08:05Z",
-      "source_id": "golem-rss",
-      "language": "de",
-      "summary": "Elektroautos: VW vereinbart Milliardenpakt mit Batteriepartner aus China Die Entwicklung und Fertigung von Batteriezellen für E-Autos kostet Geld. VW arbeitet nun auch in Europa enger mit einem Partner aus China zusammen. ( VW , Elektroauto )",
-      "tags": [],
-      "regions": []
-    },
-    {
-      "id": "4e8f7aacfd1a4524ec2b83fa",
-      "title": "Elektromobilität: Chinesischer Batteriepartner kommt für VW-Partnerschaft nach Europa",
-      "url": "https://www.sueddeutsche.de/wirtschaft/vw-partnerschaft-china-powerco-gotion-li.3555272",
-      "published_at": "2026-09-28T17:08:40Z",
-      "source_id": "sueddeutsche-wirtschaft",
-      "language": "de",
-      "summary": "Elektromobilität: Chinesischer Batteriepartner kommt für VW-Partnerschaft nach Europa Europas größter Autobauer und der chinesische Batteriezellhersteller Gotion bauen ihre Zusammenarbeit aus. Im spanischen Valencia soll ein europäisches Produktionszentrum entstehen. VW spricht von einem „Durchbruch“.",
       "tags": [],
       "regions": []
     }
