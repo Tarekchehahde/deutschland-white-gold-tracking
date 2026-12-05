@@ -2,6 +2,89 @@
   "schema_version": "0.3.0",
   "articles": [
     {
+      "id": "e1e6f4bb5fcba621a790867a",
+      "title": "Kfz- und Energiesteuer: Mehr E-Autos – weniger Steuereinnahmen",
+      "url": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/kfz-steuer-fuer-e-autos-bundesfinanzministerium-fordert-neuregelung-201744470.html",
+      "published_at": "2026-12-04T21:08:46Z",
+      "source_id": "faz-aktuell",
+      "language": "de",
+      "summary": "Kfz- und Energiesteuer: Mehr E-Autos – weniger Steuereinnahmen Der Absatz von Elektroautos steigt in nie zuvor gesehene Höhen. Das verringert Einnahmen des Bundes. Nun wird die Forderung laut, die Steuerbefreiung für E-Autos zu beenden.",
+      "tags": [],
+      "regions": []
+    },
+    {
+      "id": "6afdddc90dd6343abff540d4",
+      "title": "Autonomes Taxi: Cybercab-Start und Musks Wette mit MKBHD",
+      "url": "https://www.golem.de/news/autonomes-taxi-cybercab-start-und-musks-wette-mit-mkbhd-2612-216025.html",
+      "published_at": "2026-12-04T16:17:02Z",
+      "source_id": "golem-rss",
+      "language": "de",
+      "summary": "Autonomes Taxi: Cybercab-Start und Musks Wette mit MKBHD Die ersten Cybercab-Verkäufe sollen auch eine Wette mit einem Youtuber entscheiden. Fragen zu Versicherung und Flottenbetrieb lässt Elon Musk offen. ( Cybercab , Elektroauto )",
+      "tags": [],
+      "regions": []
+    },
+    {
+      "id": "d77019e60a3eae50f64404b3",
+      "title": "„Bild“-Bericht zurückgewiesen: Klingbeil dementiert Pläne für Kfz-Steuer für Elektroautos",
+      "url": "https://rp-online.de/politik/deutschland/klingbeil-dementiert-plaene-fuer-kfz-steuer-fuer-elektroautos_aid-159476831",
+      "published_at": "2026-12-04T14:27:00Z",
+      "source_id": "rp-online-wirtschaft",
+      "language": "de",
+      "summary": "„Bild“-Bericht zurückgewiesen: Klingbeil dementiert Pläne für Kfz-Steuer für Elektroautos Ein Medienbericht hat die Fahrer von Elektroautos aufgeschreckt: Angeblich plane Finanzminister Klingbeil bereits eine Kfz-Steuer auf E-Autos. Das stimmt nicht, sagt das Ministerium. Allerdings sinken die Steuereinnahmen – was laut einem Ministeriumspapier ab 2031 Handeln erfordert.",
+      "tags": [
+        "politik"
+      ],
+      "regions": []
+    },
+    {
+      "id": "6d629d314b273d598d3c3618",
+      "title": "E-Autos: Ministerium widerspricht Bericht über Kfz-Steuerreform",
+      "url": "https://www.golem.de/news/e-autos-ministerium-widerspricht-bericht-ueber-kfz-steuerreform-2612-216015.html",
+      "published_at": "2026-12-04T13:09:01Z",
+      "source_id": "golem-rss",
+      "language": "de",
+      "summary": "E-Autos: Ministerium widerspricht Bericht über Kfz-Steuerreform Kommt die Kfz-Steuer für E-Autos? Das Finanzministerium widerspricht einem Bericht: Entscheidungen stünden derzeit nicht an. ( Elektroauto , Politik )",
+      "tags": [
+        "politik"
+      ],
+      "regions": []
+    },
+    {
+      "id": "472818d7e9363a80691e724d",
+      "title": "Familienunternehmen bringt 80,5 Megawattstunden-Graustromspeicher ans Netz",
+      "url": "https://www.pv-magazine.de/2026/12/04/familienunternehmen-bringt-805-megawattstunden-graustromspeicher-ans-netz/",
+      "published_at": "2026-12-04T11:33:43Z",
+      "source_id": "pv-magazine-de",
+      "language": "de",
+      "summary": "Familienunternehmen bringt 80,5 Megawattstunden-Graustromspeicher ans Netz Die mittelständische Unternehmensgruppe Energiebauern baut damit ihren Bestand an großen Batteriespeichern auf mehr als 640 Megawattstunden aus. Sie plant weitere Investitionen in den nächsten zwei Jahren.",
+      "tags": [
+        "industrie"
+      ],
+      "regions": []
+    },
+    {
+      "id": "44d14a1c6f9db97e3d448c5f",
+      "title": "Behörden könnten das verhindern: Elon Musk rechnet für 2027 mit weltweit autonom fahrenden Teslas",
+      "url": "https://www.golem.de/news/behoerden-koennten-das-verhindern-elon-musk-rechnet-fuer-2027-mit-weltweit-autonom-fahrenden-teslas-2612-216011.html",
+      "published_at": "2026-12-04T10:08:01Z",
+      "source_id": "golem-rss",
+      "language": "de",
+      "summary": "Behörden könnten das verhindern: Elon Musk rechnet für 2027 mit weltweit autonom fahrenden Teslas Mit seinen Prognosen lag Elon Musk schon öfter daneben. Diesmal hängt es nicht allein an Tesla. ( Tesla , Elektroauto )",
+      "tags": [],
+      "regions": []
+    },
+    {
+      "id": "6733668cc8ddb5ac795a7b01",
+      "title": "Maxsolar und Incommodities schließen 7-Jahres-Hybrid-PPA ab",
+      "url": "https://www.pv-magazine.de/2026/12/04/maxsolar-und-incommodities-schliessen-7-jahres-hybrid-ppa-ab/",
+      "published_at": "2026-12-04T09:51:10Z",
+      "source_id": "pv-magazine-de",
+      "language": "de",
+      "summary": "Maxsolar und Incommodities schließen 7-Jahres-Hybrid-PPA ab Die Vereinbarung soll Anfang 2028 wirksam werden. Es handelt sich um einen Pay-as-injected-Hybrid-PPA für ein Photovoltaik-Kraftwerk mit 69 Megawatt sowie einen Batteriespeicher mit 30 Megawatt Leistung und 60 Megawattstunden Kapazität am selben Standort.",
+      "tags": [],
+      "regions": []
+    },
+    {
       "id": "3135c412f91903a9f309d6f2",
       "title": "Zölle: EU-Kommission will Brexit-Zölle auf europäische E-Autos abwehren",
       "url": "https://www.zeit.de/wirtschaft/2026-12/exportzoelle-elektroautos-grossbritannien-eu-kommission-brexit",
