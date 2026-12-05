@@ -2,7 +2,8 @@
   "schema_version": "0.2.0",
   "articles_per_day": {
     "2026-12-03": 3,
-    "2026-12-04": 7
+    "2026-12-04": 5,
+    "2026-12-05": 2
   },
   "tag_counts": {
     "industrie": 1,

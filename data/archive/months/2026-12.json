@@ -1,8 +1,30 @@
 {
   "schema_version": "0.3.0",
   "month": "2026-12",
-  "article_count": 35,
+  "article_count": 37,
   "articles": [
+    {
+      "id": "337fcce4231aafe2becdd6e6",
+      "title": "Nachbau: Oldtimer Bentley Blower als E-Auto",
+      "url": "https://www.golem.de/news/nachbau-oldtimer-bentley-blower-als-e-auto-2612-216049.html",
+      "published_at": "2026-12-05T13:45:02Z",
+      "source_id": "golem-rss",
+      "language": "de",
+      "summary": "Nachbau: Oldtimer Bentley Blower als E-Auto Bentleys Blower von 1929 kehrt zurück. Die Neuauflage fährt elektrisch, ist straßenzugelassen und deutlich kleiner als das Original. ( Elektroauto , Auto )",
+      "tags": [],
+      "regions": []
+    },
+    {
+      "id": "6c977f5bae5e2a1d32eb36b0",
+      "title": "Autonomes Fahren: Musk räumt Chipfehler in Millionen Tesla-Autos ein",
+      "url": "https://www.golem.de/news/autonomes-fahren-musk-raeumt-chipfehler-in-millionen-tesla-autos-ein-2612-216042.html",
+      "published_at": "2026-12-05T10:28:01Z",
+      "source_id": "golem-rss",
+      "language": "de",
+      "summary": "Autonomes Fahren: Musk räumt Chipfehler in Millionen Tesla-Autos ein Ein Designfehler bremst die Fahrcomputer von rund vier Millionen Elektroautos aus. Tesla hatte den Käufern autonomes Fahren versprochen. ( Tesla , Elektroauto )",
+      "tags": [],
+      "regions": []
+    },
     {
       "id": "e1e6f4bb5fcba621a790867a",
       "title": "Kfz- und Energiesteuer: Mehr E-Autos – weniger Steuereinnahmen",
