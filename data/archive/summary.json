@@ -1,8 +1,8 @@
 {
   "schema_version": "0.3.0",
-  "generated_at_utc": "2026-12-06T00:07:00Z",
+  "generated_at_utc": "2026-12-06T14:24:29Z",
   "archive_article_cap": 3500,
-  "total_in_archive": 1125,
+  "total_in_archive": 1127,
   "articles_per_month": {
     "2026-05": 100,
     "2026-06": 162,
@@ -11,9 +11,31 @@
     "2026-09": 175,
     "2026-10": 176,
     "2026-11": 180,
-    "2026-12": 37
+    "2026-12": 39
   },
   "recent_for_ui": [
+    {
+      "id": "b02fd07bcb598e40c79f9eba",
+      "title": "Wo die Energiewende gerade in Fahrt kommt",
+      "url": "https://www.tagesschau.de/wirtschaft/energie/energiewende-strom-speicher-100.html",
+      "published_at": "2026-12-06T13:51:20Z",
+      "source_id": "tagesschau-wirtschaft",
+      "language": "de",
+      "summary": "Wo die Energiewende gerade in Fahrt kommt In Norddeutschland wird Wasserstoff aus Windstrom erzeugt, in ehemaligen Gaskavernen wird er eingelagert, und auf dem Gelände früherer Atomkraftwerke entstehen Stromspeicher. Ist Deutschland ist auf dem Weg in ein neues Energiezeitalter? Von L.-M. Hiltscher.",
+      "tags": [],
+      "regions": []
+    },
+    {
+      "id": "ace3edb89ee451d92d0cf541",
+      "title": "Fehlzündungen für E-Autos: Mercedes patentiert flammendes Auspuffrohr mit Nebelmaschine",
+      "url": "https://www.golem.de/news/fehlzuendungen-fuer-e-autos-mercedes-patentiert-flammendes-auspuffrohr-mit-nebelmaschine-2612-216056.html",
+      "published_at": "2026-12-06T10:25:02Z",
+      "source_id": "golem-rss",
+      "language": "de",
+      "summary": "Fehlzündungen für E-Autos: Mercedes patentiert flammendes Auspuffrohr mit Nebelmaschine Elektroautos könnten künftig nicht nur die Motorgeräusche von Verbrennern imitieren. Selbst Flammen und Rauch könnten aus einem Fake-Auspuff kommen. ( Elektroauto , Politik )",
+      "tags": [],
+      "regions": []
+    },
     {
       "id": "337fcce4231aafe2becdd6e6",
       "title": "Nachbau: Oldtimer Bentley Blower als E-Auto",
@@ -4585,30 +4607,6 @@
       "language": "de",
       "summary": "Vattenfall übernimmt Vermarktung von deutschem Batteriespeicher-Portfolio mit 285 Megawatt Der Energiekonzern hat langfristige Vermarktungsverträge für vier Großbatterien an verschiedenen Standorten in Deutschland abgeschlossen. Laut Vattenfall handelt es sich um das erste physische Batterieportfolio dieser Art in Europa. Die Speicher mit insgesamt 285 Megawatt Leistung sollen am Großhandelsmarkt ",
       "tags": [],
-      "regions": []
-    },
-    {
-      "id": "36a55e8809fe252d9f243085",
-      "title": "Geothermie: 3 km tiefe Geothermieanlage in Berlin als Wegbereiter",
-      "url": "https://www.golem.de/news/geothermie-3-km-tiefe-geothermieanlage-in-berlin-als-wegbereiter-2609-213575.html",
-      "published_at": "2026-09-30T09:45:02Z",
-      "source_id": "golem-rss",
-      "language": "de",
-      "summary": "Geothermie: 3 km tiefe Geothermieanlage in Berlin als Wegbereiter Mit einer neuen Technologie soll Erdwärme mit weniger Aufwand und damit bezahlbarer an die Oberfläche geholt werden. Die Praxistests laufen. ( Geothermie , Wissenschaft )",
-      "tags": [],
-      "regions": []
-    },
-    {
-      "id": "960269e9d20e31abfc342b08",
-      "title": "Weitere Prüfung der Tiefengeothermie durch Neustadter Stadtrat beschlossen",
-      "url": "https://www.pfalz-express.de/weitere-pruefung-der-tiefengeothermie-durch-neustadter-stadtrat-beschlossen/",
-      "published_at": "2026-09-30T08:48:47Z",
-      "source_id": "pfalz-express",
-      "language": "de",
-      "summary": "Weitere Prüfung der Tiefengeothermie durch Neustadter Stadtrat beschlossen Neustadt. Welche Rolle könnte Tiefengeothermie künftig für die Wärmeversorgung in Neustadt spielen? Mit dieser Frage hat sich der Stadtrat in seiner Sitzung am 29. September befasst. Grundlage der Beratung war ein Vorschlag der Stadtverwaltung, die technische und wirtschaftliche Machbarkeit eines gemeinsamen Wärmeprojekts m",
-      "tags": [
-        "industrie"
-      ],
       "regions": []
     }
   ]
