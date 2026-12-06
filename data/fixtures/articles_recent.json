@@ -2,6 +2,28 @@
   "schema_version": "0.2.0",
   "articles": [
     {
+      "id": "b02fd07bcb598e40c79f9eba",
+      "title": "Wo die Energiewende gerade in Fahrt kommt",
+      "url": "https://www.tagesschau.de/wirtschaft/energie/energiewende-strom-speicher-100.html",
+      "published_at": "2026-12-06T13:51:20Z",
+      "source_id": "tagesschau-wirtschaft",
+      "language": "de",
+      "summary": "Wo die Energiewende gerade in Fahrt kommt In Norddeutschland wird Wasserstoff aus Windstrom erzeugt, in ehemaligen Gaskavernen wird er eingelagert, und auf dem Gelände früherer Atomkraftwerke entstehen Stromspeicher. Ist Deutschland ist auf dem Weg in ein neues Energiezeitalter? Von L.-M. Hiltscher.",
+      "tags": [],
+      "regions": []
+    },
+    {
+      "id": "ace3edb89ee451d92d0cf541",
+      "title": "Fehlzündungen für E-Autos: Mercedes patentiert flammendes Auspuffrohr mit Nebelmaschine",
+      "url": "https://www.golem.de/news/fehlzuendungen-fuer-e-autos-mercedes-patentiert-flammendes-auspuffrohr-mit-nebelmaschine-2612-216056.html",
+      "published_at": "2026-12-06T10:25:02Z",
+      "source_id": "golem-rss",
+      "language": "de",
+      "summary": "Fehlzündungen für E-Autos: Mercedes patentiert flammendes Auspuffrohr mit Nebelmaschine Elektroautos könnten künftig nicht nur die Motorgeräusche von Verbrennern imitieren. Selbst Flammen und Rauch könnten aus einem Fake-Auspuff kommen. ( Elektroauto , Politik )",
+      "tags": [],
+      "regions": []
+    },
+    {
       "id": "337fcce4231aafe2becdd6e6",
       "title": "Nachbau: Oldtimer Bentley Blower als E-Auto",
       "url": "https://www.golem.de/news/nachbau-oldtimer-bentley-blower-als-e-auto-2612-216049.html",
@@ -48,37 +70,26 @@
       "regions": []
     },
     {
-      "id": "6d629d314b273d598d3c3618",
-      "title": "E-Autos: Ministerium widerspricht Bericht über Kfz-Steuerreform",
-      "url": "https://www.golem.de/news/e-autos-ministerium-widerspricht-bericht-ueber-kfz-steuerreform-2612-216015.html",
-      "published_at": "2026-12-04T13:09:01Z",
-      "source_id": "golem-rss",
+      "id": "472818d7e9363a80691e724d",
+      "title": "Familienunternehmen bringt 80,5 Megawattstunden-Graustromspeicher ans Netz",
+      "url": "https://www.pv-magazine.de/2026/12/04/familienunternehmen-bringt-805-megawattstunden-graustromspeicher-ans-netz/",
+      "published_at": "2026-12-04T11:33:43Z",
+      "source_id": "pv-magazine-de",
       "language": "de",
-      "summary": "E-Autos: Ministerium widerspricht Bericht über Kfz-Steuerreform Kommt die Kfz-Steuer für E-Autos? Das Finanzministerium widerspricht einem Bericht: Entscheidungen stünden derzeit nicht an. ( Elektroauto , Politik )",
+      "summary": "Familienunternehmen bringt 80,5 Megawattstunden-Graustromspeicher ans Netz Die mittelständische Unternehmensgruppe Energiebauern baut damit ihren Bestand an großen Batteriespeichern auf mehr als 640 Megawattstunden aus. Sie plant weitere Investitionen in den nächsten zwei Jahren.",
       "tags": [
-        "politik"
+        "industrie"
       ],
       "regions": []
     },
     {
-      "id": "c300091aeb6042f812683021",
-      "title": "Gewinne einen SolarFlow 2400 AC von Zendure und nutze Solarstrom flexibel",
-      "url": "https://t3n.de/news/t3n-adventskalender-tuerchen-4-2026-1123052/",
-      "published_at": "2026-12-03T23:00:00Z",
-      "source_id": "t3n-news",
+      "id": "6733668cc8ddb5ac795a7b01",
+      "title": "Maxsolar und Incommodities schließen 7-Jahres-Hybrid-PPA ab",
+      "url": "https://www.pv-magazine.de/2026/12/04/maxsolar-und-incommodities-schliessen-7-jahres-hybrid-ppa-ab/",
+      "published_at": "2026-12-04T09:51:10Z",
+      "source_id": "pv-magazine-de",
       "language": "de",
-      "summary": "Gewinne einen SolarFlow 2400 AC von Zendure und nutze Solarstrom flexibel Ein Gewinn, der auch lange nach den Feiertagen Freude macht: Mit etwas Glück kannst du den SolarFlow 2400 AC von Zendure gewinnen – einen intelligenten Batteriespeicher für bestehende Photovoltaikanlagen. Wer eigenen Solarstrom erzeugt, möchte möglichst viel davon selbst nutzen. Der SolarFlow 2400 AC speichert überschüssige ",
-      "tags": [],
-      "regions": []
-    },
-    {
-      "id": "de2caca6eec189fbbfdf8d36",
-      "title": "Wenn der Autokauf nicht warten kann: So klappt es mit der schnellen Finanzierung",
-      "url": "https://t3n.de/news/autokredit-schnelle-auszahlung-1776317/",
-      "published_at": "2026-12-03T12:30:52Z",
-      "source_id": "t3n-news",
-      "language": "de",
-      "summary": "Wenn der Autokauf nicht warten kann: So klappt es mit der schnellen Finanzierung Ein Elektroauto zum Spottpreis, kaum Kilometer, guter Akkuzustand: Solche Angebote bleiben selten lange online. Wer dafür einen Kredit braucht, sollte wissen, wie sich die Auszahlung beschleunigen lässt. 24 bis 72 Stunden gelten nach Bewilligung als gängiger Auszahlungszeitraum für Autokredite, wenn alle Unterlagen vo",
+      "summary": "Maxsolar und Incommodities schließen 7-Jahres-Hybrid-PPA ab Die Vereinbarung soll Anfang 2028 wirksam werden. Es handelt sich um einen Pay-as-injected-Hybrid-PPA für ein Photovoltaik-Kraftwerk mit 69 Megawatt sowie einen Batteriespeicher mit 30 Megawatt Leistung und 60 Megawattstunden Kapazität am selben Standort.",
       "tags": [],
       "regions": []
     }

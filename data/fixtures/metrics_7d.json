@@ -1,15 +1,16 @@
 {
   "schema_version": "0.2.0",
   "articles_per_day": {
-    "2026-12-03": 2,
-    "2026-12-04": 3,
-    "2026-12-05": 2
+    "2026-12-04": 4,
+    "2026-12-05": 2,
+    "2026-12-06": 2
   },
   "tag_counts": {
-    "politik": 2
+    "industrie": 1,
+    "politik": 1
   },
   "by_source_category": {
-    "national": 6,
+    "national": 7,
     "regional": 1
   }
 }

@@ -1,8 +1,30 @@
 {
   "schema_version": "0.3.0",
   "month": "2026-12",
-  "article_count": 37,
+  "article_count": 39,
   "articles": [
+    {
+      "id": "b02fd07bcb598e40c79f9eba",
+      "title": "Wo die Energiewende gerade in Fahrt kommt",
+      "url": "https://www.tagesschau.de/wirtschaft/energie/energiewende-strom-speicher-100.html",
+      "published_at": "2026-12-06T13:51:20Z",
+      "source_id": "tagesschau-wirtschaft",
+      "language": "de",
+      "summary": "Wo die Energiewende gerade in Fahrt kommt In Norddeutschland wird Wasserstoff aus Windstrom erzeugt, in ehemaligen Gaskavernen wird er eingelagert, und auf dem Gelände früherer Atomkraftwerke entstehen Stromspeicher. Ist Deutschland ist auf dem Weg in ein neues Energiezeitalter? Von L.-M. Hiltscher.",
+      "tags": [],
+      "regions": []
+    },
+    {
+      "id": "ace3edb89ee451d92d0cf541",
+      "title": "Fehlzündungen für E-Autos: Mercedes patentiert flammendes Auspuffrohr mit Nebelmaschine",
+      "url": "https://www.golem.de/news/fehlzuendungen-fuer-e-autos-mercedes-patentiert-flammendes-auspuffrohr-mit-nebelmaschine-2612-216056.html",
+      "published_at": "2026-12-06T10:25:02Z",
+      "source_id": "golem-rss",
+      "language": "de",
+      "summary": "Fehlzündungen für E-Autos: Mercedes patentiert flammendes Auspuffrohr mit Nebelmaschine Elektroautos könnten künftig nicht nur die Motorgeräusche von Verbrennern imitieren. Selbst Flammen und Rauch könnten aus einem Fake-Auspuff kommen. ( Elektroauto , Politik )",
+      "tags": [],
+      "regions": []
+    },
     {
       "id": "337fcce4231aafe2becdd6e6",
       "title": "Nachbau: Oldtimer Bentley Blower als E-Auto",
