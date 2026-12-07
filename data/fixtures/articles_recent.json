@@ -2,6 +2,155 @@
   "schema_version": "0.2.0",
   "articles": [
     {
+      "id": "4b43d45612b7a8994b938522",
+      "title": "Forschungsprojekt „SUCCESSOR“ will Lithium-Mangan-Eisenphosphat-Batterien mit Energiedichte von 550 Wattstunden pro Liter entwickeln",
+      "url": "https://www.pv-magazine.de/2026/12/07/forschungsprojekt-successor-will-lithium-mangan-eisenphosphat-batterien-mit-energiedichte-von-550-wattstunden-pro-liter-entwickeln/",
+      "published_at": "2026-12-07T16:08:07Z",
+      "source_id": "pv-magazine-de",
+      "language": "de",
+      "summary": "Forschungsprojekt „SUCCESSOR“ will Lithium-Mangan-Eisenphosphat-Batterien mit Energiedichte von 550 Wattstunden pro Liter entwickeln Unter Leitung des österreichischen Austrian Institute of Technology AIT arbeiten 14 Partner aus Wissenschaft und Industrie entlang der gesamten Batterie-Wertschöpfungskette neue Materialien, Herstellungsverfahren und optimierte Zelltechnologien erforschen.",
+      "tags": [],
+      "regions": []
+    },
+    {
+      "id": "2bd48dbeac579bb7db90dcfa",
+      "title": "Betriebsrat alarmiert: Audi will weitere 12.500 Stellen streichen",
+      "url": "https://www.faz.net/aktuell/wirtschaft/unternehmen/audi-will-weitere-12-500-stellen-streichen-lichtblick-fuer-neckarsulm-201752541.html",
+      "published_at": "2026-12-07T16:00:00Z",
+      "source_id": "faz-aktuell",
+      "language": "de",
+      "summary": "Betriebsrat alarmiert: Audi will weitere 12.500 Stellen streichen Die Marke mit den vier Ringen beschließt ihre neue US-Fabrik und verhandelt über weitere Einsparungen. Für das gefährdete Werk in Neckarsulm gibt es aber eine Perspektive: ein Elektroauto.",
+      "tags": [
+        "industrie"
+      ],
+      "regions": []
+    },
+    {
+      "id": "0d975c1eda342d0fa6a1483c",
+      "title": "Wenn man FID-Frist verpasst – Batteriespeicher-Wirtschaftlichkeit unter AgNes-Regeln",
+      "url": "https://www.pv-magazine.de/2026/12/07/wenn-die-fid-frist-verstreicht-und-die-unsicherheit-bleibt/",
+      "published_at": "2026-12-07T14:45:00Z",
+      "source_id": "pv-magazine-de",
+      "language": "de",
+      "summary": "Wenn man FID-Frist verpasst – Batteriespeicher-Wirtschaftlichkeit unter AgNes-Regeln Viele Projektentwickler von Batteriespeichern versuchen, die finale Investitionsentscheidung bis Ende des Jahres zu erreichen. Doch was geschieht, wenn es nicht klappt? Henriette Weser und Xenia Ritzkowsky von Enervis erklären, welche Netzentgelte auf reguläre Projekte mit der AgNes-Reform zukommen werden und wie ",
+      "tags": [],
+      "regions": []
+    },
+    {
+      "id": "521dcf14374dc909698db47b",
+      "title": "Zulassungsstatistik: Mercedes profitiert stark vom Elektroauto-Boom",
+      "url": "https://www.golem.de/news/zulassungsstatistik-mercedes-profitiert-stark-vom-elektroauto-boom-2612-216089.html",
+      "published_at": "2026-12-07T14:09:01Z",
+      "source_id": "golem-rss",
+      "language": "de",
+      "summary": "Zulassungsstatistik: Mercedes profitiert stark vom Elektroauto-Boom VW hat 2026 schon mehr als 100.000 Elektroautos in Deutschland verkauft. Im November lag Mercedes jedoch nur knapp hinter den Wolfsburgern. ( Elektroauto , Tesla )",
+      "tags": [],
+      "regions": []
+    },
+    {
+      "id": "b4aacb612f790f94802bf3e7",
+      "title": "Cyberangriff: LG-Batteriesparte fährt Produktion wieder hoch",
+      "url": "https://www.heise.de/news/Cyberangriff-LG-Batteriesparte-faehrt-Produktion-wieder-hoch-11551415.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "published_at": "2026-12-07T12:26:00Z",
+      "source_id": "heise-news",
+      "language": "de",
+      "summary": "Cyberangriff: LG-Batteriesparte fährt Produktion wieder hoch Der südkoreanische LG-Konzern hat nach einem Cyberangriff die Akkuproduktion gestoppt. Sie läuft inzwischen langsam wieder an.",
+      "tags": [],
+      "regions": []
+    },
+    {
+      "id": "2477a7ebe43c01297b5f19b8",
+      "title": "Leapmotor B03X im Praxistest: Ein ID.Cross aus China, der VW wehtun dürfte",
+      "url": "https://www.golem.de/news/leapmotor-b03x-im-praxistest-ein-id-cross-aus-china-der-vw-wehtun-duerfte-2612-215981.html",
+      "published_at": "2026-12-07T11:00:02Z",
+      "source_id": "golem-rss",
+      "language": "de",
+      "summary": "Leapmotor B03X im Praxistest: Ein ID.Cross aus China, der VW wehtun dürfte Leapmotor bezeichnet den B03X als \"City-SUV\": Der Kleinwagen bietet viel Platz und kostet wesentlich weniger als der ID.Cross - hat aber ein Winterladeproblem. Ein Test von Tobias Költzsch ( Leapmotor , Elektroauto )",
+      "tags": [],
+      "regions": []
+    },
+    {
+      "id": "6f618ce98b7d9455b80e22e1",
+      "title": "LG Energy Solution nimmt die Batterieproduktion nach Cyberangriff teilweise wieder auf",
+      "url": "https://www.pv-magazine.de/2026/12/07/lg-energy-solution-nimmt-die-batterieproduktion-nach-cyberangriff-teilweise-wieder-auf/",
+      "published_at": "2026-12-07T10:35:50Z",
+      "source_id": "pv-magazine-de",
+      "language": "de",
+      "summary": "LG Energy Solution nimmt die Batterieproduktion nach Cyberangriff teilweise wieder auf Der südkoreanische Batteriehersteller stellte den Cyberangriff am Sonntag fest. LG Energy Solution nahm daraufhin vorübergehend 15 Produktionsstandorte weltweit vorübergehend außer Betrieb.",
+      "tags": [],
+      "regions": []
+    },
+    {
+      "id": "d9a606fc3d0f5e3f787b7a82",
+      "title": "Cloudsysteme attackiert: Cyberangriff legt gesamte Batterieproduktion von LG lahm",
+      "url": "https://www.golem.de/news/cloudsysteme-attackiert-cyberangriff-legt-gesamte-batterieproduktion-von-lg-lahm-2612-216069.html",
+      "published_at": "2026-12-07T08:59:02Z",
+      "source_id": "golem-rss",
+      "language": "de",
+      "summary": "Cloudsysteme attackiert: Cyberangriff legt gesamte Batterieproduktion von LG lahm Bei LG Energy Solution stehen nach einem Cyberangriff weltweit alle Produktionsstätten still. Auch andere Zweige der LG-Gruppe sind betroffen. ( Security , LG )",
+      "tags": [],
+      "regions": []
+    },
+    {
+      "id": "e6bcc307d6a3f012d589ddbf",
+      "title": "Durchs Nadelöhr ins Netz",
+      "url": "https://www.pv-magazine.de/2026/12/07/durchs-nadeloehr-ins-netz/",
+      "published_at": "2026-12-07T08:10:00Z",
+      "source_id": "pv-magazine-de",
+      "language": "de",
+      "summary": "Durchs Nadelöhr ins Netz Wer über Batteriespeicher an Solarparks spricht, landet schnell bei der Frage: Was erlaubt das Förderrecht? Die größte Hürde ist aber oft nicht die Förderung, sondern der Zugang zum Netz. Damit rückt ein bislang unterschätzter Vermögenswert in den Mittelpunkt: der bereits genehmigte Netzanschlusspunkt eines bestehenden Erzeugungsparks, wie René Kautz, CCO der Aream Group, ",
+      "tags": [],
+      "regions": []
+    },
+    {
+      "id": "393f074275cacbc8990e6714",
+      "title": "Cyberangriff: LG stoppt weltweite Batterieproduktion",
+      "url": "https://www.tagesschau.de/wirtschaft/lg-batterieproduktion-stopp-cyberangriff-100.html",
+      "published_at": "2026-12-07T08:08:11Z",
+      "source_id": "tagesschau-wirtschaft",
+      "language": "de",
+      "summary": "Cyberangriff: LG stoppt weltweite Batterieproduktion Ein Cyberangriff legt den Batteriehersteller LG Energy Solution lahm. Die Produktion wurde weltweit gestoppt, die wirtschaftlichen Folgen sind aktuell nicht absehbar. Das setzt auch die Aktie unter Druck.",
+      "tags": [],
+      "regions": []
+    },
+    {
+      "id": "8bbf3c3f1a55418947b4e61e",
+      "title": "Südkorea: LG stoppt weltweite Batterieproduktion wegen eines Cyberangriffs",
+      "url": "https://rp-online.de/wirtschaft/cyberangriff-lg-stoppt-weltweite-batterieproduktion_aid-159604619",
+      "published_at": "2026-12-07T06:48:00Z",
+      "source_id": "rp-online-wirtschaft",
+      "language": "de",
+      "summary": "Südkorea: LG stoppt weltweite Batterieproduktion wegen eines Cyberangriffs Nach einem Cyberangriff hat LG Energy Solution seine Produktion an allen Standorten gestoppt. Das südkoreanische Unternehmen ist einer der führenden Batterieproduzenten für Elektroautos.",
+      "tags": [
+        "industrie"
+      ],
+      "regions": []
+    },
+    {
+      "id": "df7f2ca25d1f3024edf1db33",
+      "title": "LG stoppt nach Cyberangriff weltweite Batterieproduktion",
+      "url": "https://www.rnd.de/wirtschaft/lg-stoppt-nach-cyberangriff-weltweite-batterieproduktion-KVM2USXLMFDFFLAZRPBUSDAMRU.html",
+      "published_at": "2026-12-07T06:21:08Z",
+      "source_id": "rnd-wirtschaft",
+      "language": "de",
+      "summary": "LG stoppt nach Cyberangriff weltweite Batterieproduktion Nach einem Cyberangriff hat einer der führenden Batterieproduzenten für Elektroautos seine Produktion an allen Standorten gestoppt. Das südkoreanische Unternehmen LG Energy Solution will damit eine Ausbreitung des Schadens verhindern.",
+      "tags": [
+        "industrie"
+      ],
+      "regions": []
+    },
+    {
+      "id": "aaa788a674e606d2f88f65e7",
+      "title": "Elektromobilität: Batteriehersteller LG stoppt nach Cyberangriff Produktion weltweit",
+      "url": "https://www.zeit.de/wirtschaft/2026-12/lg-energy-solution-cyberangriff-produktion-stopp-tesla-gxe",
+      "published_at": "2026-12-07T06:04:40Z",
+      "source_id": "zeit-wirtschaft",
+      "language": "de",
+      "summary": "Elektromobilität: Batteriehersteller LG stoppt nach Cyberangriff Produktion weltweit LG Energy Solution wurde Ziel eines Hackerangriffs. Der Batteriehersteller stellte daraufhin die Produktion in allen Werken weltweit ein und schaltete Netzwerksysteme ab.",
+      "tags": [],
+      "regions": []
+    },
+    {
       "id": "b02fd07bcb598e40c79f9eba",
       "title": "Wo die Energiewende gerade in Fahrt kommt",
       "url": "https://www.tagesschau.de/wirtschaft/energie/energiewende-strom-speicher-100.html",
@@ -9,87 +158,6 @@
       "source_id": "tagesschau-wirtschaft",
       "language": "de",
       "summary": "Wo die Energiewende gerade in Fahrt kommt In Norddeutschland wird Wasserstoff aus Windstrom erzeugt, in ehemaligen Gaskavernen wird er eingelagert, und auf dem Gelände früherer Atomkraftwerke entstehen Stromspeicher. Ist Deutschland auf dem Weg in ein neues Energiezeitalter? Von L.-M. Hiltscher.",
-      "tags": [],
-      "regions": []
-    },
-    {
-      "id": "ace3edb89ee451d92d0cf541",
-      "title": "Fehlzündungen für E-Autos: Mercedes patentiert flammendes Auspuffrohr mit Nebelmaschine",
-      "url": "https://www.golem.de/news/fehlzuendungen-fuer-e-autos-mercedes-patentiert-flammendes-auspuffrohr-mit-nebelmaschine-2612-216056.html",
-      "published_at": "2026-12-06T10:25:02Z",
-      "source_id": "golem-rss",
-      "language": "de",
-      "summary": "Fehlzündungen für E-Autos: Mercedes patentiert flammendes Auspuffrohr mit Nebelmaschine Elektroautos könnten künftig nicht nur die Motorgeräusche von Verbrennern imitieren. Selbst Flammen und Rauch könnten aus einem Fake-Auspuff kommen. ( Elektroauto , Politik )",
-      "tags": [],
-      "regions": []
-    },
-    {
-      "id": "337fcce4231aafe2becdd6e6",
-      "title": "Nachbau: Oldtimer Bentley Blower als E-Auto",
-      "url": "https://www.golem.de/news/nachbau-oldtimer-bentley-blower-als-e-auto-2612-216049.html",
-      "published_at": "2026-12-05T13:45:02Z",
-      "source_id": "golem-rss",
-      "language": "de",
-      "summary": "Nachbau: Oldtimer Bentley Blower als E-Auto Bentleys Blower von 1929 kehrt zurück. Die Neuauflage fährt elektrisch, ist straßenzugelassen und deutlich kleiner als das Original. ( Elektroauto , Auto )",
-      "tags": [],
-      "regions": []
-    },
-    {
-      "id": "6c977f5bae5e2a1d32eb36b0",
-      "title": "Autonomes Fahren: Musk räumt Chipfehler in Millionen Tesla-Autos ein",
-      "url": "https://www.golem.de/news/autonomes-fahren-musk-raeumt-chipfehler-in-millionen-tesla-autos-ein-2612-216042.html",
-      "published_at": "2026-12-05T10:28:01Z",
-      "source_id": "golem-rss",
-      "language": "de",
-      "summary": "Autonomes Fahren: Musk räumt Chipfehler in Millionen Tesla-Autos ein Ein Designfehler bremst die Fahrcomputer von rund vier Millionen Elektroautos aus. Tesla hatte den Käufern autonomes Fahren versprochen. ( Tesla , Elektroauto )",
-      "tags": [],
-      "regions": []
-    },
-    {
-      "id": "6afdddc90dd6343abff540d4",
-      "title": "Autonomes Taxi: Cybercab-Start und Musks Wette mit MKBHD",
-      "url": "https://www.golem.de/news/autonomes-taxi-cybercab-start-und-musks-wette-mit-mkbhd-2612-216025.html",
-      "published_at": "2026-12-04T16:17:02Z",
-      "source_id": "golem-rss",
-      "language": "de",
-      "summary": "Autonomes Taxi: Cybercab-Start und Musks Wette mit MKBHD Die ersten Cybercab-Verkäufe sollen auch eine Wette mit einem Youtuber entscheiden. Fragen zu Versicherung und Flottenbetrieb lässt Elon Musk offen. ( Cybercab , Elektroauto )",
-      "tags": [],
-      "regions": []
-    },
-    {
-      "id": "d77019e60a3eae50f64404b3",
-      "title": "„Bild“-Bericht zurückgewiesen: Klingbeil dementiert Pläne für Kfz-Steuer für Elektroautos",
-      "url": "https://rp-online.de/politik/deutschland/klingbeil-dementiert-plaene-fuer-kfz-steuer-fuer-elektroautos_aid-159476831",
-      "published_at": "2026-12-04T14:27:00Z",
-      "source_id": "rp-online-wirtschaft",
-      "language": "de",
-      "summary": "„Bild“-Bericht zurückgewiesen: Klingbeil dementiert Pläne für Kfz-Steuer für Elektroautos Ein Medienbericht hat die Fahrer von Elektroautos aufgeschreckt: Angeblich plane Finanzminister Klingbeil bereits eine Kfz-Steuer auf E-Autos. Das stimmt nicht, sagt das Ministerium. Allerdings sinken die Steuereinnahmen – was laut einem Ministeriumspapier ab 2031 Handeln erfordert.",
-      "tags": [
-        "politik"
-      ],
-      "regions": []
-    },
-    {
-      "id": "472818d7e9363a80691e724d",
-      "title": "Familienunternehmen bringt 80,5 Megawattstunden-Graustromspeicher ans Netz",
-      "url": "https://www.pv-magazine.de/2026/12/04/familienunternehmen-bringt-805-megawattstunden-graustromspeicher-ans-netz/",
-      "published_at": "2026-12-04T11:33:43Z",
-      "source_id": "pv-magazine-de",
-      "language": "de",
-      "summary": "Familienunternehmen bringt 80,5 Megawattstunden-Graustromspeicher ans Netz Die mittelständische Unternehmensgruppe Energiebauern baut damit ihren Bestand an großen Batteriespeichern auf mehr als 640 Megawattstunden aus. Sie plant weitere Investitionen in den nächsten zwei Jahren.",
-      "tags": [
-        "industrie"
-      ],
-      "regions": []
-    },
-    {
-      "id": "6733668cc8ddb5ac795a7b01",
-      "title": "Maxsolar und Incommodities schließen 7-Jahres-Hybrid-PPA ab",
-      "url": "https://www.pv-magazine.de/2026/12/04/maxsolar-und-incommodities-schliessen-7-jahres-hybrid-ppa-ab/",
-      "published_at": "2026-12-04T09:51:10Z",
-      "source_id": "pv-magazine-de",
-      "language": "de",
-      "summary": "Maxsolar und Incommodities schließen 7-Jahres-Hybrid-PPA ab Die Vereinbarung soll Anfang 2028 wirksam werden. Es handelt sich um einen Pay-as-injected-Hybrid-PPA für ein Photovoltaik-Kraftwerk mit 69 Megawatt sowie einen Batteriespeicher mit 30 Megawatt Leistung und 60 Megawattstunden Kapazität am selben Standort.",
       "tags": [],
       "regions": []
     }

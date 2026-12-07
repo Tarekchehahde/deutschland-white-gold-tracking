@@ -1,8 +1,8 @@
 {
   "schema_version": "0.3.0",
-  "generated_at_utc": "2026-12-07T00:14:06Z",
+  "generated_at_utc": "2026-12-07T16:58:42Z",
   "archive_article_cap": 3500,
-  "total_in_archive": 1127,
+  "total_in_archive": 1140,
   "articles_per_month": {
     "2026-05": 100,
     "2026-06": 162,
@@ -11,9 +11,158 @@
     "2026-09": 175,
     "2026-10": 176,
     "2026-11": 180,
-    "2026-12": 39
+    "2026-12": 52
   },
   "recent_for_ui": [
+    {
+      "id": "4b43d45612b7a8994b938522",
+      "title": "Forschungsprojekt „SUCCESSOR“ will Lithium-Mangan-Eisenphosphat-Batterien mit Energiedichte von 550 Wattstunden pro Liter entwickeln",
+      "url": "https://www.pv-magazine.de/2026/12/07/forschungsprojekt-successor-will-lithium-mangan-eisenphosphat-batterien-mit-energiedichte-von-550-wattstunden-pro-liter-entwickeln/",
+      "published_at": "2026-12-07T16:08:07Z",
+      "source_id": "pv-magazine-de",
+      "language": "de",
+      "summary": "Forschungsprojekt „SUCCESSOR“ will Lithium-Mangan-Eisenphosphat-Batterien mit Energiedichte von 550 Wattstunden pro Liter entwickeln Unter Leitung des österreichischen Austrian Institute of Technology AIT arbeiten 14 Partner aus Wissenschaft und Industrie entlang der gesamten Batterie-Wertschöpfungskette neue Materialien, Herstellungsverfahren und optimierte Zelltechnologien erforschen.",
+      "tags": [],
+      "regions": []
+    },
+    {
+      "id": "2bd48dbeac579bb7db90dcfa",
+      "title": "Betriebsrat alarmiert: Audi will weitere 12.500 Stellen streichen",
+      "url": "https://www.faz.net/aktuell/wirtschaft/unternehmen/audi-will-weitere-12-500-stellen-streichen-lichtblick-fuer-neckarsulm-201752541.html",
+      "published_at": "2026-12-07T16:00:00Z",
+      "source_id": "faz-aktuell",
+      "language": "de",
+      "summary": "Betriebsrat alarmiert: Audi will weitere 12.500 Stellen streichen Die Marke mit den vier Ringen beschließt ihre neue US-Fabrik und verhandelt über weitere Einsparungen. Für das gefährdete Werk in Neckarsulm gibt es aber eine Perspektive: ein Elektroauto.",
+      "tags": [
+        "industrie"
+      ],
+      "regions": []
+    },
+    {
+      "id": "0d975c1eda342d0fa6a1483c",
+      "title": "Wenn man FID-Frist verpasst – Batteriespeicher-Wirtschaftlichkeit unter AgNes-Regeln",
+      "url": "https://www.pv-magazine.de/2026/12/07/wenn-die-fid-frist-verstreicht-und-die-unsicherheit-bleibt/",
+      "published_at": "2026-12-07T14:45:00Z",
+      "source_id": "pv-magazine-de",
+      "language": "de",
+      "summary": "Wenn man FID-Frist verpasst – Batteriespeicher-Wirtschaftlichkeit unter AgNes-Regeln Viele Projektentwickler von Batteriespeichern versuchen, die finale Investitionsentscheidung bis Ende des Jahres zu erreichen. Doch was geschieht, wenn es nicht klappt? Henriette Weser und Xenia Ritzkowsky von Enervis erklären, welche Netzentgelte auf reguläre Projekte mit der AgNes-Reform zukommen werden und wie ",
+      "tags": [],
+      "regions": []
+    },
+    {
+      "id": "521dcf14374dc909698db47b",
+      "title": "Zulassungsstatistik: Mercedes profitiert stark vom Elektroauto-Boom",
+      "url": "https://www.golem.de/news/zulassungsstatistik-mercedes-profitiert-stark-vom-elektroauto-boom-2612-216089.html",
+      "published_at": "2026-12-07T14:09:01Z",
+      "source_id": "golem-rss",
+      "language": "de",
+      "summary": "Zulassungsstatistik: Mercedes profitiert stark vom Elektroauto-Boom VW hat 2026 schon mehr als 100.000 Elektroautos in Deutschland verkauft. Im November lag Mercedes jedoch nur knapp hinter den Wolfsburgern. ( Elektroauto , Tesla )",
+      "tags": [],
+      "regions": []
+    },
+    {
+      "id": "b4aacb612f790f94802bf3e7",
+      "title": "Cyberangriff: LG-Batteriesparte fährt Produktion wieder hoch",
+      "url": "https://www.heise.de/news/Cyberangriff-LG-Batteriesparte-faehrt-Produktion-wieder-hoch-11551415.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "published_at": "2026-12-07T12:26:00Z",
+      "source_id": "heise-news",
+      "language": "de",
+      "summary": "Cyberangriff: LG-Batteriesparte fährt Produktion wieder hoch Der südkoreanische LG-Konzern hat nach einem Cyberangriff die Akkuproduktion gestoppt. Sie läuft inzwischen langsam wieder an.",
+      "tags": [],
+      "regions": []
+    },
+    {
+      "id": "2477a7ebe43c01297b5f19b8",
+      "title": "Leapmotor B03X im Praxistest: Ein ID.Cross aus China, der VW wehtun dürfte",
+      "url": "https://www.golem.de/news/leapmotor-b03x-im-praxistest-ein-id-cross-aus-china-der-vw-wehtun-duerfte-2612-215981.html",
+      "published_at": "2026-12-07T11:00:02Z",
+      "source_id": "golem-rss",
+      "language": "de",
+      "summary": "Leapmotor B03X im Praxistest: Ein ID.Cross aus China, der VW wehtun dürfte Leapmotor bezeichnet den B03X als \"City-SUV\": Der Kleinwagen bietet viel Platz und kostet wesentlich weniger als der ID.Cross - hat aber ein Winterladeproblem. Ein Test von Tobias Költzsch ( Leapmotor , Elektroauto )",
+      "tags": [],
+      "regions": []
+    },
+    {
+      "id": "6f618ce98b7d9455b80e22e1",
+      "title": "LG Energy Solution nimmt die Batterieproduktion nach Cyberangriff teilweise wieder auf",
+      "url": "https://www.pv-magazine.de/2026/12/07/lg-energy-solution-nimmt-die-batterieproduktion-nach-cyberangriff-teilweise-wieder-auf/",
+      "published_at": "2026-12-07T10:35:50Z",
+      "source_id": "pv-magazine-de",
+      "language": "de",
+      "summary": "LG Energy Solution nimmt die Batterieproduktion nach Cyberangriff teilweise wieder auf Der südkoreanische Batteriehersteller stellte den Cyberangriff am Sonntag fest. LG Energy Solution nahm daraufhin vorübergehend 15 Produktionsstandorte weltweit vorübergehend außer Betrieb.",
+      "tags": [],
+      "regions": []
+    },
+    {
+      "id": "d9a606fc3d0f5e3f787b7a82",
+      "title": "Cloudsysteme attackiert: Cyberangriff legt gesamte Batterieproduktion von LG lahm",
+      "url": "https://www.golem.de/news/cloudsysteme-attackiert-cyberangriff-legt-gesamte-batterieproduktion-von-lg-lahm-2612-216069.html",
+      "published_at": "2026-12-07T08:59:02Z",
+      "source_id": "golem-rss",
+      "language": "de",
+      "summary": "Cloudsysteme attackiert: Cyberangriff legt gesamte Batterieproduktion von LG lahm Bei LG Energy Solution stehen nach einem Cyberangriff weltweit alle Produktionsstätten still. Auch andere Zweige der LG-Gruppe sind betroffen. ( Security , LG )",
+      "tags": [],
+      "regions": []
+    },
+    {
+      "id": "e6bcc307d6a3f012d589ddbf",
+      "title": "Durchs Nadelöhr ins Netz",
+      "url": "https://www.pv-magazine.de/2026/12/07/durchs-nadeloehr-ins-netz/",
+      "published_at": "2026-12-07T08:10:00Z",
+      "source_id": "pv-magazine-de",
+      "language": "de",
+      "summary": "Durchs Nadelöhr ins Netz Wer über Batteriespeicher an Solarparks spricht, landet schnell bei der Frage: Was erlaubt das Förderrecht? Die größte Hürde ist aber oft nicht die Förderung, sondern der Zugang zum Netz. Damit rückt ein bislang unterschätzter Vermögenswert in den Mittelpunkt: der bereits genehmigte Netzanschlusspunkt eines bestehenden Erzeugungsparks, wie René Kautz, CCO der Aream Group, ",
+      "tags": [],
+      "regions": []
+    },
+    {
+      "id": "393f074275cacbc8990e6714",
+      "title": "Cyberangriff: LG stoppt weltweite Batterieproduktion",
+      "url": "https://www.tagesschau.de/wirtschaft/lg-batterieproduktion-stopp-cyberangriff-100.html",
+      "published_at": "2026-12-07T08:08:11Z",
+      "source_id": "tagesschau-wirtschaft",
+      "language": "de",
+      "summary": "Cyberangriff: LG stoppt weltweite Batterieproduktion Ein Cyberangriff legt den Batteriehersteller LG Energy Solution lahm. Die Produktion wurde weltweit gestoppt, die wirtschaftlichen Folgen sind aktuell nicht absehbar. Das setzt auch die Aktie unter Druck.",
+      "tags": [],
+      "regions": []
+    },
+    {
+      "id": "8bbf3c3f1a55418947b4e61e",
+      "title": "Südkorea: LG stoppt weltweite Batterieproduktion wegen eines Cyberangriffs",
+      "url": "https://rp-online.de/wirtschaft/cyberangriff-lg-stoppt-weltweite-batterieproduktion_aid-159604619",
+      "published_at": "2026-12-07T06:48:00Z",
+      "source_id": "rp-online-wirtschaft",
+      "language": "de",
+      "summary": "Südkorea: LG stoppt weltweite Batterieproduktion wegen eines Cyberangriffs Nach einem Cyberangriff hat LG Energy Solution seine Produktion an allen Standorten gestoppt. Das südkoreanische Unternehmen ist einer der führenden Batterieproduzenten für Elektroautos.",
+      "tags": [
+        "industrie"
+      ],
+      "regions": []
+    },
+    {
+      "id": "df7f2ca25d1f3024edf1db33",
+      "title": "LG stoppt nach Cyberangriff weltweite Batterieproduktion",
+      "url": "https://www.rnd.de/wirtschaft/lg-stoppt-nach-cyberangriff-weltweite-batterieproduktion-KVM2USXLMFDFFLAZRPBUSDAMRU.html",
+      "published_at": "2026-12-07T06:21:08Z",
+      "source_id": "rnd-wirtschaft",
+      "language": "de",
+      "summary": "LG stoppt nach Cyberangriff weltweite Batterieproduktion Nach einem Cyberangriff hat einer der führenden Batterieproduzenten für Elektroautos seine Produktion an allen Standorten gestoppt. Das südkoreanische Unternehmen LG Energy Solution will damit eine Ausbreitung des Schadens verhindern.",
+      "tags": [
+        "industrie"
+      ],
+      "regions": []
+    },
+    {
+      "id": "aaa788a674e606d2f88f65e7",
+      "title": "Elektromobilität: Batteriehersteller LG stoppt nach Cyberangriff Produktion weltweit",
+      "url": "https://www.zeit.de/wirtschaft/2026-12/lg-energy-solution-cyberangriff-produktion-stopp-tesla-gxe",
+      "published_at": "2026-12-07T06:04:40Z",
+      "source_id": "zeit-wirtschaft",
+      "language": "de",
+      "summary": "Elektromobilität: Batteriehersteller LG stoppt nach Cyberangriff Produktion weltweit LG Energy Solution wurde Ziel eines Hackerangriffs. Der Batteriehersteller stellte daraufhin die Produktion in allen Werken weltweit ein und schaltete Netzwerksysteme ab.",
+      "tags": [],
+      "regions": []
+    },
     {
       "id": "b02fd07bcb598e40c79f9eba",
       "title": "Wo die Energiewende gerade in Fahrt kommt",
@@ -4461,151 +4610,6 @@
       "source_id": "pv-magazine-de",
       "language": "de",
       "summary": "Fraunhofer ISE startet Simulator für den Einfluss von Batteriespeichern auf die Strompreise Das Fraunhofer ISE hat seine Datenplattform Energy-Charts um einen frei zugänglichen Strompreissimulator erweitert. Nutzer können damit anhand realer Gebotsdaten untersuchen, wie sich zusätzliche Batteriespeicher auf die Preise am Day-Ahead-Markt und den Marktwert von Solar- und Windstrom ausgewirkt hätten.",
-      "tags": [],
-      "regions": []
-    },
-    {
-      "id": "a1cb55c7593f885caa441843",
-      "title": "Heimspeicher künftig mit Netzstrom laden und EEG-Förderung behalten",
-      "url": "https://www.heise.de/news/Bundesnetzagentur-erlaubt-flexible-Nutzung-von-Stromspeichern-mit-EEG-Foerderung-11472565.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "published_at": "2026-10-01T10:59:00Z",
-      "source_id": "heise-news",
-      "language": "de",
-      "summary": "Heimspeicher künftig mit Netzstrom laden und EEG-Förderung behalten Die Bundesnetzagentur beschließt mit MiSpeL neue Regeln: Batteriespeicher können künftig Solar- und Netzstrom flexibel nutzen, ohne die Förderung zu verlieren.",
-      "tags": [],
-      "regions": []
-    },
-    {
-      "id": "844482e33ea73034965e8601",
-      "title": "BMW plant kompaktes Elektroauto für Europa und kappt Managementstellen",
-      "url": "https://www.heise.de/news/BMW-kuerzt-Modellpalette-und-setzt-KI-fuer-hoehere-Profitabilitaet-ein-11472601.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "published_at": "2026-10-01T10:55:00Z",
-      "source_id": "heise-news",
-      "language": "de",
-      "summary": "BMW plant kompaktes Elektroauto für Europa und kappt Managementstellen BMW will mit weniger Modellen, Managementabbau, dem Einsatz von KI und einem neuen Elektroauto zurück zu alter Stärke. Den 2er Active Tourer trifft es zuerst.",
-      "tags": [],
-      "regions": []
-    },
-    {
-      "id": "d7a508b7627abcfc5b8cd01f",
-      "title": "Energiewende: Bundesnetzagentur erleichtert Stromhandel mit Heimspeichern",
-      "url": "https://www.volksfreund.de/nachrichten/wirtschaft/bundesnetzagentur-erleichtert-stromhandel-mit-heimspeichern_aid-155789173",
-      "published_at": "2026-10-01T10:54:20Z",
-      "source_id": "volksfreund",
-      "language": "de",
-      "summary": "Energiewende: Bundesnetzagentur erleichtert Stromhandel mit Heimspeichern Neue Regeln sollen helfen, dass Millionen Haushalte ihren Batteriespeicher flexibler nutzen und damit Geld sparen können. Auch das Zwei-Richtungs-Laden von Autos soll damit attraktiver werden.",
-      "tags": [],
-      "regions": []
-    },
-    {
-      "id": "081b1752b1ae852b2999a9e7",
-      "title": "Ohne Netzausbau: Batteriespeicher schaffen Platz im Stromnetz",
-      "url": "https://www.golem.de/news/stromsimulator-batteriespeicher-schaffen-platz-im-stromnetz-2610-213609.html",
-      "published_at": "2026-10-01T10:42:02Z",
-      "source_id": "golem-rss",
-      "language": "de",
-      "summary": "Ohne Netzausbau: Batteriespeicher schaffen Platz im Stromnetz Simulationen mit mehr Großspeichern im deutschen Stromnetz zeigen, dass der Strompreis insgesamt sinkt. Ein anderer Effekt ist noch wichtiger. ( Akku , Windkraft )",
-      "tags": [],
-      "regions": []
-    },
-    {
-      "id": "4504eb0a8b2f9086bba7baaf",
-      "title": "Mispel-Regulierung: Deutliche Erleichterungen für bidirektionales Laden",
-      "url": "https://www.golem.de/news/mispel-regulierung-deutliche-erleichterungen-fuer-bidirektionales-laden-2610-213610.html",
-      "published_at": "2026-10-01T10:15:02Z",
-      "source_id": "golem-rss",
-      "language": "de",
-      "summary": "Mispel-Regulierung: Deutliche Erleichterungen für bidirektionales Laden Die Bundesnetzagentur regelt erstmals das bidirektionale Laden. Damit können Speicher und E-Autos einfach eingebunden und abgerechnet werden. Ein Bericht von Friedhelm Greis ( Elektromobilität , Elektroauto )",
-      "tags": [],
-      "regions": []
-    },
-    {
-      "id": "2fd5682c06a212a4c0f01cd8",
-      "title": "Telekom bietet dynamischen Stromtarif von Rabot Energy mit Batteriespeicher an",
-      "url": "https://www.pv-magazine.de/2026/10/01/telekom-bietet-dynamischen-stromtarif-von-rabot-energy-mit-batteriespeicher-an/",
-      "published_at": "2026-10-01T09:55:00Z",
-      "source_id": "pv-magazine-de",
-      "language": "de",
-      "summary": "Telekom bietet dynamischen Stromtarif von Rabot Energy mit Batteriespeicher an Die Deutsche Telekom nimmt in Kooperation mit Rabot Energy drei Stromtarife in ihr Angebot auf. Stromlieferant und Vertragspartner ist Rabot Energy. Neben zwei Fixpreistarifen gibt es einen dynamischen Tarif mit Preisobergrenze, der sich optional mit einem kleinen Batteriespeicher kombinieren lässt.",
-      "tags": [],
-      "regions": []
-    },
-    {
-      "id": "5cfa8f1c06cd1a3a574ebac0",
-      "title": "Bundesnetzagentur beschließt MiSpeL-Regeln für Speicher und bidirektionales Laden",
-      "url": "https://www.pv-magazine.de/2026/10/01/bundesnetzagentur-beschliesst-mispel-regeln-fuer-speicher-und-bidirektionales-laden/",
-      "published_at": "2026-10-01T08:25:33Z",
-      "source_id": "pv-magazine-de",
-      "language": "de",
-      "summary": "Bundesnetzagentur beschließt MiSpeL-Regeln für Speicher und bidirektionales Laden Die Bundesnetzagentur hat am Donnerstag die Festlegung zur Marktintegration von Stromspeichern und Ladepunkten beschlossen. Damit können Speicher künftig Solar- und Netzstrom aufnehmen, ohne dass für den zwischengespeicherten Solarstrom die EEG-Förderung verloren geht. Für Haushalte mit Photovoltaik-Anlagen bis 30 Ki",
-      "tags": [],
-      "regions": []
-    },
-    {
-      "id": "6106e1affaa224de8db991b0",
-      "title": "Batteriespeicher-Boom lockt Spekulanten",
-      "url": "https://www.heise.de/news/Batteriespeicher-Boom-Warum-die-Branche-Spekulanten-anlockt-11472014.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "published_at": "2026-10-01T05:50:00Z",
-      "source_id": "heise-news",
-      "language": "de",
-      "summary": "Batteriespeicher-Boom lockt Spekulanten Große Batteriefarmen speichern Strom aus erneuerbaren Energien für die spätere Abgabe in die Netze. Das verspricht viel Geld und lockt Spekulanten an.",
-      "tags": [],
-      "regions": []
-    },
-    {
-      "id": "aea9594af2beecab9adafc24",
-      "title": "FWG Landau kritisiert geplante Fernwärmesatzung und fordert Verzicht auf Anschlusszwang",
-      "url": "https://www.pfalz-express.de/fwg-landau-kritisiert-geplante-fernwaermesatzung-und-fordert-verzicht-auf-anschlusszwang/",
-      "published_at": "2026-09-30T16:41:45Z",
-      "source_id": "pfalz-express",
-      "language": "de",
-      "summary": "FWG Landau kritisiert geplante Fernwärmesatzung und fordert Verzicht auf Anschlusszwang Landau. Die Freie Wählergruppe (FWG) Landau begrüßt grundsätzlich den Ausbau der Fernwärmeversorgung in der Stadt. Fernwärme aus Geothermie sei eine emissionsarme und nachhaltige Energieform, die langfristig Unabhängigkeit von fossilen Energieträgern schaffe, erklärte die Fraktion in einer Pressemitteilung vom ",
-      "tags": [],
-      "regions": [
-        "DE-RP"
-      ]
-    },
-    {
-      "id": "890cb4f6a8c74f0253ccc584",
-      "title": "Elektroauto: BMW kündigt Kompaktmodell der Neuen Klasse an",
-      "url": "https://www.golem.de/news/elektroauto-bmw-kuendigt-kompaktmodell-der-neuen-klasse-an-2609-213593.html",
-      "published_at": "2026-09-30T15:04:02Z",
-      "source_id": "golem-rss",
-      "language": "de",
-      "summary": "Elektroauto: BMW kündigt Kompaktmodell der Neuen Klasse an 2028 will BMW sein Elektroauto-Portfolio um ein Kompaktmodell erweitern. Außerdem könnte es für die USA einen Riesen-BMW geben. ( BMW , Elektroauto )",
-      "tags": [],
-      "regions": []
-    },
-    {
-      "id": "c684405dd8ebd70b1cb455e0",
-      "title": "Voltfang und Mangold Energy öffnen Großspeicher-Projekt für Privatanleger",
-      "url": "https://www.pv-magazine.de/2026/09/30/voltfang-und-mangold-energy-oeffnen-grossspeicher-projekt-fuer-privatanleger/",
-      "published_at": "2026-09-30T12:01:00Z",
-      "source_id": "pv-magazine-de",
-      "language": "de",
-      "summary": "Voltfang und Mangold Energy öffnen Großspeicher-Projekt für Privatanleger Im nordrhein-westfälischen Alsdorf entsteht ein Batteriespeicherpark, bei dem Privatpersonen einzelne Speichereinheiten direkt erwerben können. Insgesamt sind 50 Einheiten mit jeweils 100 Kilowatt Leistung und 261 Kilowattstunden Kapazität vorgesehen. Voltfang übernimmt den technischen Betrieb, Mangold Energy die Vermarktung",
-      "tags": [],
-      "regions": []
-    },
-    {
-      "id": "2974287a4e471a93dc805d15",
-      "title": "Serienproduktion gestartet: Teslas Semi ist ein aufgebohrter Cybertruck",
-      "url": "https://www.golem.de/news/serienproduktion-gestartet-teslas-semi-ist-ein-aufgebohrter-cybertruck-2609-213581.html",
-      "published_at": "2026-09-30T11:52:01Z",
-      "source_id": "golem-rss",
-      "language": "de",
-      "summary": "Serienproduktion gestartet: Teslas Semi ist ein aufgebohrter Cybertruck Nach jahrelangen Verzögerungen baut Tesla die ersten Semi in Serie. Der Elektro-Lkw nutzt wesentliche Komponenten des Cybertrucks. Ein Bericht von Friedhelm Greis ( Tesla , Elektroauto )",
-      "tags": [],
-      "regions": []
-    },
-    {
-      "id": "2fd89db8a711b5de3be86739",
-      "title": "Vattenfall übernimmt Vermarktung von deutschem Batteriespeicher-Portfolio mit 285 Megawatt",
-      "url": "https://www.pv-magazine.de/2026/09/30/vattenfall-uebernimmt-vermarktung-von-deutschem-batteriespeicher-portfolio-mit-285-megawatt/",
-      "published_at": "2026-09-30T09:55:00Z",
-      "source_id": "pv-magazine-de",
-      "language": "de",
-      "summary": "Vattenfall übernimmt Vermarktung von deutschem Batteriespeicher-Portfolio mit 285 Megawatt Der Energiekonzern hat langfristige Vermarktungsverträge für vier Großbatterien an verschiedenen Standorten in Deutschland abgeschlossen. Laut Vattenfall handelt es sich um das erste physische Batterieportfolio dieser Art in Europa. Die Speicher mit insgesamt 285 Megawatt Leistung sollen am Großhandelsmarkt ",
       "tags": [],
       "regions": []
     }
