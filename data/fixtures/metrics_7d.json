@@ -2,13 +2,13 @@
   "schema_version": "0.2.0",
   "articles_per_day": {
     "2026-12-06": 1,
-    "2026-12-07": 12
+    "2026-12-07": 4,
+    "2026-12-08": 4
   },
   "tag_counts": {
-    "industrie": 3
+    "industrie": 2
   },
   "by_source_category": {
-    "national": 12,
-    "regional": 1
+    "national": 9
   }
 }

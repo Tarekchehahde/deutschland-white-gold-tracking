@@ -1,8 +1,56 @@
 {
   "schema_version": "0.3.0",
   "month": "2026-12",
-  "article_count": 52,
+  "article_count": 56,
   "articles": [
+    {
+      "id": "88b623078fc6c27f8d349a72",
+      "title": "Elektromobilität: Polizei zieht E-Scooter mit Tempo 99 aus dem Verkehr",
+      "url": "https://www.golem.de/news/elektromobilitaet-polizei-zieht-e-scooter-mit-tempo-99-aus-dem-verkehr-2612-216141.html",
+      "published_at": "2026-12-08T15:07:01Z",
+      "source_id": "golem-rss",
+      "language": "de",
+      "summary": "Elektromobilität: Polizei zieht E-Scooter mit Tempo 99 aus dem Verkehr Die Polizei stoppt einen 15-Jährigen mit manipuliertem E-Scooter. In Bochum erreichte ein getunter E-Scooter sogar Tempo 119. ( Mobilität , Elektromobilität )",
+      "tags": [],
+      "regions": []
+    },
+    {
+      "id": "bfd90aa4e907d667472b8353",
+      "title": "Netzdienlicher 5-Stunden-Speicher in Bayern am Netz",
+      "url": "https://www.pv-magazine.de/2026/12/08/netzdienlicher-5-stunden-speicher-in-bayern-am-netz/",
+      "published_at": "2026-12-08T10:30:40Z",
+      "source_id": "pv-magazine-de",
+      "language": "de",
+      "summary": "Netzdienlicher 5-Stunden-Speicher in Bayern am Netz Maxsolar und Bayernwerk nahmen nach einem halben Jahr Bauzeit den Batteriespeicher mit 5 Megawatt Leistung und 25 Megawattstunden Kapazität in Betrieb. Es soll sich den Unternehmen zufolge um den ersten netzdienlichen Großspeicher im deutschen Verteilnetz handeln.",
+      "tags": [
+        "industrie"
+      ],
+      "regions": []
+    },
+    {
+      "id": "d4872badbe7983dc87d28f11",
+      "title": "Kyon Energy realisiert weiteren 203-Megawattstunden-Speicher in Deutschland",
+      "url": "https://www.pv-magazine.de/2026/12/08/kyon-energy-realisiert-weiteren-203-megawattstunden-speicher-in-deutschland/",
+      "published_at": "2026-12-08T09:38:16Z",
+      "source_id": "pv-magazine-de",
+      "language": "de",
+      "summary": "Kyon Energy realisiert weiteren 203-Megawattstunden-Speicher in Deutschland Bis 2028 soll der 2-Stunden-Batteriespeicher in Rheinland-Pfalz am Netz sein. Die Anlage wir an das Hochspannungsnetz von Amprion angeschlossen und befindet sich in der Nähe eines bestehenden Umspannwerks.",
+      "tags": [],
+      "regions": [
+        "DE-RP"
+      ]
+    },
+    {
+      "id": "8eeff7c96edb562571c108d9",
+      "title": "China führt strengere Fristen für den Netzanschluss von Erneuerbaren-Anlagen ein",
+      "url": "https://www.pv-magazine.de/2026/12/08/china-fuehrt-strengere-fristen-fuer-den-netzanschluss-von-erneuerbaren-anlagen-ein/",
+      "published_at": "2026-12-08T08:15:00Z",
+      "source_id": "pv-magazine-de",
+      "language": "de",
+      "summary": "China führt strengere Fristen für den Netzanschluss von Erneuerbaren-Anlagen ein Das Land hat strengere Vorschriften für den Netzzugang von Projekten im Bereich erneuerbare Energien und Energiespeicher erlassen und dabei verbindliche Anschlussfristen sowie strengere Durchsetzungsmechanismen festgelegt. Die Vorschriften, die am 1. Januar 2027 in Kraft treten, verpflichten die Netzbetreiber zudem, d",
+      "tags": [],
+      "regions": []
+    },
     {
       "id": "4b43d45612b7a8994b938522",
       "title": "Forschungsprojekt „SUCCESSOR“ will Lithium-Mangan-Eisenphosphat-Batterien mit Energiedichte von 550 Wattstunden pro Liter entwickeln",

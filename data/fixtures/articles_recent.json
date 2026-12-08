@@ -2,6 +2,54 @@
   "schema_version": "0.2.0",
   "articles": [
     {
+      "id": "88b623078fc6c27f8d349a72",
+      "title": "Elektromobilität: Polizei zieht E-Scooter mit Tempo 99 aus dem Verkehr",
+      "url": "https://www.golem.de/news/elektromobilitaet-polizei-zieht-e-scooter-mit-tempo-99-aus-dem-verkehr-2612-216141.html",
+      "published_at": "2026-12-08T15:07:01Z",
+      "source_id": "golem-rss",
+      "language": "de",
+      "summary": "Elektromobilität: Polizei zieht E-Scooter mit Tempo 99 aus dem Verkehr Die Polizei stoppt einen 15-Jährigen mit manipuliertem E-Scooter. In Bochum erreichte ein getunter E-Scooter sogar Tempo 119. ( Mobilität , Elektromobilität )",
+      "tags": [],
+      "regions": []
+    },
+    {
+      "id": "bfd90aa4e907d667472b8353",
+      "title": "Netzdienlicher 5-Stunden-Speicher in Bayern am Netz",
+      "url": "https://www.pv-magazine.de/2026/12/08/netzdienlicher-5-stunden-speicher-in-bayern-am-netz/",
+      "published_at": "2026-12-08T10:30:40Z",
+      "source_id": "pv-magazine-de",
+      "language": "de",
+      "summary": "Netzdienlicher 5-Stunden-Speicher in Bayern am Netz Maxsolar und Bayernwerk nahmen nach einem halben Jahr Bauzeit den Batteriespeicher mit 5 Megawatt Leistung und 25 Megawattstunden Kapazität in Betrieb. Es soll sich den Unternehmen zufolge um den ersten netzdienlichen Großspeicher im deutschen Verteilnetz handeln.",
+      "tags": [
+        "industrie"
+      ],
+      "regions": []
+    },
+    {
+      "id": "d4872badbe7983dc87d28f11",
+      "title": "Kyon Energy realisiert weiteren 203-Megawattstunden-Speicher in Deutschland",
+      "url": "https://www.pv-magazine.de/2026/12/08/kyon-energy-realisiert-weiteren-203-megawattstunden-speicher-in-deutschland/",
+      "published_at": "2026-12-08T09:38:16Z",
+      "source_id": "pv-magazine-de",
+      "language": "de",
+      "summary": "Kyon Energy realisiert weiteren 203-Megawattstunden-Speicher in Deutschland Bis 2028 soll der 2-Stunden-Batteriespeicher in Rheinland-Pfalz am Netz sein. Die Anlage wir an das Hochspannungsnetz von Amprion angeschlossen und befindet sich in der Nähe eines bestehenden Umspannwerks.",
+      "tags": [],
+      "regions": [
+        "DE-RP"
+      ]
+    },
+    {
+      "id": "8eeff7c96edb562571c108d9",
+      "title": "China führt strengere Fristen für den Netzanschluss von Erneuerbaren-Anlagen ein",
+      "url": "https://www.pv-magazine.de/2026/12/08/china-fuehrt-strengere-fristen-fuer-den-netzanschluss-von-erneuerbaren-anlagen-ein/",
+      "published_at": "2026-12-08T08:15:00Z",
+      "source_id": "pv-magazine-de",
+      "language": "de",
+      "summary": "China führt strengere Fristen für den Netzanschluss von Erneuerbaren-Anlagen ein Das Land hat strengere Vorschriften für den Netzzugang von Projekten im Bereich erneuerbare Energien und Energiespeicher erlassen und dabei verbindliche Anschlussfristen sowie strengere Durchsetzungsmechanismen festgelegt. Die Vorschriften, die am 1. Januar 2027 in Kraft treten, verpflichten die Netzbetreiber zudem, d",
+      "tags": [],
+      "regions": []
+    },
+    {
       "id": "4b43d45612b7a8994b938522",
       "title": "Forschungsprojekt „SUCCESSOR“ will Lithium-Mangan-Eisenphosphat-Batterien mit Energiedichte von 550 Wattstunden pro Liter entwickeln",
       "url": "https://www.pv-magazine.de/2026/12/07/forschungsprojekt-successor-will-lithium-mangan-eisenphosphat-batterien-mit-energiedichte-von-550-wattstunden-pro-liter-entwickeln/",
@@ -10,19 +58,6 @@
       "language": "de",
       "summary": "Forschungsprojekt „SUCCESSOR“ will Lithium-Mangan-Eisenphosphat-Batterien mit Energiedichte von 550 Wattstunden pro Liter entwickeln Unter Leitung des österreichischen Austrian Institute of Technology AIT arbeiten 14 Partner aus Wissenschaft und Industrie entlang der gesamten Batterie-Wertschöpfungskette neue Materialien, Herstellungsverfahren und optimierte Zelltechnologien erforschen.",
       "tags": [],
-      "regions": []
-    },
-    {
-      "id": "2bd48dbeac579bb7db90dcfa",
-      "title": "Betriebsrat alarmiert: Audi will weitere 12.500 Stellen streichen",
-      "url": "https://www.faz.net/aktuell/wirtschaft/unternehmen/audi-will-weitere-12-500-stellen-streichen-lichtblick-fuer-neckarsulm-201752541.html",
-      "published_at": "2026-12-07T16:00:00Z",
-      "source_id": "faz-aktuell",
-      "language": "de",
-      "summary": "Betriebsrat alarmiert: Audi will weitere 12.500 Stellen streichen Die Marke mit den vier Ringen beschließt ihre neue US-Fabrik und verhandelt über weitere Einsparungen. Für das gefährdete Werk in Neckarsulm gibt es aber eine Perspektive: ein Elektroauto.",
-      "tags": [
-        "industrie"
-      ],
       "regions": []
     },
     {
@@ -37,17 +72,6 @@
       "regions": []
     },
     {
-      "id": "521dcf14374dc909698db47b",
-      "title": "Zulassungsstatistik: Mercedes profitiert stark vom Elektroauto-Boom",
-      "url": "https://www.golem.de/news/zulassungsstatistik-mercedes-profitiert-stark-vom-elektroauto-boom-2612-216089.html",
-      "published_at": "2026-12-07T14:09:01Z",
-      "source_id": "golem-rss",
-      "language": "de",
-      "summary": "Zulassungsstatistik: Mercedes profitiert stark vom Elektroauto-Boom VW hat 2026 schon mehr als 100.000 Elektroautos in Deutschland verkauft. Im November lag Mercedes jedoch nur knapp hinter den Wolfsburgern. ( Elektroauto , Tesla )",
-      "tags": [],
-      "regions": []
-    },
-    {
       "id": "b4aacb612f790f94802bf3e7",
       "title": "Cyberangriff: LG-Batteriesparte fährt Produktion wieder hoch",
       "url": "https://www.heise.de/news/Cyberangriff-LG-Batteriesparte-faehrt-Produktion-wieder-hoch-11551415.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
@@ -56,74 +80,6 @@
       "language": "de",
       "summary": "Cyberangriff: LG-Batteriesparte fährt Produktion wieder hoch Der südkoreanische LG-Konzern hat nach einem Cyberangriff die Akkuproduktion gestoppt. Sie läuft inzwischen langsam wieder an.",
       "tags": [],
-      "regions": []
-    },
-    {
-      "id": "2477a7ebe43c01297b5f19b8",
-      "title": "Leapmotor B03X im Praxistest: Ein ID.Cross aus China, der VW wehtun dürfte",
-      "url": "https://www.golem.de/news/leapmotor-b03x-im-praxistest-ein-id-cross-aus-china-der-vw-wehtun-duerfte-2612-215981.html",
-      "published_at": "2026-12-07T11:00:02Z",
-      "source_id": "golem-rss",
-      "language": "de",
-      "summary": "Leapmotor B03X im Praxistest: Ein ID.Cross aus China, der VW wehtun dürfte Leapmotor bezeichnet den B03X als \"City-SUV\": Der Kleinwagen bietet viel Platz und kostet wesentlich weniger als der ID.Cross - hat aber ein Winterladeproblem. Ein Test von Tobias Költzsch ( Leapmotor , Elektroauto )",
-      "tags": [],
-      "regions": []
-    },
-    {
-      "id": "6f618ce98b7d9455b80e22e1",
-      "title": "LG Energy Solution nimmt die Batterieproduktion nach Cyberangriff teilweise wieder auf",
-      "url": "https://www.pv-magazine.de/2026/12/07/lg-energy-solution-nimmt-die-batterieproduktion-nach-cyberangriff-teilweise-wieder-auf/",
-      "published_at": "2026-12-07T10:35:50Z",
-      "source_id": "pv-magazine-de",
-      "language": "de",
-      "summary": "LG Energy Solution nimmt die Batterieproduktion nach Cyberangriff teilweise wieder auf Der südkoreanische Batteriehersteller stellte den Cyberangriff am Sonntag fest. LG Energy Solution nahm daraufhin vorübergehend 15 Produktionsstandorte weltweit vorübergehend außer Betrieb.",
-      "tags": [],
-      "regions": []
-    },
-    {
-      "id": "d9a606fc3d0f5e3f787b7a82",
-      "title": "Cloudsysteme attackiert: Cyberangriff legt gesamte Batterieproduktion von LG lahm",
-      "url": "https://www.golem.de/news/cloudsysteme-attackiert-cyberangriff-legt-gesamte-batterieproduktion-von-lg-lahm-2612-216069.html",
-      "published_at": "2026-12-07T08:59:02Z",
-      "source_id": "golem-rss",
-      "language": "de",
-      "summary": "Cloudsysteme attackiert: Cyberangriff legt gesamte Batterieproduktion von LG lahm Bei LG Energy Solution stehen nach einem Cyberangriff weltweit alle Produktionsstätten still. Auch andere Zweige der LG-Gruppe sind betroffen. ( Security , LG )",
-      "tags": [],
-      "regions": []
-    },
-    {
-      "id": "e6bcc307d6a3f012d589ddbf",
-      "title": "Durchs Nadelöhr ins Netz",
-      "url": "https://www.pv-magazine.de/2026/12/07/durchs-nadeloehr-ins-netz/",
-      "published_at": "2026-12-07T08:10:00Z",
-      "source_id": "pv-magazine-de",
-      "language": "de",
-      "summary": "Durchs Nadelöhr ins Netz Wer über Batteriespeicher an Solarparks spricht, landet schnell bei der Frage: Was erlaubt das Förderrecht? Die größte Hürde ist aber oft nicht die Förderung, sondern der Zugang zum Netz. Damit rückt ein bislang unterschätzter Vermögenswert in den Mittelpunkt: der bereits genehmigte Netzanschlusspunkt eines bestehenden Erzeugungsparks, wie René Kautz, CCO der Aream Group, ",
-      "tags": [],
-      "regions": []
-    },
-    {
-      "id": "393f074275cacbc8990e6714",
-      "title": "Cyberangriff: LG stoppt weltweite Batterieproduktion",
-      "url": "https://www.tagesschau.de/wirtschaft/lg-batterieproduktion-stopp-cyberangriff-100.html",
-      "published_at": "2026-12-07T08:08:11Z",
-      "source_id": "tagesschau-wirtschaft",
-      "language": "de",
-      "summary": "Cyberangriff: LG stoppt weltweite Batterieproduktion Ein Cyberangriff legt den Batteriehersteller LG Energy Solution lahm. Die Produktion wurde weltweit gestoppt, die wirtschaftlichen Folgen sind aktuell nicht absehbar. Das setzt auch die Aktie unter Druck.",
-      "tags": [],
-      "regions": []
-    },
-    {
-      "id": "8bbf3c3f1a55418947b4e61e",
-      "title": "Südkorea: LG stoppt weltweite Batterieproduktion wegen eines Cyberangriffs",
-      "url": "https://rp-online.de/wirtschaft/cyberangriff-lg-stoppt-weltweite-batterieproduktion_aid-159604619",
-      "published_at": "2026-12-07T06:48:00Z",
-      "source_id": "rp-online-wirtschaft",
-      "language": "de",
-      "summary": "Südkorea: LG stoppt weltweite Batterieproduktion wegen eines Cyberangriffs Nach einem Cyberangriff hat LG Energy Solution seine Produktion an allen Standorten gestoppt. Das südkoreanische Unternehmen ist einer der führenden Batterieproduzenten für Elektroautos.",
-      "tags": [
-        "industrie"
-      ],
       "regions": []
     },
     {
