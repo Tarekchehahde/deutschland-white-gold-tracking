@@ -1,8 +1,67 @@
 {
   "schema_version": "0.3.0",
   "month": "2026-12",
-  "article_count": 57,
+  "article_count": 62,
   "articles": [
+    {
+      "id": "f389bc0742cf7f20fb17f8d8",
+      "title": "Eve Energy: Rennakku vom BMW-Zulieferer soll in 36 Sekunden voll sein",
+      "url": "https://www.golem.de/news/eve-energy-rennakku-vom-bmw-zulieferer-soll-in-36-sekunden-voll-sein-2612-216197.html",
+      "published_at": "2026-12-09T17:54:02Z",
+      "source_id": "golem-rss",
+      "language": "de",
+      "summary": "Eve Energy: Rennakku vom BMW-Zulieferer soll in 36 Sekunden voll sein Eve Energy stellt einen Rennakku vor, der in 36 Sekunden voll sein soll. Unabhängige Tests fehlen allerdings bislang. ( Akku , Elektroauto )",
+      "tags": [],
+      "regions": []
+    },
+    {
+      "id": "064bc14aeee6ec1a9e3fa31c",
+      "title": "Mercedes-AMG C 53 vorgestellt: Elektrische C-Klasse von AMG kommt mit 680 PS",
+      "url": "https://www.golem.de/news/mercedes-amg-c-53-vorgestellt-elektrische-c-klasse-von-amg-kommt-mit-680-ps-2612-216196.html",
+      "published_at": "2026-12-09T17:35:02Z",
+      "source_id": "golem-rss",
+      "language": "de",
+      "summary": "Mercedes-AMG C 53 vorgestellt: Elektrische C-Klasse von AMG kommt mit 680 PS Die AMG-Version der elektrischen C-Klasse von Mercedes verfügt über deutlich mehr Leistung. Das macht sich am Preis bemerkbar. ( Mercedes Benz , Elektroauto )",
+      "tags": [],
+      "regions": []
+    },
+    {
+      "id": "d28075b46463ba8ea8689ab3",
+      "title": "Suena-Studie: Graustrom-Batteriespeicher mit Photovoltaik erzielen fast gleich hohe Erlöse wie Stand-alone",
+      "url": "https://www.pv-magazine.de/2026/12/09/suena-studie-graustrom-batteriespeicher-mit-photovoltaik-erzielen-fast-gleich-hohe-erloese-wie-stand-alone/",
+      "published_at": "2026-12-09T16:06:53Z",
+      "source_id": "pv-magazine-de",
+      "language": "de",
+      "summary": "Suena-Studie: Graustrom-Batteriespeicher mit Photovoltaik erzielen fast gleich hohe Erlöse wie Stand-alone Der Abstand zwischen einem Batteriespeicher in Co-Location ist gegenüber einer Erhebung aus dem Vorjahr nochmals deutlich geringer geworden und beträgt nur noch knapp vier Prozent. Eine Umgehung der sogenannten Clear-Sky-Vorgabe bringt dabei einen großen Vorteil. In absoluten Zahlen sind die ",
+      "tags": [],
+      "regions": []
+    },
+    {
+      "id": "43f3a720f3eb15b965505c7a",
+      "title": "Probefahrt ID.Aura T6: Ein E-Auto, das VW in China wieder hoffen lässt",
+      "url": "https://www.golem.de/news/probefahrt-id-aura-t6-ein-e-auto-das-vw-in-china-wieder-hoffen-laesst-2612-216140.html",
+      "published_at": "2026-12-09T08:46:02Z",
+      "source_id": "golem-rss",
+      "language": "de",
+      "summary": "Probefahrt ID.Aura T6: Ein E-Auto, das VW in China wieder hoffen lässt Ein VW lenkt uns durch das Verkehrschaos von Guangzhou. Der ID. Aura T6 zeigt, was Volkswagen in China inzwischen auch ohne Xpeng leisten kann. Ein Bericht von Dirk Kunde ( VW , Elektroauto )",
+      "tags": [
+        "exploration"
+      ],
+      "regions": []
+    },
+    {
+      "id": "f3b6d818af8aba3066247c9e",
+      "title": "Tesla installiert 372 „Megapacks“ in niederländischem 1,4-GWh-Energiespeicher",
+      "url": "https://www.heise.de/news/Tesla-installiert-372-Megapacks-in-niederlaendischem-1-4-GWh-Energiespeicher-11554173.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "published_at": "2026-12-09T08:24:00Z",
+      "source_id": "heise-news",
+      "language": "de",
+      "summary": "Tesla installiert 372 „Megapacks“ in niederländischem 1,4-GWh-Energiespeicher Im niederländischen Vlissingen entsteht eine große Batteriespeicheranlage. Tesla setzt das Projekt im Auftrag des Energieunternehmens Return um.",
+      "tags": [
+        "industrie"
+      ],
+      "regions": []
+    },
     {
       "id": "e96326ea2f1d8366a500d062",
       "title": "Flex-Platine für 18650: Ladestandsanzeige direkt auf der Akkuzelle",

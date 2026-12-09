@@ -2,13 +2,14 @@
   "schema_version": "0.2.0",
   "articles_per_day": {
     "2026-12-06": 1,
-    "2026-12-07": 3,
-    "2026-12-08": 5
+    "2026-12-08": 1,
+    "2026-12-09": 5
   },
   "tag_counts": {
-    "industrie": 2
+    "exploration": 1,
+    "industrie": 1
   },
   "by_source_category": {
-    "national": 9
+    "national": 7
   }
 }
