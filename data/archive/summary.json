@@ -1,8 +1,8 @@
 {
   "schema_version": "0.3.0",
-  "generated_at_utc": "2026-12-08T16:42:34Z",
+  "generated_at_utc": "2026-12-09T03:44:53Z",
   "archive_article_cap": 3500,
-  "total_in_archive": 1144,
+  "total_in_archive": 1145,
   "articles_per_month": {
     "2026-05": 100,
     "2026-06": 162,
@@ -11,9 +11,20 @@
     "2026-09": 175,
     "2026-10": 176,
     "2026-11": 180,
-    "2026-12": 56
+    "2026-12": 57
   },
   "recent_for_ui": [
+    {
+      "id": "e96326ea2f1d8366a500d062",
+      "title": "Flex-Platine für 18650: Ladestandsanzeige direkt auf der Akkuzelle",
+      "url": "https://www.heise.de/news/Flex-Platine-fuer-18650-Ladestandsanzeige-direkt-auf-der-Akkuzelle-11553669.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "published_at": "2026-12-08T16:53:00Z",
+      "source_id": "heise-news",
+      "language": "de",
+      "summary": "Flex-Platine für 18650: Ladestandsanzeige direkt auf der Akkuzelle Eine 5 mm schmale Flex-Platine verhilft einer 18650-Zelle zu ihrem eigenen Ladestandanzeiger. Mittels Taster, vier LEDs und einem einzigen Chip.",
+      "tags": [],
+      "regions": []
+    },
     {
       "id": "88b623078fc6c27f8d349a72",
       "title": "Elektromobilität: Polizei zieht E-Scooter mit Tempo 99 aus dem Verkehr",
@@ -4602,19 +4613,6 @@
       "language": "de",
       "summary": "Nach Schießerei: Tesla-Fahrer können im Notfall mit angeschlossenem Ladekabel wegfahren Tesla hat einen Notfall-Wegfahrmodus für seine Autos vorgestellt: Im Ernstfall können Tesla-Fahrer mit angeschlossenem Ladekabel losfahren. ( Tesla , Elektroauto )",
       "tags": [],
-      "regions": []
-    },
-    {
-      "id": "3492621ca13d65bc2f087f80",
-      "title": "Ista übernimmt Photovoltaik- und Wärmepumpen-Anbieter Homenergy",
-      "url": "https://www.pv-magazine.de/2026/10/02/ista-uebernimmt-photovoltaik-und-waermepumpen-anbieter-homenergy/",
-      "published_at": "2026-10-02T08:26:18Z",
-      "source_id": "pv-magazine-de",
-      "language": "de",
-      "summary": "Ista übernimmt Photovoltaik- und Wärmepumpen-Anbieter Homenergy Der Energie- und Immobiliendienstleister Ista will mit der Akquisition von Homenergy sein Geschäft mit integrierten Energielösungen für Gebäude ausbauen. Das 2022 gegründete Unternehmen plant und installiert unter anderem Photovoltaik-Anlagen, Wärmepumpen und Batteriespeicher.",
-      "tags": [
-        "industrie"
-      ],
       "regions": []
     }
   ]

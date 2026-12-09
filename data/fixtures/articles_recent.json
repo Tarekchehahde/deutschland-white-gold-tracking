@@ -2,6 +2,17 @@
   "schema_version": "0.2.0",
   "articles": [
     {
+      "id": "e96326ea2f1d8366a500d062",
+      "title": "Flex-Platine für 18650: Ladestandsanzeige direkt auf der Akkuzelle",
+      "url": "https://www.heise.de/news/Flex-Platine-fuer-18650-Ladestandsanzeige-direkt-auf-der-Akkuzelle-11553669.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "published_at": "2026-12-08T16:53:00Z",
+      "source_id": "heise-news",
+      "language": "de",
+      "summary": "Flex-Platine für 18650: Ladestandsanzeige direkt auf der Akkuzelle Eine 5 mm schmale Flex-Platine verhilft einer 18650-Zelle zu ihrem eigenen Ladestandanzeiger. Mittels Taster, vier LEDs und einem einzigen Chip.",
+      "tags": [],
+      "regions": []
+    },
+    {
       "id": "88b623078fc6c27f8d349a72",
       "title": "Elektromobilität: Polizei zieht E-Scooter mit Tempo 99 aus dem Verkehr",
       "url": "https://www.golem.de/news/elektromobilitaet-polizei-zieht-e-scooter-mit-tempo-99-aus-dem-verkehr-2612-216141.html",
@@ -68,17 +79,6 @@
       "source_id": "pv-magazine-de",
       "language": "de",
       "summary": "Wenn man FID-Frist verpasst – Batteriespeicher-Wirtschaftlichkeit unter AgNes-Regeln Viele Projektentwickler von Batteriespeichern versuchen, die finale Investitionsentscheidung bis Ende des Jahres zu erreichen. Doch was geschieht, wenn es nicht klappt? Henriette Weser und Xenia Ritzkowsky von Enervis erklären, welche Netzentgelte auf reguläre Projekte mit der AgNes-Reform zukommen werden und wie ",
-      "tags": [],
-      "regions": []
-    },
-    {
-      "id": "b4aacb612f790f94802bf3e7",
-      "title": "Cyberangriff: LG-Batteriesparte fährt Produktion wieder hoch",
-      "url": "https://www.heise.de/news/Cyberangriff-LG-Batteriesparte-faehrt-Produktion-wieder-hoch-11551415.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "published_at": "2026-12-07T12:26:00Z",
-      "source_id": "heise-news",
-      "language": "de",
-      "summary": "Cyberangriff: LG-Batteriesparte fährt Produktion wieder hoch Der südkoreanische LG-Konzern hat nach einem Cyberangriff die Akkuproduktion gestoppt. Sie läuft inzwischen langsam wieder an.",
       "tags": [],
       "regions": []
     },
