@@ -1,8 +1,8 @@
 {
   "schema_version": "0.3.0",
-  "generated_at_utc": "2026-12-09T03:44:53Z",
+  "generated_at_utc": "2026-12-09T18:57:10Z",
   "archive_article_cap": 3500,
-  "total_in_archive": 1145,
+  "total_in_archive": 1150,
   "articles_per_month": {
     "2026-05": 100,
     "2026-06": 162,
@@ -11,9 +11,68 @@
     "2026-09": 175,
     "2026-10": 176,
     "2026-11": 180,
-    "2026-12": 57
+    "2026-12": 62
   },
   "recent_for_ui": [
+    {
+      "id": "f389bc0742cf7f20fb17f8d8",
+      "title": "Eve Energy: Rennakku vom BMW-Zulieferer soll in 36 Sekunden voll sein",
+      "url": "https://www.golem.de/news/eve-energy-rennakku-vom-bmw-zulieferer-soll-in-36-sekunden-voll-sein-2612-216197.html",
+      "published_at": "2026-12-09T17:54:02Z",
+      "source_id": "golem-rss",
+      "language": "de",
+      "summary": "Eve Energy: Rennakku vom BMW-Zulieferer soll in 36 Sekunden voll sein Eve Energy stellt einen Rennakku vor, der in 36 Sekunden voll sein soll. Unabhängige Tests fehlen allerdings bislang. ( Akku , Elektroauto )",
+      "tags": [],
+      "regions": []
+    },
+    {
+      "id": "064bc14aeee6ec1a9e3fa31c",
+      "title": "Mercedes-AMG C 53 vorgestellt: Elektrische C-Klasse von AMG kommt mit 680 PS",
+      "url": "https://www.golem.de/news/mercedes-amg-c-53-vorgestellt-elektrische-c-klasse-von-amg-kommt-mit-680-ps-2612-216196.html",
+      "published_at": "2026-12-09T17:35:02Z",
+      "source_id": "golem-rss",
+      "language": "de",
+      "summary": "Mercedes-AMG C 53 vorgestellt: Elektrische C-Klasse von AMG kommt mit 680 PS Die AMG-Version der elektrischen C-Klasse von Mercedes verfügt über deutlich mehr Leistung. Das macht sich am Preis bemerkbar. ( Mercedes Benz , Elektroauto )",
+      "tags": [],
+      "regions": []
+    },
+    {
+      "id": "d28075b46463ba8ea8689ab3",
+      "title": "Suena-Studie: Graustrom-Batteriespeicher mit Photovoltaik erzielen fast gleich hohe Erlöse wie Stand-alone",
+      "url": "https://www.pv-magazine.de/2026/12/09/suena-studie-graustrom-batteriespeicher-mit-photovoltaik-erzielen-fast-gleich-hohe-erloese-wie-stand-alone/",
+      "published_at": "2026-12-09T16:06:53Z",
+      "source_id": "pv-magazine-de",
+      "language": "de",
+      "summary": "Suena-Studie: Graustrom-Batteriespeicher mit Photovoltaik erzielen fast gleich hohe Erlöse wie Stand-alone Der Abstand zwischen einem Batteriespeicher in Co-Location ist gegenüber einer Erhebung aus dem Vorjahr nochmals deutlich geringer geworden und beträgt nur noch knapp vier Prozent. Eine Umgehung der sogenannten Clear-Sky-Vorgabe bringt dabei einen großen Vorteil. In absoluten Zahlen sind die ",
+      "tags": [],
+      "regions": []
+    },
+    {
+      "id": "43f3a720f3eb15b965505c7a",
+      "title": "Probefahrt ID.Aura T6: Ein E-Auto, das VW in China wieder hoffen lässt",
+      "url": "https://www.golem.de/news/probefahrt-id-aura-t6-ein-e-auto-das-vw-in-china-wieder-hoffen-laesst-2612-216140.html",
+      "published_at": "2026-12-09T08:46:02Z",
+      "source_id": "golem-rss",
+      "language": "de",
+      "summary": "Probefahrt ID.Aura T6: Ein E-Auto, das VW in China wieder hoffen lässt Ein VW lenkt uns durch das Verkehrschaos von Guangzhou. Der ID. Aura T6 zeigt, was Volkswagen in China inzwischen auch ohne Xpeng leisten kann. Ein Bericht von Dirk Kunde ( VW , Elektroauto )",
+      "tags": [
+        "exploration"
+      ],
+      "regions": []
+    },
+    {
+      "id": "f3b6d818af8aba3066247c9e",
+      "title": "Tesla installiert 372 „Megapacks“ in niederländischem 1,4-GWh-Energiespeicher",
+      "url": "https://www.heise.de/news/Tesla-installiert-372-Megapacks-in-niederlaendischem-1-4-GWh-Energiespeicher-11554173.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "published_at": "2026-12-09T08:24:00Z",
+      "source_id": "heise-news",
+      "language": "de",
+      "summary": "Tesla installiert 372 „Megapacks“ in niederländischem 1,4-GWh-Energiespeicher Im niederländischen Vlissingen entsteht eine große Batteriespeicheranlage. Tesla setzt das Projekt im Auftrag des Energieunternehmens Return um.",
+      "tags": [
+        "industrie"
+      ],
+      "regions": []
+    },
     {
       "id": "e96326ea2f1d8366a500d062",
       "title": "Flex-Platine für 18650: Ladestandsanzeige direkt auf der Akkuzelle",
@@ -4557,61 +4616,6 @@
       "source_id": "sueddeutsche-wirtschaft",
       "language": "de",
       "summary": "Elektromobilität: Auf dem Land weiter Nachholbedarf bei öffentlichen Ladepunkten Die Zahl der Ladepunkte für E-Autos steigt stark. Auf dem Land ist allerdings vielerorts noch Luft nach oben.",
-      "tags": [],
-      "regions": []
-    },
-    {
-      "id": "0104a900a164efec989592bf",
-      "title": "Das E-Auto als Powerbank – jetzt geht es richtig los",
-      "url": "https://www.spiegel.de/mobilitaet/auto/das-e-auto-als-powerbank-jetzt-geht-es-richtig-los-a-56a73077-1e6a-40d1-a3bc-8c16082c9530",
-      "published_at": "2026-10-03T06:20:00Z",
-      "source_id": "spiegel-schlagzeilen",
-      "language": "de",
-      "summary": "Das E-Auto als Powerbank – jetzt geht es richtig los Seit Anfang Oktober gelten für das Laden von Elektroautos neue Regeln – sie haben revolutionäres Potenzial: Millionen Speicher könnten künftig das Stromnetz stabilisieren, wenn Wind und Sonne fehlen.",
-      "tags": [],
-      "regions": []
-    },
-    {
-      "id": "2e62246c4c0ace2dc8f593c2",
-      "title": "Surevive: Batteriespeicher übernehmen Systemverantwortung",
-      "url": "https://www.pv-magazine.de/2026/10/02/surevive-batteriespeicher-uebernehmen-systemverantwortung/",
-      "published_at": "2026-10-02T14:00:00Z",
-      "source_id": "pv-magazine-de",
-      "language": "de",
-      "summary": "Surevive: Batteriespeicher übernehmen Systemverantwortung Ein Konsortium erprobt die Nutzung netzbildender Wechselrichter von Batteriegroßspeichern auf Verteilnetzebene. Diese Aufgabe können – und müssen – solche Anlagen bald in großem Umfang übernehmen.",
-      "tags": [],
-      "regions": []
-    },
-    {
-      "id": "f751a66de839ebafd7ae9f67",
-      "title": "Dürresommer: Frankreichs Strommarkt gerät in Bewegung",
-      "url": "https://www.golem.de/news/duerresommer-frankreichs-strommarkt-geraet-in-bewegung-2610-213652.html",
-      "published_at": "2026-10-02T13:01:01Z",
-      "source_id": "golem-rss",
-      "language": "de",
-      "summary": "Dürresommer: Frankreichs Strommarkt gerät in Bewegung Hohe Temperaturen und fehlendes Wasser haben den von Atomstrom dominierten französischen Strommarkt verändert. Batteriespeicher profitieren davon. ( Atomkraft , Solarenergie )",
-      "tags": [],
-      "regions": []
-    },
-    {
-      "id": "daa8242bb50615aea9082021",
-      "title": "Solarauto: Aptera braucht 25 Millionen US-Dollar für Produktionsstart",
-      "url": "https://www.golem.de/news/solarauto-aptera-braucht-25-millionen-us-dollar-fuer-produktionsstart-2610-213655.html",
-      "published_at": "2026-10-02T12:18:01Z",
-      "source_id": "golem-rss",
-      "language": "de",
-      "summary": "Solarauto: Aptera braucht 25 Millionen US-Dollar für Produktionsstart Das Solarauto-Startup braucht weniger Kapital für den Produktionsstart als bisher geglaubt. Die finanzielle Situation bleibt aber herausfordernd. ( Elektroauto , Solarenergie )",
-      "tags": [],
-      "regions": []
-    },
-    {
-      "id": "c666f70ac73ada66ae5f5e62",
-      "title": "Nach Schießerei: Tesla-Fahrer können im Notfall mit angeschlossenem Ladekabel wegfahren",
-      "url": "https://www.golem.de/news/nach-schiesserei-tesla-fahrer-koennen-im-notfall-mit-angeschlossenem-ladekabel-wegfahren-2610-213647.html",
-      "published_at": "2026-10-02T10:10:01Z",
-      "source_id": "golem-rss",
-      "language": "de",
-      "summary": "Nach Schießerei: Tesla-Fahrer können im Notfall mit angeschlossenem Ladekabel wegfahren Tesla hat einen Notfall-Wegfahrmodus für seine Autos vorgestellt: Im Ernstfall können Tesla-Fahrer mit angeschlossenem Ladekabel losfahren. ( Tesla , Elektroauto )",
       "tags": [],
       "regions": []
     }
