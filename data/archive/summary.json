@@ -1,8 +1,8 @@
 {
   "schema_version": "0.3.0",
-  "generated_at_utc": "2026-12-10T07:37:55Z",
+  "generated_at_utc": "2026-12-10T20:52:30Z",
   "archive_article_cap": 3500,
-  "total_in_archive": 1150,
+  "total_in_archive": 1153,
   "articles_per_month": {
     "2026-05": 100,
     "2026-06": 162,
@@ -11,9 +11,47 @@
     "2026-09": 175,
     "2026-10": 176,
     "2026-11": 180,
-    "2026-12": 62
+    "2026-12": 65
   },
   "recent_for_ui": [
+    {
+      "id": "7cd0b205ec5a976563e30710",
+      "title": "25 Milliarden Euro: Deutsche Firma plant 1-Gigawatt-KI-Fabrik in Bulgarien",
+      "url": "https://www.golem.de/news/ki-infrastruktur-deutsche-firma-plant-1-gigawatt-ki-fabrik-in-bulgarien-2612-216251.html",
+      "published_at": "2026-12-10T17:25:02Z",
+      "source_id": "golem-rss",
+      "language": "de",
+      "summary": "25 Milliarden Euro: Deutsche Firma plant 1-Gigawatt-KI-Fabrik in Bulgarien Ein Münchner Unternehmen treibt ein KI-Megaprojekt auf dem Balkan voran. Hinter dem 25-Milliarden-Euro-Vorhaben steht der Neuling Brinell Compute. ( Rechenzentrum , Telekommunikation )",
+      "tags": [
+        "industrie"
+      ],
+      "regions": []
+    },
+    {
+      "id": "34637f639f883a84f1c78b61",
+      "title": "EU nimmt Photovoltaik-Wechselrichter ins Visier – Risikoreiche Abhängigkeiten sollen verringert werden",
+      "url": "https://www.pv-magazine.de/2026/12/10/eu-nimmt-photovoltaik-wechselrichter-ins-visier-risikoreiche-abhaengigkeiten-sollen-verringert-werden/",
+      "published_at": "2026-12-10T10:37:07Z",
+      "source_id": "pv-magazine-de",
+      "language": "de",
+      "summary": "EU nimmt Photovoltaik-Wechselrichter ins Visier – Risikoreiche Abhängigkeiten sollen verringert werden Die Europäische Kommission hat Wechselrichter als eine von zwei Lieferketten benannt, in denen im Rahmen ihres neuen „DiversifyEU“-Pakets schneller gehandelt werden muss. Sie verwies dabei auf die hohe Abhängigkeit von 80 Prozent bei Wechselrichtern für Photovoltaik-Anlagen und 60 Prozent bei Wec",
+      "tags": [
+        "industrie",
+        "politik"
+      ],
+      "regions": []
+    },
+    {
+      "id": "4d2f8e7d8b1ba128e0668c2d",
+      "title": "Terra One, Mirai Power, Greentech und Aukera sichern sich große Anteile an den 12,4-Gigawatt-Netzanschlusszusagen für Batteriespeicher",
+      "url": "https://www.pv-magazine.de/2026/12/10/terra-one-mirai-power-greentech-und-aukera-sichern-sich-grosse-anteile-an-den-124-gigawatt-netzanschlusszusagen-fuer-batteriespeicher/",
+      "published_at": "2026-12-10T09:31:21Z",
+      "source_id": "pv-magazine-de",
+      "language": "de",
+      "summary": "Terra One, Mirai Power, Greentech und Aukera sichern sich große Anteile an den 12,4-Gigawatt-Netzanschlusszusagen für Batteriespeicher Damit sind nun die Projektierer für 6,45 Gigawatt der neuen Batteriespeicher im Übertragungsnetz bekannt.",
+      "tags": [],
+      "regions": []
+    },
     {
       "id": "f389bc0742cf7f20fb17f8d8",
       "title": "Eve Energy: Rennakku vom BMW-Zulieferer soll in 36 Sekunden voll sein",
@@ -4583,39 +4621,6 @@
       "source_id": "golem-rss",
       "language": "de",
       "summary": "Elon Musk räumt ein: Teslas Robotaxis sehen nachts zu wenig Elon Musk hat Angst, dass Teslas Robotaxis Katzen überfahren. Grund dafür ist seine Haltung zur Sensorik. Lösen soll das Problem KI. ( Tesla , Elektroauto )",
-      "tags": [],
-      "regions": []
-    },
-    {
-      "id": "c650ac2a505cd84d473eb047",
-      "title": "Neustart bei Porsche: Autos, die keiner braucht",
-      "url": "https://www.faz.net/aktuell/wirtschaft/unternehmen/porsche-in-der-krise-michael-leiters-riskanter-verbrenner-kurs-accg-201268752.html",
-      "published_at": "2026-10-04T10:26:18Z",
-      "source_id": "faz-aktuell",
-      "language": "de",
-      "summary": "Neustart bei Porsche: Autos, die keiner braucht Die Krise von Porsche zeigt: Sportwagenfans haben keine Lust auf Elektroautos. Jetzt lässt der neue Chef mehr Verbrenner-Autos entwickeln. So riskiert er, die nächste Generation von Kunden zu verlieren.",
-      "tags": [],
-      "regions": []
-    },
-    {
-      "id": "6e00db250d32c99ac2a7f438",
-      "title": "Elektromobilität: Auf dem Land weiter Nachholbedarf bei öffentlichen Ladepunkten",
-      "url": "https://www.sueddeutsche.de/wirtschaft/ladesaeulen-e-autos-elektromobilitaet-ladepunkte-ladeinfrastruktur-li.3558156",
-      "published_at": "2026-10-04T09:04:58Z",
-      "source_id": "sueddeutsche-wirtschaft",
-      "language": "de",
-      "summary": "Elektromobilität: Auf dem Land weiter Nachholbedarf bei öffentlichen Ladepunkten Die Zahl der Ladepunkte für E-Autos steigt stark. Auf dem Land ist allerdings vielerorts noch Luft nach oben.",
-      "tags": [],
-      "regions": []
-    },
-    {
-      "id": "5e23bab97bce0ff2e23817b6",
-      "title": "Elektromobilität: Auf dem Land weiter Nachholbedarf bei öffentlichen Ladepunkten",
-      "url": "https://www.sueddeutsche.de/wirtschaft/ladesaeulen-e-autos-elektromobilitaet-infrastruktur-orte-probleme-li.3558156",
-      "published_at": "2026-10-04T09:04:58Z",
-      "source_id": "sueddeutsche-wirtschaft",
-      "language": "de",
-      "summary": "Elektromobilität: Auf dem Land weiter Nachholbedarf bei öffentlichen Ladepunkten Die Zahl der Ladepunkte für E-Autos steigt stark. Auf dem Land ist allerdings vielerorts noch Luft nach oben.",
       "tags": [],
       "regions": []
     }

@@ -2,6 +2,44 @@
   "schema_version": "0.3.0",
   "articles": [
     {
+      "id": "7cd0b205ec5a976563e30710",
+      "title": "25 Milliarden Euro: Deutsche Firma plant 1-Gigawatt-KI-Fabrik in Bulgarien",
+      "url": "https://www.golem.de/news/ki-infrastruktur-deutsche-firma-plant-1-gigawatt-ki-fabrik-in-bulgarien-2612-216251.html",
+      "published_at": "2026-12-10T17:25:02Z",
+      "source_id": "golem-rss",
+      "language": "de",
+      "summary": "25 Milliarden Euro: Deutsche Firma plant 1-Gigawatt-KI-Fabrik in Bulgarien Ein Münchner Unternehmen treibt ein KI-Megaprojekt auf dem Balkan voran. Hinter dem 25-Milliarden-Euro-Vorhaben steht der Neuling Brinell Compute. ( Rechenzentrum , Telekommunikation )",
+      "tags": [
+        "industrie"
+      ],
+      "regions": []
+    },
+    {
+      "id": "34637f639f883a84f1c78b61",
+      "title": "EU nimmt Photovoltaik-Wechselrichter ins Visier – Risikoreiche Abhängigkeiten sollen verringert werden",
+      "url": "https://www.pv-magazine.de/2026/12/10/eu-nimmt-photovoltaik-wechselrichter-ins-visier-risikoreiche-abhaengigkeiten-sollen-verringert-werden/",
+      "published_at": "2026-12-10T10:37:07Z",
+      "source_id": "pv-magazine-de",
+      "language": "de",
+      "summary": "EU nimmt Photovoltaik-Wechselrichter ins Visier – Risikoreiche Abhängigkeiten sollen verringert werden Die Europäische Kommission hat Wechselrichter als eine von zwei Lieferketten benannt, in denen im Rahmen ihres neuen „DiversifyEU“-Pakets schneller gehandelt werden muss. Sie verwies dabei auf die hohe Abhängigkeit von 80 Prozent bei Wechselrichtern für Photovoltaik-Anlagen und 60 Prozent bei Wec",
+      "tags": [
+        "industrie",
+        "politik"
+      ],
+      "regions": []
+    },
+    {
+      "id": "4d2f8e7d8b1ba128e0668c2d",
+      "title": "Terra One, Mirai Power, Greentech und Aukera sichern sich große Anteile an den 12,4-Gigawatt-Netzanschlusszusagen für Batteriespeicher",
+      "url": "https://www.pv-magazine.de/2026/12/10/terra-one-mirai-power-greentech-und-aukera-sichern-sich-grosse-anteile-an-den-124-gigawatt-netzanschlusszusagen-fuer-batteriespeicher/",
+      "published_at": "2026-12-10T09:31:21Z",
+      "source_id": "pv-magazine-de",
+      "language": "de",
+      "summary": "Terra One, Mirai Power, Greentech und Aukera sichern sich große Anteile an den 12,4-Gigawatt-Netzanschlusszusagen für Batteriespeicher Damit sind nun die Projektierer für 6,45 Gigawatt der neuen Batteriespeicher im Übertragungsnetz bekannt.",
+      "tags": [],
+      "regions": []
+    },
+    {
       "id": "f389bc0742cf7f20fb17f8d8",
       "title": "Eve Energy: Rennakku vom BMW-Zulieferer soll in 36 Sekunden voll sein",
       "url": "https://www.golem.de/news/eve-energy-rennakku-vom-bmw-zulieferer-soll-in-36-sekunden-voll-sein-2612-216197.html",
