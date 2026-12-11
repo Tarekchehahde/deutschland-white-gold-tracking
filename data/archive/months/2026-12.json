@@ -1,8 +1,21 @@
 {
   "schema_version": "0.3.0",
   "month": "2026-12",
-  "article_count": 65,
+  "article_count": 66,
   "articles": [
+    {
+      "id": "831da16dee810629d6362c1a",
+      "title": "Voltfang und GAIA planen Co-Location-Batteriespeicher für 500 Megawatt Photovoltaik-Leistung",
+      "url": "https://www.pv-magazine.de/2026/12/11/voltfang-und-gaia-planen-co-location-batteriespeicher-fuer-500-megawatt-photovoltaik-leistung/",
+      "published_at": "2026-12-11T08:30:00Z",
+      "source_id": "pv-magazine-de",
+      "language": "de",
+      "summary": "Voltfang und GAIA planen Co-Location-Batteriespeicher für 500 Megawatt Photovoltaik-Leistung Die beiden Unternehmen wollen bestehende und in Planung befindliche Solarparks mit Batteriespeichern ausstatten. Auch Co-Location für Windparks sowie Stand-alone-Speicher sind in Planung.",
+      "tags": [
+        "industrie"
+      ],
+      "regions": []
+    },
     {
       "id": "7cd0b205ec5a976563e30710",
       "title": "25 Milliarden Euro: Deutsche Firma plant 1-Gigawatt-KI-Fabrik in Bulgarien",

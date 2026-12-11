@@ -1,8 +1,8 @@
 {
   "schema_version": "0.3.0",
-  "generated_at_utc": "2026-12-10T20:52:30Z",
+  "generated_at_utc": "2026-12-11T09:14:40Z",
   "archive_article_cap": 3500,
-  "total_in_archive": 1153,
+  "total_in_archive": 1154,
   "articles_per_month": {
     "2026-05": 100,
     "2026-06": 162,
@@ -11,9 +11,22 @@
     "2026-09": 175,
     "2026-10": 176,
     "2026-11": 180,
-    "2026-12": 65
+    "2026-12": 66
   },
   "recent_for_ui": [
+    {
+      "id": "831da16dee810629d6362c1a",
+      "title": "Voltfang und GAIA planen Co-Location-Batteriespeicher für 500 Megawatt Photovoltaik-Leistung",
+      "url": "https://www.pv-magazine.de/2026/12/11/voltfang-und-gaia-planen-co-location-batteriespeicher-fuer-500-megawatt-photovoltaik-leistung/",
+      "published_at": "2026-12-11T08:30:00Z",
+      "source_id": "pv-magazine-de",
+      "language": "de",
+      "summary": "Voltfang und GAIA planen Co-Location-Batteriespeicher für 500 Megawatt Photovoltaik-Leistung Die beiden Unternehmen wollen bestehende und in Planung befindliche Solarparks mit Batteriespeichern ausstatten. Auch Co-Location für Windparks sowie Stand-alone-Speicher sind in Planung.",
+      "tags": [
+        "industrie"
+      ],
+      "regions": []
+    },
     {
       "id": "7cd0b205ec5a976563e30710",
       "title": "25 Milliarden Euro: Deutsche Firma plant 1-Gigawatt-KI-Fabrik in Bulgarien",
@@ -4610,17 +4623,6 @@
       "source_id": "pv-magazine-de",
       "language": "de",
       "summary": "Grünstromspeicher an Windparks: Was im Vergleich zu Photovoltaik anders ist Batteriespeicher an Solar- und Windparks – sogenannte Grünstromspeicher – gehören bei der Projektplanung zunehmend zum festen Bestandteil. Sie ermöglichen es, erneuerbare Erzeugung zeitlich zu verschieben, negative Preisphasen abzufedern und zusätzliche Vermarktungsspielräume zu erschließen. Doch obwohl Grünstromspeicher b",
-      "tags": [],
-      "regions": []
-    },
-    {
-      "id": "5bf29d5ebbe584125f7df3ae",
-      "title": "Elon Musk räumt ein: Teslas Robotaxis sehen nachts zu wenig",
-      "url": "https://www.golem.de/news/elon-musk-raeumt-ein-teslas-robotaxis-sehen-nachts-zu-wenig-2610-213685.html",
-      "published_at": "2026-10-04T13:05:02Z",
-      "source_id": "golem-rss",
-      "language": "de",
-      "summary": "Elon Musk räumt ein: Teslas Robotaxis sehen nachts zu wenig Elon Musk hat Angst, dass Teslas Robotaxis Katzen überfahren. Grund dafür ist seine Haltung zur Sensorik. Lösen soll das Problem KI. ( Tesla , Elektroauto )",
       "tags": [],
       "regions": []
     }
