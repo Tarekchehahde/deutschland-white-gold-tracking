@@ -2,6 +2,19 @@
   "schema_version": "0.2.0",
   "articles": [
     {
+      "id": "831da16dee810629d6362c1a",
+      "title": "Voltfang und GAIA planen Co-Location-Batteriespeicher für 500 Megawatt Photovoltaik-Leistung",
+      "url": "https://www.pv-magazine.de/2026/12/11/voltfang-und-gaia-planen-co-location-batteriespeicher-fuer-500-megawatt-photovoltaik-leistung/",
+      "published_at": "2026-12-11T08:30:00Z",
+      "source_id": "pv-magazine-de",
+      "language": "de",
+      "summary": "Voltfang und GAIA planen Co-Location-Batteriespeicher für 500 Megawatt Photovoltaik-Leistung Die beiden Unternehmen wollen bestehende und in Planung befindliche Solarparks mit Batteriespeichern ausstatten. Auch Co-Location für Windparks sowie Stand-alone-Speicher sind in Planung.",
+      "tags": [
+        "industrie"
+      ],
+      "regions": []
+    },
+    {
       "id": "7cd0b205ec5a976563e30710",
       "title": "25 Milliarden Euro: Deutsche Firma plant 1-Gigawatt-KI-Fabrik in Bulgarien",
       "url": "https://www.golem.de/news/ki-infrastruktur-deutsche-firma-plant-1-gigawatt-ki-fabrik-in-bulgarien-2612-216251.html",
@@ -36,17 +49,6 @@
       "source_id": "pv-magazine-de",
       "language": "de",
       "summary": "Terra One, Mirai Power, Greentech und Aukera sichern sich große Anteile an den 12,4-Gigawatt-Netzanschlusszusagen für Batteriespeicher Damit sind nun die Projektierer für 6,45 Gigawatt der neuen Batteriespeicher im Übertragungsnetz bekannt.",
-      "tags": [],
-      "regions": []
-    },
-    {
-      "id": "d28075b46463ba8ea8689ab3",
-      "title": "Suena-Studie: Graustrom-Batteriespeicher mit Photovoltaik erzielen fast gleich hohe Erlöse wie Stand-alone",
-      "url": "https://www.pv-magazine.de/2026/12/09/suena-studie-graustrom-batteriespeicher-mit-photovoltaik-erzielen-fast-gleich-hohe-erloese-wie-stand-alone/",
-      "published_at": "2026-12-09T16:06:53Z",
-      "source_id": "pv-magazine-de",
-      "language": "de",
-      "summary": "Suena-Studie: Graustrom-Batteriespeicher mit Photovoltaik erzielen fast gleich hohe Erlöse wie Stand-alone Der Abstand zwischen einem Batteriespeicher in Co-Location ist gegenüber einer Erhebung aus dem Vorjahr nochmals deutlich geringer geworden und beträgt nur noch knapp vier Prozent. Eine Umgehung der sogenannten Clear-Sky-Vorgabe bringt dabei einen großen Vorteil. In absoluten Zahlen sind die ",
       "tags": [],
       "regions": []
     },
