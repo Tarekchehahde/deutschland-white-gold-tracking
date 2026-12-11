@@ -1,8 +1,52 @@
 {
   "schema_version": "0.3.0",
   "month": "2026-12",
-  "article_count": 66,
+  "article_count": 70,
   "articles": [
+    {
+      "id": "7b195c3fa75c8c1ef8d3826f",
+      "title": "Zinc Five will Produktion und Vertrieb von Batteriespeichern in Europa stärken",
+      "url": "https://www.pv-magazine.de/2026/12/11/zinc-five-will-produktion-und-vertrieb-von-batteriespeichern-in-europa-staerken/",
+      "published_at": "2026-12-11T16:16:14Z",
+      "source_id": "pv-magazine-de",
+      "language": "de",
+      "summary": "Zinc Five will Produktion und Vertrieb von Batteriespeichern in Europa stärken In Kooperation mit dem Auftragsfertiger Hanza will der US-amerikanische Anbieter von Nickel-Zink-Batteriesystemen in Finnland eine Fertigung aufbauen. Vertrieb, Logistik und Kundenbetreuung soll die Europa-Zentrale in München koordinieren.",
+      "tags": [],
+      "regions": []
+    },
+    {
+      "id": "14cb896e2ada189f6c8d2a8b",
+      "title": "Finaler Countdown für Batterie-Investitionen mit Bestandsschutz",
+      "url": "https://www.pv-magazine.de/2026/12/11/finaler-countdown-fuer-batterie-investitionen-mit-bestandsschutz/",
+      "published_at": "2026-12-11T12:02:00Z",
+      "source_id": "pv-magazine-de",
+      "language": "de",
+      "summary": "Finaler Countdown für Batterie-Investitionen mit Bestandsschutz Der Countdown zur Erfüllung der Anforderungen für die finale Investitionsentscheidung (FID) für große Batteriespeicherprojekte läuft. Doch noch sind viele Fragen offen, die sich voraussichtlich erst mit der Veröffentlichung der Festlegung der neuen Allgemeinen Netzentgeltsystematik Strom (AgNes) beantworten lassen. Christof Aha, Anwal",
+      "tags": [],
+      "regions": []
+    },
+    {
+      "id": "52fa87275e11ef43471f52b8",
+      "title": "BESS-as-a-Service als Finanzierungsmodell für Co-Location und Repowering",
+      "url": "https://www.pv-magazine.de/2026/12/11/bess-as-a-service-als-finanzierungsmodell-fuer-co-location-und-repowering/",
+      "published_at": "2026-12-11T11:09:05Z",
+      "source_id": "pv-magazine-de",
+      "language": "de",
+      "summary": "BESS-as-a-Service als Finanzierungsmodell für Co-Location und Repowering Der Engpass für Batteriespeicher an Solar- und Windparks ist selten die Technik, sondern die Frage, wer Investition, Betrieb und Ersatzteilrisiko über 10 bis 15 Jahre trägt. BESS-as-a-Service verlagert genau diese Lasten auf den Anbieter und macht den bestehenden Netzanschluss zu einer echten Chance, sofern Vertragsqualität u",
+      "tags": [],
+      "regions": []
+    },
+    {
+      "id": "3651020b3b41735ee789b6d8",
+      "title": "Uniper und Flower unterzeichnen virtuellen FPA für 96 Megawatt Speicherleistung",
+      "url": "https://www.pv-magazine.de/2026/12/11/uniper-und-flower-unterzeichnen-virtuellen-fpa-fuer-96-megawatt-speicherleistung/",
+      "published_at": "2026-12-11T10:42:45Z",
+      "source_id": "pv-magazine-de",
+      "language": "de",
+      "summary": "Uniper und Flower unterzeichnen virtuellen FPA für 96 Megawatt Speicherleistung Der Vertrag zur Nutzung der Flexibilität aus den Batteriespeichern von Flower in Deutschland hat eine Laufzeit von sieben Jahren. Er startet im April 2028.",
+      "tags": [],
+      "regions": []
+    },
     {
       "id": "831da16dee810629d6362c1a",
       "title": "Voltfang und GAIA planen Co-Location-Batteriespeicher für 500 Megawatt Photovoltaik-Leistung",

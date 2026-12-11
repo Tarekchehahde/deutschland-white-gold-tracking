@@ -1,8 +1,8 @@
 {
   "schema_version": "0.3.0",
-  "generated_at_utc": "2026-12-11T09:14:40Z",
+  "generated_at_utc": "2026-12-11T21:57:24Z",
   "archive_article_cap": 3500,
-  "total_in_archive": 1154,
+  "total_in_archive": 1158,
   "articles_per_month": {
     "2026-05": 100,
     "2026-06": 162,
@@ -11,9 +11,53 @@
     "2026-09": 175,
     "2026-10": 176,
     "2026-11": 180,
-    "2026-12": 66
+    "2026-12": 70
   },
   "recent_for_ui": [
+    {
+      "id": "7b195c3fa75c8c1ef8d3826f",
+      "title": "Zinc Five will Produktion und Vertrieb von Batteriespeichern in Europa stärken",
+      "url": "https://www.pv-magazine.de/2026/12/11/zinc-five-will-produktion-und-vertrieb-von-batteriespeichern-in-europa-staerken/",
+      "published_at": "2026-12-11T16:16:14Z",
+      "source_id": "pv-magazine-de",
+      "language": "de",
+      "summary": "Zinc Five will Produktion und Vertrieb von Batteriespeichern in Europa stärken In Kooperation mit dem Auftragsfertiger Hanza will der US-amerikanische Anbieter von Nickel-Zink-Batteriesystemen in Finnland eine Fertigung aufbauen. Vertrieb, Logistik und Kundenbetreuung soll die Europa-Zentrale in München koordinieren.",
+      "tags": [],
+      "regions": []
+    },
+    {
+      "id": "14cb896e2ada189f6c8d2a8b",
+      "title": "Finaler Countdown für Batterie-Investitionen mit Bestandsschutz",
+      "url": "https://www.pv-magazine.de/2026/12/11/finaler-countdown-fuer-batterie-investitionen-mit-bestandsschutz/",
+      "published_at": "2026-12-11T12:02:00Z",
+      "source_id": "pv-magazine-de",
+      "language": "de",
+      "summary": "Finaler Countdown für Batterie-Investitionen mit Bestandsschutz Der Countdown zur Erfüllung der Anforderungen für die finale Investitionsentscheidung (FID) für große Batteriespeicherprojekte läuft. Doch noch sind viele Fragen offen, die sich voraussichtlich erst mit der Veröffentlichung der Festlegung der neuen Allgemeinen Netzentgeltsystematik Strom (AgNes) beantworten lassen. Christof Aha, Anwal",
+      "tags": [],
+      "regions": []
+    },
+    {
+      "id": "52fa87275e11ef43471f52b8",
+      "title": "BESS-as-a-Service als Finanzierungsmodell für Co-Location und Repowering",
+      "url": "https://www.pv-magazine.de/2026/12/11/bess-as-a-service-als-finanzierungsmodell-fuer-co-location-und-repowering/",
+      "published_at": "2026-12-11T11:09:05Z",
+      "source_id": "pv-magazine-de",
+      "language": "de",
+      "summary": "BESS-as-a-Service als Finanzierungsmodell für Co-Location und Repowering Der Engpass für Batteriespeicher an Solar- und Windparks ist selten die Technik, sondern die Frage, wer Investition, Betrieb und Ersatzteilrisiko über 10 bis 15 Jahre trägt. BESS-as-a-Service verlagert genau diese Lasten auf den Anbieter und macht den bestehenden Netzanschluss zu einer echten Chance, sofern Vertragsqualität u",
+      "tags": [],
+      "regions": []
+    },
+    {
+      "id": "3651020b3b41735ee789b6d8",
+      "title": "Uniper und Flower unterzeichnen virtuellen FPA für 96 Megawatt Speicherleistung",
+      "url": "https://www.pv-magazine.de/2026/12/11/uniper-und-flower-unterzeichnen-virtuellen-fpa-fuer-96-megawatt-speicherleistung/",
+      "published_at": "2026-12-11T10:42:45Z",
+      "source_id": "pv-magazine-de",
+      "language": "de",
+      "summary": "Uniper und Flower unterzeichnen virtuellen FPA für 96 Megawatt Speicherleistung Der Vertrag zur Nutzung der Flexibilität aus den Batteriespeichern von Flower in Deutschland hat eine Laufzeit von sieben Jahren. Er startet im April 2028.",
+      "tags": [],
+      "regions": []
+    },
     {
       "id": "831da16dee810629d6362c1a",
       "title": "Voltfang und GAIA planen Co-Location-Batteriespeicher für 500 Megawatt Photovoltaik-Leistung",
@@ -4579,50 +4623,6 @@
       "source_id": "zeit-wirtschaft",
       "language": "de",
       "summary": "Elektroauto-Neuzulassungen: Mehr als jeder dritte Neuwagen ist ein E-Auto Die hohe Nachfrage nach E-Autos in Deutschland hält an. Im Vorjahresvergleich gab es im September 95 Prozent mehr Neuzulassungen. Nur Hybride waren noch beliebter.",
-      "tags": [],
-      "regions": []
-    },
-    {
-      "id": "e9231529d78f65bc3ec0b411",
-      "title": "E-Autos boomen bei deutschen Käufern",
-      "url": "https://www.tagesschau.de/wirtschaft/verbraucher/neuzulassungen-pkw-kba-100.html",
-      "published_at": "2026-10-05T10:01:36Z",
-      "source_id": "tagesschau-wirtschaft",
-      "language": "de",
-      "summary": "E-Autos boomen bei deutschen Käufern Die hohen Spritpreise lassen offenbar viele Menschen umdenken: Mehr als jedes dritte neu zugelassene Auto war zuletzt ein Elektroauto. Die Zulassungen von Benzin- und Dieselautos brachen dagegen ein.",
-      "tags": [],
-      "regions": []
-    },
-    {
-      "id": "535ae09438aed8f923f8d924",
-      "title": "Elektroautos: Absatz steigt um 95 Prozent auf Rekordanteil im September",
-      "url": "https://www.spiegel.de/mobilitaet/auto/elektroauto-kaufen-batterie-pkw-erreichen-rekordstand-bei-neuzulassungen-verbrenner-brechen-ein-a-1c6b1dfe-3a11-49f2-a4d9-0a9673e383ab",
-      "published_at": "2026-10-05T09:24:00Z",
-      "source_id": "spiegel-schlagzeilen",
-      "language": "de",
-      "summary": "Elektroautos: Absatz steigt um 95 Prozent auf Rekordanteil im September Die hohen Spritpreise zeigen Wirkung: 34,5 Prozent der im September bundesweit neu zugelassenen Autos waren reine E-Autos – ein neuer Höchstwert. Deutsche Hersteller profitierten von dem Boom allerdings kaum.",
-      "tags": [],
-      "regions": []
-    },
-    {
-      "id": "edca7f8c1be515928cf0bc12",
-      "title": "Maxsolar erhält Finanzierung über 155 Millionen Euro",
-      "url": "https://www.pv-magazine.de/2026/10/05/maxsolar-erhaelt-finanzierung-ueber-155-millionen-euro/",
-      "published_at": "2026-10-05T09:22:02Z",
-      "source_id": "pv-magazine-de",
-      "language": "de",
-      "summary": "Maxsolar erhält Finanzierung über 155 Millionen Euro Die Mittel stammen von Fonds, die Copenhagen Infrastructure Partners verwaltet. Das Kapital dient zum einen der Refinanzierung, zum anderen Projektinvestitionen. Das Portfolio umfasst 912 Megawatt Photovoltaik- und 379 Megawatt Batteriespeicher-Leistung.",
-      "tags": [],
-      "regions": []
-    },
-    {
-      "id": "a33aba339138ee91ffd92fb6",
-      "title": "Grünstromspeicher an Windparks: Was im Vergleich zu Photovoltaik anders ist",
-      "url": "https://www.pv-magazine.de/2026/10/05/gruenstromspeicher-an-windparks-was-im-vergleich-zu-photovoltaik-anders-ist/",
-      "published_at": "2026-10-05T07:12:00Z",
-      "source_id": "pv-magazine-de",
-      "language": "de",
-      "summary": "Grünstromspeicher an Windparks: Was im Vergleich zu Photovoltaik anders ist Batteriespeicher an Solar- und Windparks – sogenannte Grünstromspeicher – gehören bei der Projektplanung zunehmend zum festen Bestandteil. Sie ermöglichen es, erneuerbare Erzeugung zeitlich zu verschieben, negative Preisphasen abzufedern und zusätzliche Vermarktungsspielräume zu erschließen. Doch obwohl Grünstromspeicher b",
       "tags": [],
       "regions": []
     }
