@@ -1,8 +1,8 @@
 {
   "schema_version": "0.3.0",
-  "generated_at_utc": "2026-12-13T07:34:06Z",
+  "generated_at_utc": "2026-12-13T19:55:15Z",
   "archive_article_cap": 3500,
-  "total_in_archive": 1158,
+  "total_in_archive": 1160,
   "articles_per_month": {
     "2026-05": 100,
     "2026-06": 162,
@@ -11,9 +11,35 @@
     "2026-09": 175,
     "2026-10": 176,
     "2026-11": 180,
-    "2026-12": 70
+    "2026-12": 72
   },
   "recent_for_ui": [
+    {
+      "id": "d73565071ccfd60300bca7a3",
+      "title": "Tesla und Sachsen-Anhalt: AfD-Regierungschef erwägt Cybertruck als Dienstwagen",
+      "url": "https://www.golem.de/news/tesla-und-sachsen-anhalt-afd-regierungschef-erwaegt-cybertruck-als-dienstwagen-2612-216321.html",
+      "published_at": "2026-12-13T11:09:01Z",
+      "source_id": "golem-rss",
+      "language": "de",
+      "summary": "Tesla und Sachsen-Anhalt: AfD-Regierungschef erwägt Cybertruck als Dienstwagen Sachsen-Anhalts Ministerpräsident bringt Teslas Cybertruck als Dienstwagen ins Spiel und hofft zugleich auf Investitionen von Tesla in Sachsen-Anhalt. ( Tesla Cybertruck , Elektroauto )",
+      "tags": [
+        "politik"
+      ],
+      "regions": [
+        "DE-ST"
+      ]
+    },
+    {
+      "id": "5fe650724e91c89fe2c37d60",
+      "title": "Solarzellen am Elektroauto: 20 Kilometer pro Tag simuliert, aber nur 2,8 gemessen",
+      "url": "https://t3n.de/news/solarzellen-elektroauto-reichweite-test-1778407/",
+      "published_at": "2026-12-12T17:31:13Z",
+      "source_id": "t3n-news",
+      "language": "de",
+      "summary": "Solarzellen am Elektroauto: 20 Kilometer pro Tag simuliert, aber nur 2,8 gemessen Solarzellen auf dem Autodach sollen Elektroautos seit Jahren unabhängiger von der Ladesäule machen. Ein Forschungsteam aus China hat nun eine neue Zellgeneration monatelang im Alltag getestet – mit zwei sehr unterschiedlichen Zahlen als Ergebnis. Das getestete Modul lieferte demnach im Schnitt 0,564 Kilowattstunden S",
+      "tags": [],
+      "regions": []
+    },
     {
       "id": "7b195c3fa75c8c1ef8d3826f",
       "title": "Zinc Five will Produktion und Vertrieb von Batteriespeichern in Europa stärken",
@@ -4602,28 +4628,6 @@
       "tags": [
         "politik"
       ],
-      "regions": []
-    },
-    {
-      "id": "37a52b24362b9a6b42ebcccc",
-      "title": "Tesla boomt wieder: Mehr als jeder dritte Neuwagen vollelektrisch",
-      "url": "https://www.golem.de/news/tesla-boomt-wieder-mehr-als-jeder-dritte-neuwagen-vollelektrisch-2610-213709.html",
-      "published_at": "2026-10-05T10:53:02Z",
-      "source_id": "golem-rss",
-      "language": "de",
-      "summary": "Tesla boomt wieder: Mehr als jeder dritte Neuwagen vollelektrisch Schon 100.000 Haushalte profitieren von der Kaufprämie für E-Autos. Vor allem Teslas Verkaufszahlen sind im September 2026 stark angestiegen. ( Elektroauto , Tesla )",
-      "tags": [],
-      "regions": []
-    },
-    {
-      "id": "b8cbc41370999714a6a45efa",
-      "title": "Elektroauto-Neuzulassungen: Mehr als jeder dritte Neuwagen ist ein E-Auto",
-      "url": "https://www.zeit.de/wirtschaft/2026-10/elektroautos-neuzulassungen-deutschland-kba-e-auto-praemie-gxe",
-      "published_at": "2026-10-05T10:35:44Z",
-      "source_id": "zeit-wirtschaft",
-      "language": "de",
-      "summary": "Elektroauto-Neuzulassungen: Mehr als jeder dritte Neuwagen ist ein E-Auto Die hohe Nachfrage nach E-Autos in Deutschland hält an. Im Vorjahresvergleich gab es im September 95 Prozent mehr Neuzulassungen. Nur Hybride waren noch beliebter.",
-      "tags": [],
       "regions": []
     }
   ]

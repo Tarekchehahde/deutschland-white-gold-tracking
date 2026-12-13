@@ -2,6 +2,32 @@
   "schema_version": "0.3.0",
   "articles": [
     {
+      "id": "d73565071ccfd60300bca7a3",
+      "title": "Tesla und Sachsen-Anhalt: AfD-Regierungschef erwägt Cybertruck als Dienstwagen",
+      "url": "https://www.golem.de/news/tesla-und-sachsen-anhalt-afd-regierungschef-erwaegt-cybertruck-als-dienstwagen-2612-216321.html",
+      "published_at": "2026-12-13T11:09:01Z",
+      "source_id": "golem-rss",
+      "language": "de",
+      "summary": "Tesla und Sachsen-Anhalt: AfD-Regierungschef erwägt Cybertruck als Dienstwagen Sachsen-Anhalts Ministerpräsident bringt Teslas Cybertruck als Dienstwagen ins Spiel und hofft zugleich auf Investitionen von Tesla in Sachsen-Anhalt. ( Tesla Cybertruck , Elektroauto )",
+      "tags": [
+        "politik"
+      ],
+      "regions": [
+        "DE-ST"
+      ]
+    },
+    {
+      "id": "5fe650724e91c89fe2c37d60",
+      "title": "Solarzellen am Elektroauto: 20 Kilometer pro Tag simuliert, aber nur 2,8 gemessen",
+      "url": "https://t3n.de/news/solarzellen-elektroauto-reichweite-test-1778407/",
+      "published_at": "2026-12-12T17:31:13Z",
+      "source_id": "t3n-news",
+      "language": "de",
+      "summary": "Solarzellen am Elektroauto: 20 Kilometer pro Tag simuliert, aber nur 2,8 gemessen Solarzellen auf dem Autodach sollen Elektroautos seit Jahren unabhängiger von der Ladesäule machen. Ein Forschungsteam aus China hat nun eine neue Zellgeneration monatelang im Alltag getestet – mit zwei sehr unterschiedlichen Zahlen als Ergebnis. Das getestete Modul lieferte demnach im Schnitt 0,564 Kilowattstunden S",
+      "tags": [],
+      "regions": []
+    },
+    {
       "id": "7b195c3fa75c8c1ef8d3826f",
       "title": "Zinc Five will Produktion und Vertrieb von Batteriespeichern in Europa stärken",
       "url": "https://www.pv-magazine.de/2026/12/11/zinc-five-will-produktion-und-vertrieb-von-batteriespeichern-in-europa-staerken/",
