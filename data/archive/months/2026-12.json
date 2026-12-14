@@ -1,8 +1,41 @@
 {
   "schema_version": "0.3.0",
   "month": "2026-12",
-  "article_count": 72,
+  "article_count": 75,
   "articles": [
+    {
+      "id": "523eb7a61ec7ca0daeaf3fb9",
+      "title": "Premiere auf der CES: BMW M3 bringt bis zu 625 kW Motorleistung",
+      "url": "https://www.golem.de/news/premiere-auf-der-ces-bmw-m3-bringt-bis-zu-625-kw-motorleistung-2612-216362.html",
+      "published_at": "2026-12-14T15:39:02Z",
+      "source_id": "golem-rss",
+      "language": "de",
+      "summary": "Premiere auf der CES: BMW M3 bringt bis zu 625 kW Motorleistung Die vollelektrische M3 ist das bislang schnellste und leistungsstärkste M-Modell von BMW. Die Ladeleistung ist höher als beim i3. ( Elektroauto , Akku )",
+      "tags": [],
+      "regions": []
+    },
+    {
+      "id": "b5d1c4d1235b8758dbcfbaf4",
+      "title": "SPC Energy baut Fertigung zylindrischer Natrium-Ionen-Batteriezellen in Deutschland auf",
+      "url": "https://www.pv-magazine.de/2026/12/14/spc-energy-baut-fertigung-zylindrischer-natrium-ionen-batteriezellen-in-deutschland-auf/",
+      "published_at": "2026-12-14T14:52:43Z",
+      "source_id": "pv-magazine-de",
+      "language": "de",
+      "summary": "SPC Energy baut Fertigung zylindrischer Natrium-Ionen-Batteriezellen in Deutschland auf Die Investition für den Aufbau der industriellen Fertigung liegt bei rund 130 Millionen Euro. Im ersten Quartal 2028 soll die Produktion mit dann rund einer Gigawattstunde Kapazität anlaufen.",
+      "tags": [],
+      "regions": []
+    },
+    {
+      "id": "cff02a20f9f33fc553a78484",
+      "title": "Batterieherstellung: Europäische Zellproduktion macht noch nicht souverän",
+      "url": "https://www.golem.de/news/batterieherstellung-europaeische-zellproduktion-macht-noch-nicht-souveraen-2612-216348.html",
+      "published_at": "2026-12-14T12:50:01Z",
+      "source_id": "golem-rss",
+      "language": "de",
+      "summary": "Batterieherstellung: Europäische Zellproduktion macht noch nicht souverän Obwohl die Hälfte der Batteriezellen in Europas Autos vor Ort gefertigt wird, gibt es kaum europäische Hersteller. Das droht sich zu verschärfen. ( Elektromobilität , Fraunhofer )",
+      "tags": [],
+      "regions": []
+    },
     {
       "id": "d73565071ccfd60300bca7a3",
       "title": "Tesla und Sachsen-Anhalt: AfD-Regierungschef erwägt Cybertruck als Dienstwagen",
