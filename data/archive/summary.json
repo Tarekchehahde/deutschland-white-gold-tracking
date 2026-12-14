@@ -1,8 +1,8 @@
 {
   "schema_version": "0.3.0",
-  "generated_at_utc": "2026-12-14T07:55:51Z",
+  "generated_at_utc": "2026-12-14T22:36:46Z",
   "archive_article_cap": 3500,
-  "total_in_archive": 1160,
+  "total_in_archive": 1163,
   "articles_per_month": {
     "2026-05": 100,
     "2026-06": 162,
@@ -11,9 +11,42 @@
     "2026-09": 175,
     "2026-10": 176,
     "2026-11": 180,
-    "2026-12": 72
+    "2026-12": 75
   },
   "recent_for_ui": [
+    {
+      "id": "523eb7a61ec7ca0daeaf3fb9",
+      "title": "Premiere auf der CES: BMW M3 bringt bis zu 625 kW Motorleistung",
+      "url": "https://www.golem.de/news/premiere-auf-der-ces-bmw-m3-bringt-bis-zu-625-kw-motorleistung-2612-216362.html",
+      "published_at": "2026-12-14T15:39:02Z",
+      "source_id": "golem-rss",
+      "language": "de",
+      "summary": "Premiere auf der CES: BMW M3 bringt bis zu 625 kW Motorleistung Die vollelektrische M3 ist das bislang schnellste und leistungsstärkste M-Modell von BMW. Die Ladeleistung ist höher als beim i3. ( Elektroauto , Akku )",
+      "tags": [],
+      "regions": []
+    },
+    {
+      "id": "b5d1c4d1235b8758dbcfbaf4",
+      "title": "SPC Energy baut Fertigung zylindrischer Natrium-Ionen-Batteriezellen in Deutschland auf",
+      "url": "https://www.pv-magazine.de/2026/12/14/spc-energy-baut-fertigung-zylindrischer-natrium-ionen-batteriezellen-in-deutschland-auf/",
+      "published_at": "2026-12-14T14:52:43Z",
+      "source_id": "pv-magazine-de",
+      "language": "de",
+      "summary": "SPC Energy baut Fertigung zylindrischer Natrium-Ionen-Batteriezellen in Deutschland auf Die Investition für den Aufbau der industriellen Fertigung liegt bei rund 130 Millionen Euro. Im ersten Quartal 2028 soll die Produktion mit dann rund einer Gigawattstunde Kapazität anlaufen.",
+      "tags": [],
+      "regions": []
+    },
+    {
+      "id": "cff02a20f9f33fc553a78484",
+      "title": "Batterieherstellung: Europäische Zellproduktion macht noch nicht souverän",
+      "url": "https://www.golem.de/news/batterieherstellung-europaeische-zellproduktion-macht-noch-nicht-souveraen-2612-216348.html",
+      "published_at": "2026-12-14T12:50:01Z",
+      "source_id": "golem-rss",
+      "language": "de",
+      "summary": "Batterieherstellung: Europäische Zellproduktion macht noch nicht souverän Obwohl die Hälfte der Batteriezellen in Europas Autos vor Ort gefertigt wird, gibt es kaum europäische Hersteller. Das droht sich zu verschärfen. ( Elektromobilität , Fraunhofer )",
+      "tags": [],
+      "regions": []
+    },
     {
       "id": "d73565071ccfd60300bca7a3",
       "title": "Tesla und Sachsen-Anhalt: AfD-Regierungschef erwägt Cybertruck als Dienstwagen",
@@ -4588,43 +4621,6 @@
       "source_id": "spiegel-schlagzeilen",
       "language": "de",
       "summary": "News des Tages: Rekord bei Neuzulassungen für Elektroautos, Sánchez kündigt Neuwahlen in Spanien, Medizin-Nobelpreis für zwei Deutsche Die Neuzulassung von Elektroautos erreicht einen Rekord. In Spanien haben geplante Gesetze gegen die Wohnungsnot die Regierung gesprengt. Und der Medizin-Nobelpreis geht an zwei Deutsche – und Markus Söder. Das ist die Lage am Montagabend.",
-      "tags": [
-        "politik"
-      ],
-      "regions": []
-    },
-    {
-      "id": "34bfcbf1ea797e9e75f88d2e",
-      "title": "Elektroauto kaufen: Diese zehn Modelle wurden am häufigsten mit der Kaufprämie bezuschusst",
-      "url": "https://www.spiegel.de/mobilitaet/elektroauto-kaufen-diese-zehn-modelle-wurden-am-haeufigsten-mit-der-kaufpraemie-bezuschusst-a-59d50556-5e1f-467a-bb78-42975bd5e408",
-      "published_at": "2026-10-05T15:33:00Z",
-      "source_id": "spiegel-schlagzeilen",
-      "language": "de",
-      "summary": "Elektroauto kaufen: Diese zehn Modelle wurden am häufigsten mit der Kaufprämie bezuschusst Die staatliche E-Auto-Förderung der Bundesregierung richtet sich an Menschen mit mittlerem und geringem Einkommen. Am häufigsten wurde eine Prämie für das Tesla Model Y bewilligt.",
-      "tags": [
-        "politik"
-      ],
-      "regions": []
-    },
-    {
-      "id": "f1e89e19eabc82138c30a06a",
-      "title": "Kein Test im Regen: Softwarebug legt Formel-1-Autos lahm und verzögert Rennstart",
-      "url": "https://www.golem.de/news/kein-test-im-regen-softwarebug-legt-formel-1-autos-lahm-und-verzoegert-rennstart-2610-213719.html",
-      "published_at": "2026-10-05T13:34:02Z",
-      "source_id": "golem-rss",
-      "language": "de",
-      "summary": "Kein Test im Regen: Softwarebug legt Formel-1-Autos lahm und verzögert Rennstart Um ein Formel-1-Rennen fortsetzen zu können, haben die Teams ein Softwareupdate auf den Fahrzeugen installieren müssen. ( Formel 1 , Elektroauto )",
-      "tags": [],
-      "regions": []
-    },
-    {
-      "id": "1756164532676f41251cd47c",
-      "title": "Schon 100.000 Förderanträge: Drei Lehren aus dem E-Auto-Boom",
-      "url": "https://rp-online.de/wirtschaft/e-autos-und-tankrabatt-koalition-muss-sich-entscheiden_aid-155967481",
-      "published_at": "2026-10-05T13:24:00Z",
-      "source_id": "rp-online-wirtschaft",
-      "language": "de",
-      "summary": "Schon 100.000 Förderanträge: Drei Lehren aus dem E-Auto-Boom Die Elektromobilität kommt voran, das ist auch ein Erfolg der Bundesregierung. Doch dass sie einerseits E-Autos unterstützt und andererseits Diesel und Benzin per Tankrabatt fördert, ist ein Widerspruch. Sie muss sich entscheiden.",
       "tags": [
         "politik"
       ],
