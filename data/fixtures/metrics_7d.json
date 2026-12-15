@@ -1,12 +1,15 @@
 {
   "schema_version": "0.2.0",
   "articles_per_day": {
-    "2026-12-11": 1,
     "2026-12-12": 1,
-    "2026-12-14": 3
+    "2026-12-14": 1,
+    "2026-12-15": 7
   },
-  "tag_counts": {},
+  "tag_counts": {
+    "politik": 1,
+    "umwelt": 1
+  },
   "by_source_category": {
-    "national": 5
+    "national": 9
   }
 }

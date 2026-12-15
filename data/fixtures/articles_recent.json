@@ -2,13 +2,83 @@
   "schema_version": "0.2.0",
   "articles": [
     {
-      "id": "523eb7a61ec7ca0daeaf3fb9",
-      "title": "Premiere auf der CES: BMW M3 bringt bis zu 625 kW Motorleistung",
-      "url": "https://www.golem.de/news/premiere-auf-der-ces-bmw-m3-bringt-bis-zu-625-kw-motorleistung-2612-216362.html",
-      "published_at": "2026-12-14T15:39:02Z",
+      "id": "496acc1c7a891ff14cd2bb4a",
+      "title": "Klimaschutz: Europaparlament weicht Verbrenner-Aus auf",
+      "url": "https://www.golem.de/news/klimaschutz-europaparlament-weicht-verbrenner-aus-auf-2612-216404.html",
+      "published_at": "2026-12-15T13:25:02Z",
       "source_id": "golem-rss",
       "language": "de",
-      "summary": "Premiere auf der CES: BMW M3 bringt bis zu 625 kW Motorleistung Die vollelektrische M3 ist das bislang schnellste und leistungsstärkste M-Modell von BMW. Die Ladeleistung ist höher als beim i3. ( Elektroauto , Akku )",
+      "summary": "Klimaschutz: Europaparlament weicht Verbrenner-Aus auf Die Europaabgeordneten wollen nach 2035 noch neue Verbrenner in der EU zulassen. Unklar ist die Herkunft der klimaneutralen Kraftstoffe. Von Friedhelm Greis ( Elektroauto , Auto )",
+      "tags": [
+        "umwelt"
+      ],
+      "regions": []
+    },
+    {
+      "id": "17031810ff076a2c32c958ba",
+      "title": "TAD: Teslas Fahrassistent bekommt EU-Typengenehmigung",
+      "url": "https://www.golem.de/news/tad-teslas-fahrassistent-bekommt-eu-typengenehmigung-2612-216401.html",
+      "published_at": "2026-12-15T13:11:01Z",
+      "source_id": "golem-rss",
+      "language": "de",
+      "summary": "TAD: Teslas Fahrassistent bekommt EU-Typengenehmigung Teslas Fahrassistenzsystem hat eine EU-Typengenehmigung erhalten - ein Schritt zur EU-weiten Zulassung. ( Tesla , Elektroauto )",
+      "tags": [
+        "politik"
+      ],
+      "regions": []
+    },
+    {
+      "id": "dc579c01d51ce4cb37ac01ef",
+      "title": "Autohersteller: Faraday Future gibt nach 12 Jahren den Autobau auf",
+      "url": "https://www.golem.de/news/autohersteller-faraday-future-gibt-nach-12-jahren-den-autobau-auf-2612-216390.html",
+      "published_at": "2026-12-15T11:28:01Z",
+      "source_id": "golem-rss",
+      "language": "de",
+      "summary": "Autohersteller: Faraday Future gibt nach 12 Jahren den Autobau auf Faraday Future hat viele Jahre lang versucht, seine Vision eines Elektroautos auf die Straße zu bekommen. Künftig soll der Fokus auf Robotik liegen. ( Faraday Future , Roboter )",
+      "tags": [],
+      "regions": []
+    },
+    {
+      "id": "4519ef7db745cc129c91dc18",
+      "title": "Marcley und Razo Energy planen Batteriespeicher und Energiemanagement als Standard für gemeinschaftliche Gebäudeversorgung",
+      "url": "https://www.pv-magazine.de/2026/12/15/marcley-und-razo-energy-planen-batteriespeicher-und-energiemanagement-als-standard-fuer-gemeinschaftliche-gebaeudeversorgung/",
+      "published_at": "2026-12-15T10:25:00Z",
+      "source_id": "pv-magazine-de",
+      "language": "de",
+      "summary": "Marcley und Razo Energy planen Batteriespeicher und Energiemanagement als Standard für gemeinschaftliche Gebäudeversorgung In einem Pilotprojekt in Peine erreichten die beiden Partner einen Photovoltaik-Anteil von 80 Prozent am Stromverbrauch. Auf dieser Basis sollen ab 2027 neue Projekte standardmäßig mit Speicher und Energiemanagement entstehen. Die Einbindung von Wallboxen und Wärmepumpen ist i",
+      "tags": [],
+      "regions": []
+    },
+    {
+      "id": "919538a4b8dc99e0b6e6f459",
+      "title": "Fahrbericht Audi A2 E-Tron: Leicht und günstig - das war einmal",
+      "url": "https://www.golem.de/news/fahrbericht-audi-a2-e-tron-leicht-und-guenstig-das-war-einmal-2612-216346.html",
+      "published_at": "2026-12-15T09:32:02Z",
+      "source_id": "golem-rss",
+      "language": "de",
+      "summary": "Fahrbericht Audi A2 E-Tron: Leicht und günstig - das war einmal Audi legt den A2 als Einstiegsmodell in die Elektromobilität neu auf. Doch von den einstigen Tugenden, günstig und leicht, hat unser Testwagen wenig. Von Dirk Kunde ( Audi , Elektroauto )",
+      "tags": [],
+      "regions": []
+    },
+    {
+      "id": "2012cde94ccd74b55f20c980",
+      "title": "10-Jahres-Hybrid-PPA für 58 Megawatt Solarpark kombiniert mit 130 Megawattstunden-Speicher",
+      "url": "https://www.pv-magazine.de/2026/12/15/10-jahres-hybrid-ppa-fuer-58-megawatt-solarpark-kombiniert-mit-130-megawattstunden-speicher/",
+      "published_at": "2026-12-15T09:30:10Z",
+      "source_id": "pv-magazine-de",
+      "language": "de",
+      "summary": "10-Jahres-Hybrid-PPA für 58 Megawatt Solarpark kombiniert mit 130 Megawattstunden-Speicher The Dillinger Group, DB Energie und Terra One sind an dem Projekt in Mecklenburg-Vorpommern beteiligt. Der Batteriespeicher ist auf vier Stunden ausgelegt und soll für Zusatzerlöse am Intraday-Markt optimiert werden.",
+      "tags": [],
+      "regions": []
+    },
+    {
+      "id": "700113c9d2f99027c82a831b",
+      "title": "Solarpark mit Batteriespeicher kaufen? Zehn Fragen, die Anleger vor der Unterschrift stellen sollten",
+      "url": "https://www.pv-magazine.de/2026/12/15/solarpark-mit-batteriespeicher-kaufen-zehn-fragen-die-anleger-vor-der-unterschrift-stellen-sollten/",
+      "published_at": "2026-12-15T08:49:00Z",
+      "source_id": "pv-magazine-de",
+      "language": "de",
+      "summary": "Solarpark mit Batteriespeicher kaufen? Zehn Fragen, die Anleger vor der Unterschrift stellen sollten Wer in einen Solarpark mit Batteriespeicher investiert, sollte sich nicht auf den Preis pro Kilowattpeak verlassen. Thomas Haberl, Gründer von Ohana Invest, zeigt, welche zehn Fragen Anleger stellen sollten, bevor sie unterschreiben.",
       "tags": [],
       "regions": []
     },
@@ -24,17 +94,6 @@
       "regions": []
     },
     {
-      "id": "cff02a20f9f33fc553a78484",
-      "title": "Batterieherstellung: Europäische Zellproduktion macht noch nicht souverän",
-      "url": "https://www.golem.de/news/batterieherstellung-europaeische-zellproduktion-macht-noch-nicht-souveraen-2612-216348.html",
-      "published_at": "2026-12-14T12:50:01Z",
-      "source_id": "golem-rss",
-      "language": "de",
-      "summary": "Batterieherstellung: Europäische Zellproduktion macht noch nicht souverän Obwohl die Hälfte der Batteriezellen in Europas Autos vor Ort gefertigt wird, gibt es kaum europäische Hersteller. Das droht sich zu verschärfen. ( Elektromobilität , Fraunhofer )",
-      "tags": [],
-      "regions": []
-    },
-    {
       "id": "5fe650724e91c89fe2c37d60",
       "title": "Solarzellen am Elektroauto: 20 Kilometer pro Tag simuliert, aber nur 2,8 gemessen",
       "url": "https://t3n.de/news/solarzellen-elektroauto-reichweite-test-1778407/",
@@ -42,17 +101,6 @@
       "source_id": "t3n-news",
       "language": "de",
       "summary": "Solarzellen am Elektroauto: 20 Kilometer pro Tag simuliert, aber nur 2,8 gemessen Solarzellen auf dem Autodach sollen Elektroautos seit Jahren unabhängiger von der Ladesäule machen. Ein Forschungsteam aus China hat nun eine neue Zellgeneration monatelang im Alltag getestet – mit zwei sehr unterschiedlichen Zahlen als Ergebnis. Das getestete Modul lieferte demnach im Schnitt 0,564 Kilowattstunden S",
-      "tags": [],
-      "regions": []
-    },
-    {
-      "id": "7b195c3fa75c8c1ef8d3826f",
-      "title": "Zinc Five will Produktion und Vertrieb von Batteriespeichern in Europa stärken",
-      "url": "https://www.pv-magazine.de/2026/12/11/zinc-five-will-produktion-und-vertrieb-von-batteriespeichern-in-europa-staerken/",
-      "published_at": "2026-12-11T16:16:14Z",
-      "source_id": "pv-magazine-de",
-      "language": "de",
-      "summary": "Zinc Five will Produktion und Vertrieb von Batteriespeichern in Europa stärken In Kooperation mit dem Auftragsfertiger Hanza will der US-amerikanische Anbieter von Nickel-Zink-Batteriesystemen in Finnland eine Fertigung aufbauen. Vertrieb, Logistik und Kundenbetreuung soll die Europa-Zentrale in München koordinieren.",
       "tags": [],
       "regions": []
     }
