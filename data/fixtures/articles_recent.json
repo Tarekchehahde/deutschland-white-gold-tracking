@@ -2,13 +2,24 @@
   "schema_version": "0.2.0",
   "articles": [
     {
+      "id": "381006cea29eeb13f91f958a",
+      "title": "heise+ | E-Auto: Wann Sie wegen zu geringer Reichweite Geld zurückbekommen",
+      "url": "https://www.heise.de/hintergrund/E-Auto-Wann-Sie-wegen-zu-geringer-Reichweite-Geld-zurueckbekommen-11417456.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
+      "published_at": "2026-12-16T06:30:00Z",
+      "source_id": "heise-news",
+      "language": "de",
+      "summary": "heise+ | E-Auto: Wann Sie wegen zu geringer Reichweite Geld zurückbekommen Viele Käufer von Elektroautos stellen fest, dass die Reichweite hinter den Angaben des Herstellers zurückbleibt. Unter Umständen liegt ein Sachmangel vor.",
+      "tags": [],
+      "regions": []
+    },
+    {
       "id": "496acc1c7a891ff14cd2bb4a",
-      "title": "Klimaschutz: Europaparlament weicht Verbrenner-Aus auf",
+      "title": "Mobilität & Klima: Neue Benziner und Diesel könnten das \"Verbrenner-Aus\" überleben",
       "url": "https://www.golem.de/news/klimaschutz-europaparlament-weicht-verbrenner-aus-auf-2612-216404.html",
       "published_at": "2026-12-15T13:25:02Z",
       "source_id": "golem-rss",
       "language": "de",
-      "summary": "Klimaschutz: Europaparlament weicht Verbrenner-Aus auf Die Europaabgeordneten wollen nach 2035 noch neue Verbrenner in der EU zulassen. Unklar ist die Herkunft der klimaneutralen Kraftstoffe. Von Friedhelm Greis ( Elektroauto , Auto )",
+      "summary": "Mobilität & Klima: Neue Benziner und Diesel könnten das \"Verbrenner-Aus\" überleben Autos, die nur bestimmte Kraftstoffe tanken, sollen als emissionsfrei gelten. Ob es genug davon gibt, ist offen. Von Friedhelm Greis ( Elektroauto , Auto )",
       "tags": [
         "umwelt"
       ],
@@ -46,17 +57,6 @@
       "source_id": "pv-magazine-de",
       "language": "de",
       "summary": "Marcley und Razo Energy planen Batteriespeicher und Energiemanagement als Standard für gemeinschaftliche Gebäudeversorgung In einem Pilotprojekt in Peine erreichten die beiden Partner einen Photovoltaik-Anteil von 80 Prozent am Stromverbrauch. Auf dieser Basis sollen ab 2027 neue Projekte standardmäßig mit Speicher und Energiemanagement entstehen. Die Einbindung von Wallboxen und Wärmepumpen ist i",
-      "tags": [],
-      "regions": []
-    },
-    {
-      "id": "919538a4b8dc99e0b6e6f459",
-      "title": "Fahrbericht Audi A2 E-Tron: Leicht und günstig - das war einmal",
-      "url": "https://www.golem.de/news/fahrbericht-audi-a2-e-tron-leicht-und-guenstig-das-war-einmal-2612-216346.html",
-      "published_at": "2026-12-15T09:32:02Z",
-      "source_id": "golem-rss",
-      "language": "de",
-      "summary": "Fahrbericht Audi A2 E-Tron: Leicht und günstig - das war einmal Audi legt den A2 als Einstiegsmodell in die Elektromobilität neu auf. Doch von den einstigen Tugenden, günstig und leicht, hat unser Testwagen wenig. Von Dirk Kunde ( Audi , Elektroauto )",
       "tags": [],
       "regions": []
     },

@@ -2,13 +2,24 @@
   "schema_version": "0.3.0",
   "articles": [
     {
+      "id": "381006cea29eeb13f91f958a",
+      "title": "heise+ | E-Auto: Wann Sie wegen zu geringer Reichweite Geld zurückbekommen",
+      "url": "https://www.heise.de/hintergrund/E-Auto-Wann-Sie-wegen-zu-geringer-Reichweite-Geld-zurueckbekommen-11417456.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
+      "published_at": "2026-12-16T06:30:00Z",
+      "source_id": "heise-news",
+      "language": "de",
+      "summary": "heise+ | E-Auto: Wann Sie wegen zu geringer Reichweite Geld zurückbekommen Viele Käufer von Elektroautos stellen fest, dass die Reichweite hinter den Angaben des Herstellers zurückbleibt. Unter Umständen liegt ein Sachmangel vor.",
+      "tags": [],
+      "regions": []
+    },
+    {
       "id": "496acc1c7a891ff14cd2bb4a",
-      "title": "Klimaschutz: Europaparlament weicht Verbrenner-Aus auf",
+      "title": "Mobilität & Klima: Neue Benziner und Diesel könnten das \"Verbrenner-Aus\" überleben",
       "url": "https://www.golem.de/news/klimaschutz-europaparlament-weicht-verbrenner-aus-auf-2612-216404.html",
       "published_at": "2026-12-15T13:25:02Z",
       "source_id": "golem-rss",
       "language": "de",
-      "summary": "Klimaschutz: Europaparlament weicht Verbrenner-Aus auf Die Europaabgeordneten wollen nach 2035 noch neue Verbrenner in der EU zulassen. Unklar ist die Herkunft der klimaneutralen Kraftstoffe. Von Friedhelm Greis ( Elektroauto , Auto )",
+      "summary": "Mobilität & Klima: Neue Benziner und Diesel könnten das \"Verbrenner-Aus\" überleben Autos, die nur bestimmte Kraftstoffe tanken, sollen als emissionsfrei gelten. Ob es genug davon gibt, ist offen. Von Friedhelm Greis ( Elektroauto , Auto )",
       "tags": [
         "umwelt"
       ],
