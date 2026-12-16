@@ -1,8 +1,8 @@
 {
   "schema_version": "0.3.0",
-  "generated_at_utc": "2026-12-16T01:09:50Z",
+  "generated_at_utc": "2026-12-16T08:35:41Z",
   "archive_article_cap": 3500,
-  "total_in_archive": 1170,
+  "total_in_archive": 1171,
   "articles_per_month": {
     "2026-05": 100,
     "2026-06": 162,
@@ -11,17 +11,28 @@
     "2026-09": 175,
     "2026-10": 176,
     "2026-11": 180,
-    "2026-12": 82
+    "2026-12": 83
   },
   "recent_for_ui": [
     {
+      "id": "381006cea29eeb13f91f958a",
+      "title": "heise+ | E-Auto: Wann Sie wegen zu geringer Reichweite Geld zurückbekommen",
+      "url": "https://www.heise.de/hintergrund/E-Auto-Wann-Sie-wegen-zu-geringer-Reichweite-Geld-zurueckbekommen-11417456.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
+      "published_at": "2026-12-16T06:30:00Z",
+      "source_id": "heise-news",
+      "language": "de",
+      "summary": "heise+ | E-Auto: Wann Sie wegen zu geringer Reichweite Geld zurückbekommen Viele Käufer von Elektroautos stellen fest, dass die Reichweite hinter den Angaben des Herstellers zurückbleibt. Unter Umständen liegt ein Sachmangel vor.",
+      "tags": [],
+      "regions": []
+    },
+    {
       "id": "496acc1c7a891ff14cd2bb4a",
-      "title": "Klimaschutz: Europaparlament weicht Verbrenner-Aus auf",
+      "title": "Mobilität & Klima: Neue Benziner und Diesel könnten das \"Verbrenner-Aus\" überleben",
       "url": "https://www.golem.de/news/klimaschutz-europaparlament-weicht-verbrenner-aus-auf-2612-216404.html",
       "published_at": "2026-12-15T13:25:02Z",
       "source_id": "golem-rss",
       "language": "de",
-      "summary": "Klimaschutz: Europaparlament weicht Verbrenner-Aus auf Die Europaabgeordneten wollen nach 2035 noch neue Verbrenner in der EU zulassen. Unklar ist die Herkunft der klimaneutralen Kraftstoffe. Von Friedhelm Greis ( Elektroauto , Auto )",
+      "summary": "Mobilität & Klima: Neue Benziner und Diesel könnten das \"Verbrenner-Aus\" überleben Autos, die nur bestimmte Kraftstoffe tanken, sollen als emissionsfrei gelten. Ob es genug davon gibt, ist offen. Von Friedhelm Greis ( Elektroauto , Auto )",
       "tags": [
         "umwelt"
       ],
@@ -4612,17 +4623,6 @@
       "source_id": "golem-rss",
       "language": "de",
       "summary": "Zeekr 9X: Luxus-SUV mit Kino und Range Extender Mit dem Zeekr 9X greift die Geely-Marke etablierte Luxus-SUVs an. Sein Antrieb kombiniert elektrisches Fahren mit Plug-in-Hybrid und Range Extender. Ein Bericht von Dirk Kunde ( Auto , Elektroauto )",
-      "tags": [],
-      "regions": []
-    },
-    {
-      "id": "0dd8158f6b21f6aa1c1538e5",
-      "title": "Tesla: Abgelehnter Bewerber verschickt Schweineaugen",
-      "url": "https://www.golem.de/news/tesla-abgelehnter-bewerber-verschickt-schweineaugen-2610-213787.html",
-      "published_at": "2026-10-07T05:50:02Z",
-      "source_id": "golem-rss",
-      "language": "de",
-      "summary": "Tesla: Abgelehnter Bewerber verschickt Schweineaugen Nach einer Jobabsage bei Tesla hat der abgelehnte Bewerber mit Terror gedroht und Schweineaugen verschickt. ( Tesla , Elektroauto )",
       "tags": [],
       "regions": []
     }
