@@ -2,6 +2,65 @@
   "schema_version": "0.3.0",
   "articles": [
     {
+      "id": "a9da36c89f1e55c33fd9e1d5",
+      "title": "Fraport sucht Partner für Bau eines 5-Stunden-Speichers am Flughafen",
+      "url": "https://www.pv-magazine.de/2026/12/16/fraport-sucht-partner-fuer-bau-eines-5-stunden-speichers-am-flughafen/",
+      "published_at": "2026-12-16T14:23:55Z",
+      "source_id": "pv-magazine-de",
+      "language": "de",
+      "summary": "Fraport sucht Partner für Bau eines 5-Stunden-Speichers am Flughafen Die Flughafengesellschaft hat eine Markterkundung gestartet. Sie sucht Interessenten, die einen Batteriespeicher mit mindestens 20 Megawatt Leistung und 100 Megawattstunden Kapazität am Flughafen Frankfurt bauen wollen.",
+      "tags": [
+        "exploration"
+      ],
+      "regions": []
+    },
+    {
+      "id": "7536a45c640c5fcb6cadb6b4",
+      "title": "Schleswig-Holstein: US-Unternehmen Lyten baut Rechenzentrum auf Northvolt-Gelände",
+      "url": "https://www.sueddeutsche.de/wirtschaft/schleswig-holstein-northvolt-lyten-batteriefabrik-rechenzentren-subventionen-li.3597290",
+      "published_at": "2026-12-16T13:52:51Z",
+      "source_id": "sueddeutsche-wirtschaft",
+      "language": "de",
+      "summary": "Schleswig-Holstein: US-Unternehmen Lyten baut Rechenzentrum auf Northvolt-Gelände Eigentlich hätte in Heide eine Batteriefabrik entstehen sollen. Doch daraus wurde nichts. Nun will ein US-Unternehmen erst mal ein Rechenzentrum bauen – mit deutlich kleinerem Investitionsvolumen.",
+      "tags": [
+        "industrie"
+      ],
+      "regions": []
+    },
+    {
+      "id": "0a93fa295b9b10772ec7bd4b",
+      "title": "Total Energies übernimmt auch Geschäftsbetrieb von Pvwerk und Sonnen Tiefbau",
+      "url": "https://www.pv-magazine.de/2026/12/16/total-energies-uebernimmt-auch-geschaeftsbetrieb-von-pvwerk-und-sonnen-tiefbau/",
+      "published_at": "2026-12-16T10:52:47Z",
+      "source_id": "pv-magazine-de",
+      "language": "de",
+      "summary": "Total Energies übernimmt auch Geschäftsbetrieb von Pvwerk und Sonnen Tiefbau Der überwiegende Teil der Arbeitsplätze bei den Enerparc-Schwestergesellschaften, die sich in Insolvenz in Eigenverwaltung befanden, sollen damit erhalten bleiben. Die Errichtung der Photovoltaik-Kraftwerke und Batteriespeicher sowie der Service werden fortgesetzt.",
+      "tags": [],
+      "regions": []
+    },
+    {
+      "id": "bbfa3685e42d23f83484ed4a",
+      "title": "Microverdi: Micros elektrischer Mini-SUV-Pickup-Buggy soll ab 15.000 Euro kosten",
+      "url": "https://www.golem.de/news/microverdi-micros-elektrischer-mini-suv-pickup-buggy-soll-ab-15-000-euro-kosten-2612-216446.html",
+      "published_at": "2026-12-16T10:17:01Z",
+      "source_id": "golem-rss",
+      "language": "de",
+      "summary": "Microverdi: Micros elektrischer Mini-SUV-Pickup-Buggy soll ab 15.000 Euro kosten Der Microverdi ist nicht einmal drei Meter lang, soll bis zu 200 km weit kommen und vier Bauformen in einem Elektroauto vereinen. ( Elektroauto , Auto )",
+      "tags": [],
+      "regions": []
+    },
+    {
+      "id": "982686c3b6bce72cd26548c0",
+      "title": "MiSpeL: 25 Prozent Rendite für Gewerbespeicher mit Arbitragehandel",
+      "url": "https://www.pv-magazine.de/2026/12/16/mispel-25-prozent-rendite-fuer-gewerbespeicher-mit-arbitragehandel/",
+      "published_at": "2026-12-16T08:45:00Z",
+      "source_id": "pv-magazine-de",
+      "language": "de",
+      "summary": "MiSpeL: 25 Prozent Rendite für Gewerbespeicher mit Arbitragehandel Mit Inkrafttreten der MiSpeL-Regelung wird Arbitragehandel mit Batteriespeichern auch hinter dem Zähler deutlich wirtschaftlicher. Minimum Energy hat durchgerechnet, wie sich Auslegung und Betrieb unter den neuen Bedingungen ändern. Im Beispiel steigert der Speicher die Einsparungen bei den Strombeschaffungskosten um 64 Prozent. Di",
+      "tags": [],
+      "regions": []
+    },
+    {
       "id": "381006cea29eeb13f91f958a",
       "title": "heise+ | E-Auto: Wann Sie wegen zu geringer Reichweite Geld zurückbekommen",
       "url": "https://www.heise.de/hintergrund/E-Auto-Wann-Sie-wegen-zu-geringer-Reichweite-Geld-zurueckbekommen-11417456.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",

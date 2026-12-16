@@ -2,6 +2,65 @@
   "schema_version": "0.2.0",
   "articles": [
     {
+      "id": "a9da36c89f1e55c33fd9e1d5",
+      "title": "Fraport sucht Partner für Bau eines 5-Stunden-Speichers am Flughafen",
+      "url": "https://www.pv-magazine.de/2026/12/16/fraport-sucht-partner-fuer-bau-eines-5-stunden-speichers-am-flughafen/",
+      "published_at": "2026-12-16T14:23:55Z",
+      "source_id": "pv-magazine-de",
+      "language": "de",
+      "summary": "Fraport sucht Partner für Bau eines 5-Stunden-Speichers am Flughafen Die Flughafengesellschaft hat eine Markterkundung gestartet. Sie sucht Interessenten, die einen Batteriespeicher mit mindestens 20 Megawatt Leistung und 100 Megawattstunden Kapazität am Flughafen Frankfurt bauen wollen.",
+      "tags": [
+        "exploration"
+      ],
+      "regions": []
+    },
+    {
+      "id": "7536a45c640c5fcb6cadb6b4",
+      "title": "Schleswig-Holstein: US-Unternehmen Lyten baut Rechenzentrum auf Northvolt-Gelände",
+      "url": "https://www.sueddeutsche.de/wirtschaft/schleswig-holstein-northvolt-lyten-batteriefabrik-rechenzentren-subventionen-li.3597290",
+      "published_at": "2026-12-16T13:52:51Z",
+      "source_id": "sueddeutsche-wirtschaft",
+      "language": "de",
+      "summary": "Schleswig-Holstein: US-Unternehmen Lyten baut Rechenzentrum auf Northvolt-Gelände Eigentlich hätte in Heide eine Batteriefabrik entstehen sollen. Doch daraus wurde nichts. Nun will ein US-Unternehmen erst mal ein Rechenzentrum bauen – mit deutlich kleinerem Investitionsvolumen.",
+      "tags": [
+        "industrie"
+      ],
+      "regions": []
+    },
+    {
+      "id": "0a93fa295b9b10772ec7bd4b",
+      "title": "Total Energies übernimmt auch Geschäftsbetrieb von Pvwerk und Sonnen Tiefbau",
+      "url": "https://www.pv-magazine.de/2026/12/16/total-energies-uebernimmt-auch-geschaeftsbetrieb-von-pvwerk-und-sonnen-tiefbau/",
+      "published_at": "2026-12-16T10:52:47Z",
+      "source_id": "pv-magazine-de",
+      "language": "de",
+      "summary": "Total Energies übernimmt auch Geschäftsbetrieb von Pvwerk und Sonnen Tiefbau Der überwiegende Teil der Arbeitsplätze bei den Enerparc-Schwestergesellschaften, die sich in Insolvenz in Eigenverwaltung befanden, sollen damit erhalten bleiben. Die Errichtung der Photovoltaik-Kraftwerke und Batteriespeicher sowie der Service werden fortgesetzt.",
+      "tags": [],
+      "regions": []
+    },
+    {
+      "id": "bbfa3685e42d23f83484ed4a",
+      "title": "Microverdi: Micros elektrischer Mini-SUV-Pickup-Buggy soll ab 15.000 Euro kosten",
+      "url": "https://www.golem.de/news/microverdi-micros-elektrischer-mini-suv-pickup-buggy-soll-ab-15-000-euro-kosten-2612-216446.html",
+      "published_at": "2026-12-16T10:17:01Z",
+      "source_id": "golem-rss",
+      "language": "de",
+      "summary": "Microverdi: Micros elektrischer Mini-SUV-Pickup-Buggy soll ab 15.000 Euro kosten Der Microverdi ist nicht einmal drei Meter lang, soll bis zu 200 km weit kommen und vier Bauformen in einem Elektroauto vereinen. ( Elektroauto , Auto )",
+      "tags": [],
+      "regions": []
+    },
+    {
+      "id": "982686c3b6bce72cd26548c0",
+      "title": "MiSpeL: 25 Prozent Rendite für Gewerbespeicher mit Arbitragehandel",
+      "url": "https://www.pv-magazine.de/2026/12/16/mispel-25-prozent-rendite-fuer-gewerbespeicher-mit-arbitragehandel/",
+      "published_at": "2026-12-16T08:45:00Z",
+      "source_id": "pv-magazine-de",
+      "language": "de",
+      "summary": "MiSpeL: 25 Prozent Rendite für Gewerbespeicher mit Arbitragehandel Mit Inkrafttreten der MiSpeL-Regelung wird Arbitragehandel mit Batteriespeichern auch hinter dem Zähler deutlich wirtschaftlicher. Minimum Energy hat durchgerechnet, wie sich Auslegung und Betrieb unter den neuen Bedingungen ändern. Im Beispiel steigert der Speicher die Einsparungen bei den Strombeschaffungskosten um 64 Prozent. Di",
+      "tags": [],
+      "regions": []
+    },
+    {
       "id": "381006cea29eeb13f91f958a",
       "title": "heise+ | E-Auto: Wann Sie wegen zu geringer Reichweite Geld zurückbekommen",
       "url": "https://www.heise.de/hintergrund/E-Auto-Wann-Sie-wegen-zu-geringer-Reichweite-Geld-zurueckbekommen-11417456.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
@@ -9,76 +68,6 @@
       "source_id": "heise-news",
       "language": "de",
       "summary": "heise+ | E-Auto: Wann Sie wegen zu geringer Reichweite Geld zurückbekommen Viele Käufer von Elektroautos stellen fest, dass die Reichweite hinter den Angaben des Herstellers zurückbleibt. Unter Umständen liegt ein Sachmangel vor.",
-      "tags": [],
-      "regions": []
-    },
-    {
-      "id": "496acc1c7a891ff14cd2bb4a",
-      "title": "Mobilität & Klima: Neue Benziner und Diesel könnten das \"Verbrenner-Aus\" überleben",
-      "url": "https://www.golem.de/news/klimaschutz-europaparlament-weicht-verbrenner-aus-auf-2612-216404.html",
-      "published_at": "2026-12-15T13:25:02Z",
-      "source_id": "golem-rss",
-      "language": "de",
-      "summary": "Mobilität & Klima: Neue Benziner und Diesel könnten das \"Verbrenner-Aus\" überleben Autos, die nur bestimmte Kraftstoffe tanken, sollen als emissionsfrei gelten. Ob es genug davon gibt, ist offen. Von Friedhelm Greis ( Elektroauto , Auto )",
-      "tags": [
-        "umwelt"
-      ],
-      "regions": []
-    },
-    {
-      "id": "17031810ff076a2c32c958ba",
-      "title": "TAD: Teslas Fahrassistent bekommt EU-Typengenehmigung",
-      "url": "https://www.golem.de/news/tad-teslas-fahrassistent-bekommt-eu-typengenehmigung-2612-216401.html",
-      "published_at": "2026-12-15T13:11:01Z",
-      "source_id": "golem-rss",
-      "language": "de",
-      "summary": "TAD: Teslas Fahrassistent bekommt EU-Typengenehmigung Teslas Fahrassistenzsystem hat eine EU-Typengenehmigung erhalten - ein Schritt zur EU-weiten Zulassung. ( Tesla , Elektroauto )",
-      "tags": [
-        "politik"
-      ],
-      "regions": []
-    },
-    {
-      "id": "dc579c01d51ce4cb37ac01ef",
-      "title": "Autohersteller: Faraday Future gibt nach 12 Jahren den Autobau auf",
-      "url": "https://www.golem.de/news/autohersteller-faraday-future-gibt-nach-12-jahren-den-autobau-auf-2612-216390.html",
-      "published_at": "2026-12-15T11:28:01Z",
-      "source_id": "golem-rss",
-      "language": "de",
-      "summary": "Autohersteller: Faraday Future gibt nach 12 Jahren den Autobau auf Faraday Future hat viele Jahre lang versucht, seine Vision eines Elektroautos auf die Straße zu bekommen. Künftig soll der Fokus auf Robotik liegen. ( Faraday Future , Roboter )",
-      "tags": [],
-      "regions": []
-    },
-    {
-      "id": "4519ef7db745cc129c91dc18",
-      "title": "Marcley und Razo Energy planen Batteriespeicher und Energiemanagement als Standard für gemeinschaftliche Gebäudeversorgung",
-      "url": "https://www.pv-magazine.de/2026/12/15/marcley-und-razo-energy-planen-batteriespeicher-und-energiemanagement-als-standard-fuer-gemeinschaftliche-gebaeudeversorgung/",
-      "published_at": "2026-12-15T10:25:00Z",
-      "source_id": "pv-magazine-de",
-      "language": "de",
-      "summary": "Marcley und Razo Energy planen Batteriespeicher und Energiemanagement als Standard für gemeinschaftliche Gebäudeversorgung In einem Pilotprojekt in Peine erreichten die beiden Partner einen Photovoltaik-Anteil von 80 Prozent am Stromverbrauch. Auf dieser Basis sollen ab 2027 neue Projekte standardmäßig mit Speicher und Energiemanagement entstehen. Die Einbindung von Wallboxen und Wärmepumpen ist i",
-      "tags": [],
-      "regions": []
-    },
-    {
-      "id": "2012cde94ccd74b55f20c980",
-      "title": "10-Jahres-Hybrid-PPA für 58 Megawatt Solarpark kombiniert mit 130 Megawattstunden-Speicher",
-      "url": "https://www.pv-magazine.de/2026/12/15/10-jahres-hybrid-ppa-fuer-58-megawatt-solarpark-kombiniert-mit-130-megawattstunden-speicher/",
-      "published_at": "2026-12-15T09:30:10Z",
-      "source_id": "pv-magazine-de",
-      "language": "de",
-      "summary": "10-Jahres-Hybrid-PPA für 58 Megawatt Solarpark kombiniert mit 130 Megawattstunden-Speicher The Dillinger Group, DB Energie und Terra One sind an dem Projekt in Mecklenburg-Vorpommern beteiligt. Der Batteriespeicher ist auf vier Stunden ausgelegt und soll für Zusatzerlöse am Intraday-Markt optimiert werden.",
-      "tags": [],
-      "regions": []
-    },
-    {
-      "id": "700113c9d2f99027c82a831b",
-      "title": "Solarpark mit Batteriespeicher kaufen? Zehn Fragen, die Anleger vor der Unterschrift stellen sollten",
-      "url": "https://www.pv-magazine.de/2026/12/15/solarpark-mit-batteriespeicher-kaufen-zehn-fragen-die-anleger-vor-der-unterschrift-stellen-sollten/",
-      "published_at": "2026-12-15T08:49:00Z",
-      "source_id": "pv-magazine-de",
-      "language": "de",
-      "summary": "Solarpark mit Batteriespeicher kaufen? Zehn Fragen, die Anleger vor der Unterschrift stellen sollten Wer in einen Solarpark mit Batteriespeicher investiert, sollte sich nicht auf den Preis pro Kilowattpeak verlassen. Thomas Haberl, Gründer von Ohana Invest, zeigt, welche zehn Fragen Anleger stellen sollten, bevor sie unterschreiben.",
       "tags": [],
       "regions": []
     }
