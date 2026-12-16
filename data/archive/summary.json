@@ -1,8 +1,8 @@
 {
   "schema_version": "0.3.0",
-  "generated_at_utc": "2026-12-16T08:35:41Z",
+  "generated_at_utc": "2026-12-16T15:58:09Z",
   "archive_article_cap": 3500,
-  "total_in_archive": 1171,
+  "total_in_archive": 1176,
   "articles_per_month": {
     "2026-05": 100,
     "2026-06": 162,
@@ -11,9 +11,68 @@
     "2026-09": 175,
     "2026-10": 176,
     "2026-11": 180,
-    "2026-12": 83
+    "2026-12": 88
   },
   "recent_for_ui": [
+    {
+      "id": "a9da36c89f1e55c33fd9e1d5",
+      "title": "Fraport sucht Partner für Bau eines 5-Stunden-Speichers am Flughafen",
+      "url": "https://www.pv-magazine.de/2026/12/16/fraport-sucht-partner-fuer-bau-eines-5-stunden-speichers-am-flughafen/",
+      "published_at": "2026-12-16T14:23:55Z",
+      "source_id": "pv-magazine-de",
+      "language": "de",
+      "summary": "Fraport sucht Partner für Bau eines 5-Stunden-Speichers am Flughafen Die Flughafengesellschaft hat eine Markterkundung gestartet. Sie sucht Interessenten, die einen Batteriespeicher mit mindestens 20 Megawatt Leistung und 100 Megawattstunden Kapazität am Flughafen Frankfurt bauen wollen.",
+      "tags": [
+        "exploration"
+      ],
+      "regions": []
+    },
+    {
+      "id": "7536a45c640c5fcb6cadb6b4",
+      "title": "Schleswig-Holstein: US-Unternehmen Lyten baut Rechenzentrum auf Northvolt-Gelände",
+      "url": "https://www.sueddeutsche.de/wirtschaft/schleswig-holstein-northvolt-lyten-batteriefabrik-rechenzentren-subventionen-li.3597290",
+      "published_at": "2026-12-16T13:52:51Z",
+      "source_id": "sueddeutsche-wirtschaft",
+      "language": "de",
+      "summary": "Schleswig-Holstein: US-Unternehmen Lyten baut Rechenzentrum auf Northvolt-Gelände Eigentlich hätte in Heide eine Batteriefabrik entstehen sollen. Doch daraus wurde nichts. Nun will ein US-Unternehmen erst mal ein Rechenzentrum bauen – mit deutlich kleinerem Investitionsvolumen.",
+      "tags": [
+        "industrie"
+      ],
+      "regions": []
+    },
+    {
+      "id": "0a93fa295b9b10772ec7bd4b",
+      "title": "Total Energies übernimmt auch Geschäftsbetrieb von Pvwerk und Sonnen Tiefbau",
+      "url": "https://www.pv-magazine.de/2026/12/16/total-energies-uebernimmt-auch-geschaeftsbetrieb-von-pvwerk-und-sonnen-tiefbau/",
+      "published_at": "2026-12-16T10:52:47Z",
+      "source_id": "pv-magazine-de",
+      "language": "de",
+      "summary": "Total Energies übernimmt auch Geschäftsbetrieb von Pvwerk und Sonnen Tiefbau Der überwiegende Teil der Arbeitsplätze bei den Enerparc-Schwestergesellschaften, die sich in Insolvenz in Eigenverwaltung befanden, sollen damit erhalten bleiben. Die Errichtung der Photovoltaik-Kraftwerke und Batteriespeicher sowie der Service werden fortgesetzt.",
+      "tags": [],
+      "regions": []
+    },
+    {
+      "id": "bbfa3685e42d23f83484ed4a",
+      "title": "Microverdi: Micros elektrischer Mini-SUV-Pickup-Buggy soll ab 15.000 Euro kosten",
+      "url": "https://www.golem.de/news/microverdi-micros-elektrischer-mini-suv-pickup-buggy-soll-ab-15-000-euro-kosten-2612-216446.html",
+      "published_at": "2026-12-16T10:17:01Z",
+      "source_id": "golem-rss",
+      "language": "de",
+      "summary": "Microverdi: Micros elektrischer Mini-SUV-Pickup-Buggy soll ab 15.000 Euro kosten Der Microverdi ist nicht einmal drei Meter lang, soll bis zu 200 km weit kommen und vier Bauformen in einem Elektroauto vereinen. ( Elektroauto , Auto )",
+      "tags": [],
+      "regions": []
+    },
+    {
+      "id": "982686c3b6bce72cd26548c0",
+      "title": "MiSpeL: 25 Prozent Rendite für Gewerbespeicher mit Arbitragehandel",
+      "url": "https://www.pv-magazine.de/2026/12/16/mispel-25-prozent-rendite-fuer-gewerbespeicher-mit-arbitragehandel/",
+      "published_at": "2026-12-16T08:45:00Z",
+      "source_id": "pv-magazine-de",
+      "language": "de",
+      "summary": "MiSpeL: 25 Prozent Rendite für Gewerbespeicher mit Arbitragehandel Mit Inkrafttreten der MiSpeL-Regelung wird Arbitragehandel mit Batteriespeichern auch hinter dem Zähler deutlich wirtschaftlicher. Minimum Energy hat durchgerechnet, wie sich Auslegung und Betrieb unter den neuen Bedingungen ändern. Im Beispiel steigert der Speicher die Einsparungen bei den Strombeschaffungskosten um 64 Prozent. Di",
+      "tags": [],
+      "regions": []
+    },
     {
       "id": "381006cea29eeb13f91f958a",
       "title": "heise+ | E-Auto: Wann Sie wegen zu geringer Reichweite Geld zurückbekommen",
@@ -4568,61 +4627,6 @@
       "source_id": "golem-rss",
       "language": "de",
       "summary": "Elektro-Kleinwagen: GTI-Version des VW ID.Polo startet bei 40.000 Euro VW bietet mit dem ID.Polo erstmals eine vollelektrische GTI-Version an. Die Höchstgeschwindigkeit wurde auf Wunsch der Kunden erhöht. ( Elektroauto , Technologie )",
-      "tags": [],
-      "regions": []
-    },
-    {
-      "id": "0fefac697fc99d6964250567",
-      "title": "Langzeitspeicher: Zwei Länder, eine Versorgungslücke",
-      "url": "https://www.pv-magazine.de/2026/10/07/langzeitspeicher-zwei-laender-eine-versorgungsluecke/",
-      "published_at": "2026-10-07T12:51:00Z",
-      "source_id": "pv-magazine-de",
-      "language": "de",
-      "summary": "Langzeitspeicher: Zwei Länder, eine Versorgungslücke Großbritannien schafft mit einem Cap-and-Floor-Modell einen Markt für Batteriespeicher mit bis zu 18 Stunden Entladedauer. Deutschland steht vor einer ähnlichen Versorgungslücke, doch das StromVKG ist so ausgestaltet, dass Speicher kaum zum Zuge kommen dürften. Der Vergleich zeigt, wie unterschiedlich zwei Länder dieselbe Aufgabe angehen – und w",
-      "tags": [],
-      "regions": []
-    },
-    {
-      "id": "68316247d7844fdd41bfa23c",
-      "title": "Morreon bietet KI-Plattform zur beschleunigten Planung von Batteriespeichern an",
-      "url": "https://www.pv-magazine.de/2026/10/07/morreon-bietet-ki-plattform-zur-beschleunigten-planung-von-batteriespeichern-an/",
-      "published_at": "2026-10-07T11:20:00Z",
-      "source_id": "pv-magazine-de",
-      "language": "de",
-      "summary": "Morreon bietet KI-Plattform zur beschleunigten Planung von Batteriespeichern an Das deutsche Start-up hat eine KI-basierte Plattform entwickelt, um die Planung, die Konstruktionsoptimierung, die Ausschreibung und die Projektterminierung für Batteriespeicher und andere Energieinfrastrukturprojekte zu optimieren. Das System automatisiert die Datenverarbeitung und die Layoutplanung unter Beibehaltung",
-      "tags": [],
-      "regions": []
-    },
-    {
-      "id": "f7124144a6713dc63a043d24",
-      "title": "Jaguar Type 01 vorgestellt: Fast viermal so lang wie hoch",
-      "url": "https://www.golem.de/news/jaguar-type-01-vorgestellt-fast-viermal-so-lang-wie-hoch-2610-213806.html",
-      "published_at": "2026-10-07T10:46:02Z",
-      "source_id": "golem-rss",
-      "language": "de",
-      "summary": "Jaguar Type 01 vorgestellt: Fast viermal so lang wie hoch Trotz viel Kritik am Type 00 bringt Jaguar den Type 01 kaum verändert auf den Markt. Auch im Innenraum finden sich ungewöhnliche Designelemente. ( Elektroauto , Technologie )",
-      "tags": [],
-      "regions": []
-    },
-    {
-      "id": "94e786f02765541e2671b3e2",
-      "title": "Autoindustrie: Mercedes stürzt in China weiter ab",
-      "url": "https://www.sueddeutsche.de/wirtschaft/mercedes-china-absatz-elektroautos-2026-li.3559827",
-      "published_at": "2026-10-07T09:37:46Z",
-      "source_id": "sueddeutsche-wirtschaft",
-      "language": "de",
-      "summary": "Autoindustrie: Mercedes stürzt in China weiter ab In der Volksrepublik verkauft Mercedes rund ein Drittel weniger Autos als im Vorjahr. Hoffnung macht dagegen der Trend bei den Elektroautos.",
-      "tags": [],
-      "regions": []
-    },
-    {
-      "id": "733e30d3107866c101a379a6",
-      "title": "Zeekr 9X: Luxus-SUV mit Kino und Range Extender",
-      "url": "https://www.golem.de/news/zeekr-9x-luxus-suv-mit-kino-und-range-extender-2610-213761.html",
-      "published_at": "2026-10-07T06:57:02Z",
-      "source_id": "golem-rss",
-      "language": "de",
-      "summary": "Zeekr 9X: Luxus-SUV mit Kino und Range Extender Mit dem Zeekr 9X greift die Geely-Marke etablierte Luxus-SUVs an. Sein Antrieb kombiniert elektrisches Fahren mit Plug-in-Hybrid und Range Extender. Ein Bericht von Dirk Kunde ( Auto , Elektroauto )",
       "tags": [],
       "regions": []
     }
