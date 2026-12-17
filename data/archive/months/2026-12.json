@@ -1,8 +1,19 @@
 {
   "schema_version": "0.3.0",
   "month": "2026-12",
-  "article_count": 88,
+  "article_count": 89,
   "articles": [
+    {
+      "id": "e72feab29ee0dc60c0bfdb9c",
+      "title": "Lkw-Ladeinfrastruktur: Was Planer aus den Erfahrungen von Logistikern lernen können",
+      "url": "https://www.pv-magazine.de/2026/12/16/lkw-ladeinfrastruktur-was-planer-aus-den-erfahrungen-von-logistikern-lernen-koennen/",
+      "published_at": "2026-12-16T16:14:13Z",
+      "source_id": "pv-magazine-de",
+      "language": "de",
+      "summary": "Lkw-Ladeinfrastruktur: Was Planer aus den Erfahrungen von Logistikern lernen können Wie spielen Netzanschluss, Batteriespeicher, Ladeinfrastruktur und Photovoltaik bei einem Lkw-Ladedepot zusammen? Zwei Praxisbeispiele aus Bremen und Bayern zeigen, welche Herausforderungen sich bei der Planung von Ladedepots mit Energiemanagement und öffentlichen Ladeparks mit Megawatt-Charging ergeben. Dabei gilt",
+      "tags": [],
+      "regions": []
+    },
     {
       "id": "a9da36c89f1e55c33fd9e1d5",
       "title": "Fraport sucht Partner für Bau eines 5-Stunden-Speichers am Flughafen",

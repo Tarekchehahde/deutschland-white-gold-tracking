@@ -1,8 +1,8 @@
 {
   "schema_version": "0.3.0",
-  "generated_at_utc": "2026-12-16T15:58:09Z",
+  "generated_at_utc": "2026-12-17T00:06:27Z",
   "archive_article_cap": 3500,
-  "total_in_archive": 1176,
+  "total_in_archive": 1177,
   "articles_per_month": {
     "2026-05": 100,
     "2026-06": 162,
@@ -11,9 +11,20 @@
     "2026-09": 175,
     "2026-10": 176,
     "2026-11": 180,
-    "2026-12": 88
+    "2026-12": 89
   },
   "recent_for_ui": [
+    {
+      "id": "e72feab29ee0dc60c0bfdb9c",
+      "title": "Lkw-Ladeinfrastruktur: Was Planer aus den Erfahrungen von Logistikern lernen können",
+      "url": "https://www.pv-magazine.de/2026/12/16/lkw-ladeinfrastruktur-was-planer-aus-den-erfahrungen-von-logistikern-lernen-koennen/",
+      "published_at": "2026-12-16T16:14:13Z",
+      "source_id": "pv-magazine-de",
+      "language": "de",
+      "summary": "Lkw-Ladeinfrastruktur: Was Planer aus den Erfahrungen von Logistikern lernen können Wie spielen Netzanschluss, Batteriespeicher, Ladeinfrastruktur und Photovoltaik bei einem Lkw-Ladedepot zusammen? Zwei Praxisbeispiele aus Bremen und Bayern zeigen, welche Herausforderungen sich bei der Planung von Ladedepots mit Energiemanagement und öffentlichen Ladeparks mit Megawatt-Charging ergeben. Dabei gilt",
+      "tags": [],
+      "regions": []
+    },
     {
       "id": "a9da36c89f1e55c33fd9e1d5",
       "title": "Fraport sucht Partner für Bau eines 5-Stunden-Speichers am Flughafen",
@@ -4616,17 +4627,6 @@
       "source_id": "golem-rss",
       "language": "de",
       "summary": "Porsches E-Rückzug: Kurzfristig richtig, langfristig riskant Porsche will wieder mehr Geld pro Auto verdienen und setzt auf teurere Modelle mit Verbrennungsmotor und Hybrid-Antrieb. Eine Strategie, die zum Problem werden könnte. Eine Analyse von Dirk Kunde ( Porsche , Elektroauto )",
-      "tags": [],
-      "regions": []
-    },
-    {
-      "id": "e63c5805c8b25bf1f2e55ceb",
-      "title": "Elektro-Kleinwagen: GTI-Version des VW ID.Polo startet bei 40.000 Euro",
-      "url": "https://www.golem.de/news/elektro-kleinwagen-gti-version-des-vw-id-polo-startet-bei-40-000-euro-2610-213824.html",
-      "published_at": "2026-10-07T13:36:01Z",
-      "source_id": "golem-rss",
-      "language": "de",
-      "summary": "Elektro-Kleinwagen: GTI-Version des VW ID.Polo startet bei 40.000 Euro VW bietet mit dem ID.Polo erstmals eine vollelektrische GTI-Version an. Die Höchstgeschwindigkeit wurde auf Wunsch der Kunden erhöht. ( Elektroauto , Technologie )",
       "tags": [],
       "regions": []
     }
