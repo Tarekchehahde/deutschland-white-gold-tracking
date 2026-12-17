@@ -2,6 +2,17 @@
   "schema_version": "0.2.0",
   "articles": [
     {
+      "id": "e72feab29ee0dc60c0bfdb9c",
+      "title": "Lkw-Ladeinfrastruktur: Was Planer aus den Erfahrungen von Logistikern lernen können",
+      "url": "https://www.pv-magazine.de/2026/12/16/lkw-ladeinfrastruktur-was-planer-aus-den-erfahrungen-von-logistikern-lernen-koennen/",
+      "published_at": "2026-12-16T16:14:13Z",
+      "source_id": "pv-magazine-de",
+      "language": "de",
+      "summary": "Lkw-Ladeinfrastruktur: Was Planer aus den Erfahrungen von Logistikern lernen können Wie spielen Netzanschluss, Batteriespeicher, Ladeinfrastruktur und Photovoltaik bei einem Lkw-Ladedepot zusammen? Zwei Praxisbeispiele aus Bremen und Bayern zeigen, welche Herausforderungen sich bei der Planung von Ladedepots mit Energiemanagement und öffentlichen Ladeparks mit Megawatt-Charging ergeben. Dabei gilt",
+      "tags": [],
+      "regions": []
+    },
+    {
       "id": "a9da36c89f1e55c33fd9e1d5",
       "title": "Fraport sucht Partner für Bau eines 5-Stunden-Speichers am Flughafen",
       "url": "https://www.pv-magazine.de/2026/12/16/fraport-sucht-partner-fuer-bau-eines-5-stunden-speichers-am-flughafen/",
@@ -57,17 +68,6 @@
       "source_id": "pv-magazine-de",
       "language": "de",
       "summary": "MiSpeL: 25 Prozent Rendite für Gewerbespeicher mit Arbitragehandel Mit Inkrafttreten der MiSpeL-Regelung wird Arbitragehandel mit Batteriespeichern auch hinter dem Zähler deutlich wirtschaftlicher. Minimum Energy hat durchgerechnet, wie sich Auslegung und Betrieb unter den neuen Bedingungen ändern. Im Beispiel steigert der Speicher die Einsparungen bei den Strombeschaffungskosten um 64 Prozent. Di",
-      "tags": [],
-      "regions": []
-    },
-    {
-      "id": "381006cea29eeb13f91f958a",
-      "title": "heise+ | E-Auto: Wann Sie wegen zu geringer Reichweite Geld zurückbekommen",
-      "url": "https://www.heise.de/hintergrund/E-Auto-Wann-Sie-wegen-zu-geringer-Reichweite-Geld-zurueckbekommen-11417456.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
-      "published_at": "2026-12-16T06:30:00Z",
-      "source_id": "heise-news",
-      "language": "de",
-      "summary": "heise+ | E-Auto: Wann Sie wegen zu geringer Reichweite Geld zurückbekommen Viele Käufer von Elektroautos stellen fest, dass die Reichweite hinter den Angaben des Herstellers zurückbleibt. Unter Umständen liegt ein Sachmangel vor.",
       "tags": [],
       "regions": []
     }
