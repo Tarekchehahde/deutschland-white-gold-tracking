@@ -1,8 +1,111 @@
 {
   "schema_version": "0.3.0",
   "month": "2026-12",
-  "article_count": 93,
+  "article_count": 102,
   "articles": [
+    {
+      "id": "c359b19f0b3468767fdf7136",
+      "title": "Kompakter Elektro-SUV: Cupra Raval Delta - kleiner Elektro-SUV könnte 2027 kommen",
+      "url": "https://www.golem.de/news/kompakter-elektro-suv-cupra-raval-delta-kleiner-elektro-suv-koennte-2027-kommen-2612-216522.html",
+      "published_at": "2026-12-17T17:25:02Z",
+      "source_id": "golem-rss",
+      "language": "de",
+      "summary": "Kompakter Elektro-SUV: Cupra Raval Delta - kleiner Elektro-SUV könnte 2027 kommen Cupra arbeitet offenbar an einem kompakten Elektro-SUV auf Basis des Raval. Ein Marktstart Ende 2027 ist möglich. ( Cupra , Elektroauto )",
+      "tags": [],
+      "regions": []
+    },
+    {
+      "id": "f2c57a63ce6f26f3daa8e66a",
+      "title": "Bundesnetzagentur: Bis zu 25 GW Kraftwerksleistung fehlen bald",
+      "url": "https://www.golem.de/news/bundesnetzagentur-bis-zu-25-gw-kraftwerksleistung-fehlen-bald-2612-216521.html",
+      "published_at": "2026-12-17T16:52:02Z",
+      "source_id": "golem-rss",
+      "language": "de",
+      "summary": "Bundesnetzagentur: Bis zu 25 GW Kraftwerksleistung fehlen bald Laut Bundesnetzagentur werden in wenigen Jahren enorme Kapazitäten fehlen. Allerdings sind die Prognosen sehr vorsichtig gehalten. ( Energiewende , Elektromobilität )",
+      "tags": [],
+      "regions": []
+    },
+    {
+      "id": "a7be2bb5127bc90802bb8415",
+      "title": "Mit dem E-Auto durch die Krise",
+      "url": "https://www.pv-magazine.de/2026/12/17/mit-dem-e-auto-durch-die-krise/",
+      "published_at": "2026-12-17T15:45:00Z",
+      "source_id": "pv-magazine-de",
+      "language": "de",
+      "summary": "Mit dem E-Auto durch die Krise Die Deutschen sollen resilienter werden, immer genügend Wasser und Lebensmittel bevorraten und sich mit Kurbelradios ausstatten. Zeitweilige Autarkie durch Photovoltaikanlage und Speicher ist ebenfalls vorteilhaft. Mit einem bidirektionalen Elektroauto lässt sich der Zeitraum deutlich verlängern. Worauf muss man dabei achten?",
+      "tags": [],
+      "regions": []
+    },
+    {
+      "id": "a55bd8ea631e4fe04e6f0f79",
+      "title": "Kritische Rohstoffe: Resilienz „made in Europa“ kostet",
+      "url": "https://www.faz.net/aktuell/wirtschaft/unternehmen/kritische-rohstoffe-unabhaengigkeit-von-china-kostet-geld-201784150.html",
+      "published_at": "2026-12-17T14:55:29Z",
+      "source_id": "faz-aktuell",
+      "language": "de",
+      "summary": "Kritische Rohstoffe: Resilienz „made in Europa“ kostet Im Handelskonflikt der Supermächte muss Deutschland seine Unabhängigkeit erhöhen. Der Kompromiss für einen Magnethersteller ist ein guter Ansatz. Ein wichtiges Signal kommt dabei aus der Industrie.",
+      "tags": [],
+      "regions": []
+    },
+    {
+      "id": "ded48c3a24374e8636e98fe1",
+      "title": "Kraftwerke überbewertet, Speicher kommen zu kurz: BNE kritisiert Versorgungssicherheitsmonitoring der Bundesnetzagentur",
+      "url": "https://www.pv-magazine.de/2026/12/17/kraftwerke-ueberbewertet-speicher-kommen-zu-kurz-bne-kritisiert-versorgungssicherheitsmonitoring-der-bundesnetzagentur/",
+      "published_at": "2026-12-17T14:31:00Z",
+      "source_id": "pv-magazine-de",
+      "language": "de",
+      "summary": "Kraftwerke überbewertet, Speicher kommen zu kurz: BNE kritisiert Versorgungssicherheitsmonitoring der Bundesnetzagentur Die Bundesregierung hat den Bericht der Bundesnetzagentur zur Elektrizitäts-Versorgungssicherheit beschlossen. Dort wird die Bedeutung der jüngsten Kraftwerksausschreibungen unterstrichen und der Zubau weiterer Kapazitäten gefordert. Der Bundesverband Neue Energiewirtschaft sieht",
+      "tags": [
+        "politik"
+      ],
+      "regions": []
+    },
+    {
+      "id": "7bf7b0821e2991a115159c64",
+      "title": "Vergünstigte Tarife: Hamburg schafft kostenloses Parken für E-Autos ab",
+      "url": "https://www.golem.de/news/verguenstigte-tarife-hamburg-schafft-kostenloses-parken-fuer-e-autos-ab-2612-216495.html",
+      "published_at": "2026-12-17T14:09:02Z",
+      "source_id": "golem-rss",
+      "language": "de",
+      "summary": "Vergünstigte Tarife: Hamburg schafft kostenloses Parken für E-Autos ab Nach rund zehn Jahren endet in Hamburg das kostenlose Parken mit E-Kennzeichen. Ab dem 1. Januar 2027 gilt ein reduzierter Stundentarif. ( Elektroauto , Politik )",
+      "tags": [],
+      "regions": []
+    },
+    {
+      "id": "a18be647f31f606934a2ba03",
+      "title": "Neuausrichtung für Batteriespeichergeschäft von Varta",
+      "url": "https://www.pv-magazine.de/2026/12/17/neuausrichtung-fuer-batteriespeichergeschaeft-von-varta/",
+      "published_at": "2026-12-17T13:25:00Z",
+      "source_id": "pv-magazine-de",
+      "language": "de",
+      "summary": "Neuausrichtung für Batteriespeichergeschäft von Varta Mit den zwei neuen strategischen Investoren sollen die Systeme und Dienstleistungen weiterentwickelt werden. Dafür übernimmt das Konsortium den Standort in Nördlingen. Im Fokus stehen sowohl die Photovoltaik-Heimspeicher als auch der Ausbau des Geschäftsbereichs gewerblicher und industrieller Speicherlösungen.",
+      "tags": [],
+      "regions": []
+    },
+    {
+      "id": "d3b03f6b637134f7f603772b",
+      "title": "Esforin übernimmt Vermarktung der Zink-Halogenid-Batteriespeicher von Capac",
+      "url": "https://www.pv-magazine.de/2026/12/17/esforin-uebernimmt-vermarktung-der-zink-halogenid-batteriespeicher-von-capac/",
+      "published_at": "2026-12-17T12:20:00Z",
+      "source_id": "pv-magazine-de",
+      "language": "de",
+      "summary": "Esforin übernimmt Vermarktung der Zink-Halogenid-Batteriespeicher von Capac Ein Pilotprojekt mit der neuen Batterietechnologie in Bruchsal soll Anfang 2027 ans Netz gehen. Die Projektpipeline von Capac in Europa beläuft sich nach Angaben des Unternehmens aber bereits auf Speicher mit bis zu 2 Gigawattstunden Kapazität, die perspektivisch alle von Esforin an den Strom- und Regelenergiemärkten verma",
+      "tags": [
+        "industrie"
+      ],
+      "regions": []
+    },
+    {
+      "id": "ecf82b9be69a1e28870e7ab8",
+      "title": "Mit Vollgas auf die Gleise: E-Auto legt Bahnstrecke bei Langenargen lahm",
+      "url": "https://www.tagesschau.de/inland/regional/badenwuerttemberg/swr-mit-vollgas-auf-die-gleise-e-auto-legt-bahnstrecke-bei-langenargen-lahm-100.html",
+      "published_at": "2026-12-17T11:47:26Z",
+      "source_id": "tagesschau-bw",
+      "language": "de",
+      "summary": "Mit Vollgas auf die Gleise: E-Auto legt Bahnstrecke bei Langenargen lahm Eine Autofahrerin verwechselt beim Losfahren die Gänge und landet mit ihrem Elektroauto auf den Bahngleisen. Die Bergung dauert fast vier Stunden. Züge fallen aus.",
+      "tags": [],
+      "regions": []
+    },
     {
       "id": "95f4892c5fe8e00b28a68158",
       "title": "EnBW baut 2,7 Gigawattstunden-Speicher auf ehemaliger AKW-Kühlturmfläche",
@@ -32,7 +135,7 @@
       "published_at": "2026-12-17T08:26:00Z",
       "source_id": "pv-magazine-de",
       "language": "de",
-      "summary": "Luxcara baut 600 Megawattstunden-Batteriespeicher in Niedersachsen Der 4-Stunden-Speicher in Lamspringe ist das zweite Projekt des deutschen Investment Manager für Energieinfrastruktur in Deutschland. Der Batteriespeicher gehört zu einer Projektpipeline über ein Gigawatt in der Umsetzung und soll im 4. Quartal 2027 ans Netz.",
+      "summary": "Luxcara baut 600 Megawattstunden-Batteriespeicher in Niedersachsen Der 4-Stunden-Speicher in Lamspringe ist das zweite Projekt des deutschen Investment Managers für Energieinfrastruktur in Deutschland. Der Batteriespeicher gehört zu einer Projektpipeline mit einem Gigawatt in der Umsetzung und soll im 4. Quartal 2027 ans Netz.",
       "tags": [],
       "regions": []
     },
