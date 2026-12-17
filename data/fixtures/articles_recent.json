@@ -2,6 +2,39 @@
   "schema_version": "0.2.0",
   "articles": [
     {
+      "id": "95f4892c5fe8e00b28a68158",
+      "title": "EnBW baut 2,7 Gigawattstunden-Speicher auf ehemaliger AKW-Kühlturmfläche",
+      "url": "https://www.pv-magazine.de/2026/12/17/enbw-baut-27-gigawattstunden-speicher-auf-ehemaliger-akw-kuehlturmflaeche/",
+      "published_at": "2026-12-17T09:46:57Z",
+      "source_id": "pv-magazine-de",
+      "language": "de",
+      "summary": "EnBW baut 2,7 Gigawattstunden-Speicher auf ehemaliger AKW-Kühlturmfläche Grünes Licht für einen Batteriespeicher mit 535 Megawatt in Neckarwestheim hat der Vorstand des Energiekonzerns gegeben. Die Inbetriebnahme ist für 2029 vorgesehen, wobei er sich durch Erlöse aus dem Strommarkt refinanzieren soll.",
+      "tags": [],
+      "regions": []
+    },
+    {
+      "id": "d0542c47738f33128c4846dd",
+      "title": "Enervis-Batteriespeicher-Index: Erlöse sinken im November trotz weiterhin hoher Strompreise erneut deutlich",
+      "url": "https://www.pv-magazine.de/2026/12/17/enervis-batteriespeicher-index-erloese-sinken-im-november-trotz-weiterhin-hoher-strompreise-erneut-deutlich/",
+      "published_at": "2026-12-17T08:44:00Z",
+      "source_id": "pv-magazine-de",
+      "language": "de",
+      "summary": "Enervis-Batteriespeicher-Index: Erlöse sinken im November trotz weiterhin hoher Strompreise erneut deutlich Unabhängige Einschätzung von historischen und zukünftig erzielbaren Erlösen für Großbatteriespeicher",
+      "tags": [],
+      "regions": []
+    },
+    {
+      "id": "22b7fd6d08922d7e911df05d",
+      "title": "Luxcara baut 600 Megawattstunden-Batteriespeicher in Niedersachsen",
+      "url": "https://www.pv-magazine.de/2026/12/17/luxcara-baut-600-megawattstunden-batteriespeicher-in-niedersachsen/",
+      "published_at": "2026-12-17T08:26:00Z",
+      "source_id": "pv-magazine-de",
+      "language": "de",
+      "summary": "Luxcara baut 600 Megawattstunden-Batteriespeicher in Niedersachsen Der 4-Stunden-Speicher in Lamspringe ist das zweite Projekt des deutschen Investment Manager für Energieinfrastruktur in Deutschland. Der Batteriespeicher gehört zu einer Projektpipeline über ein Gigawatt in der Umsetzung und soll im 4. Quartal 2027 ans Netz.",
+      "tags": [],
+      "regions": []
+    },
+    {
       "id": "e72feab29ee0dc60c0bfdb9c",
       "title": "Lkw-Ladeinfrastruktur: Was Planer aus den Erfahrungen von Logistikern lernen können",
       "url": "https://www.pv-magazine.de/2026/12/16/lkw-ladeinfrastruktur-was-planer-aus-den-erfahrungen-von-logistikern-lernen-koennen/",
@@ -50,17 +83,6 @@
       "regions": []
     },
     {
-      "id": "bbfa3685e42d23f83484ed4a",
-      "title": "Microverdi: Micros elektrischer Mini-SUV-Pickup-Buggy soll ab 15.000 Euro kosten",
-      "url": "https://www.golem.de/news/microverdi-micros-elektrischer-mini-suv-pickup-buggy-soll-ab-15-000-euro-kosten-2612-216446.html",
-      "published_at": "2026-12-16T10:17:01Z",
-      "source_id": "golem-rss",
-      "language": "de",
-      "summary": "Microverdi: Micros elektrischer Mini-SUV-Pickup-Buggy soll ab 15.000 Euro kosten Der Microverdi ist nicht einmal drei Meter lang, soll bis zu 200 km weit kommen und vier Bauformen in einem Elektroauto vereinen. ( Elektroauto , Auto )",
-      "tags": [],
-      "regions": []
-    },
-    {
       "id": "982686c3b6bce72cd26548c0",
       "title": "MiSpeL: 25 Prozent Rendite für Gewerbespeicher mit Arbitragehandel",
       "url": "https://www.pv-magazine.de/2026/12/16/mispel-25-prozent-rendite-fuer-gewerbespeicher-mit-arbitragehandel/",
@@ -69,6 +91,19 @@
       "language": "de",
       "summary": "MiSpeL: 25 Prozent Rendite für Gewerbespeicher mit Arbitragehandel Mit Inkrafttreten der MiSpeL-Regelung wird Arbitragehandel mit Batteriespeichern auch hinter dem Zähler deutlich wirtschaftlicher. Minimum Energy hat durchgerechnet, wie sich Auslegung und Betrieb unter den neuen Bedingungen ändern. Im Beispiel steigert der Speicher die Einsparungen bei den Strombeschaffungskosten um 64 Prozent. Di",
       "tags": [],
+      "regions": []
+    },
+    {
+      "id": "077671fa2858bd6584bc964e",
+      "title": "Assisted Driving: EU gibt grünes Licht für Teslas Fahrassistenzsystem",
+      "url": "https://t3n.de/news/assisted-driving-eu-gibt-gruenes-licht-fuer-teslas-fahrassistenzsystem-1778741/",
+      "published_at": "2026-12-15T12:30:44Z",
+      "source_id": "t3n-news",
+      "language": "de",
+      "summary": "Assisted Driving: EU gibt grünes Licht für Teslas Fahrassistenzsystem US-Elektroautobauer Tesla setzt verstärkt auf das Fahren ohne Fahrer. Eine Vorstufe davon nähert sich der Zulassung unter anderem in Deutschland. Teslas verbessertes Fahrassistenzsystem steht Jahre nach dem US-Start vor der Zulassung in der gesamten EU &#8211; und damit auch in Deutschland. Ein Fachausschuss der EU-Kommission sp",
+      "tags": [
+        "politik"
+      ],
       "regions": []
     }
   ]
