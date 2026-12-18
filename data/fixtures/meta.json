@@ -1,9 +1,9 @@
 {
   "schema_version": "0.2.0",
-  "generated_at_utc": "2026-12-18T11:17:29Z",
+  "generated_at_utc": "2026-12-18T21:59:45Z",
   "window_days": 7,
   "locale_ui": "de",
-  "sources_revision": "e1002f98051f",
+  "sources_revision": "7a79d5705ebb",
   "feeds_ok": 29,
   "feeds_errors": 1,
   "max_entries_per_feed": 80

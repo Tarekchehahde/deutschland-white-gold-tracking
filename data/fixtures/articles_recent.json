@@ -2,6 +2,52 @@
   "schema_version": "0.2.0",
   "articles": [
     {
+      "id": "32e54cf9e0c8f9e9b565f6a8",
+      "title": "Streit um die Ausgestaltung: Der Verbrenner-Streit zeigt Europas Misere",
+      "url": "https://rp-online.de/politik/eu/verbrenner-aus-2035-gekippt-streit-zeigt-europas-misere_aid-160264413",
+      "published_at": "2026-12-18T17:31:00Z",
+      "source_id": "rp-online-wirtschaft",
+      "language": "de",
+      "summary": "Streit um die Ausgestaltung: Der Verbrenner-Streit zeigt Europas Misere Merz kämpft für eine alte Technologie, Italien und Frankreich schützen ihre Konzerne: Europa macht sich damit kleiner, als es ist. Das Geschäft mit den Elektroautos machen derweil andere.",
+      "tags": [],
+      "regions": []
+    },
+    {
+      "id": "0d2e9d028c776bbb35977d36",
+      "title": "Batteriespeicherkraftwerk: Einer der größten Batteriespeicher Europas entsteht bei Stuttgart",
+      "url": "https://www.zeit.de/wirtschaft/2026-12/batteriespeicherkraftwerk-ads-tec-energy-pulverdingen-baden-wuerttemberg-gxe",
+      "published_at": "2026-12-18T15:29:06Z",
+      "source_id": "zeit-wirtschaft",
+      "language": "de",
+      "summary": "Batteriespeicherkraftwerk: Einer der größten Batteriespeicher Europas entsteht bei Stuttgart 2027 ist der Bau eines der größten Batteriespeicherkraftwerke Europas in Baden-Württemberg geplant. Die Anlage soll so viel Leistung wie ein Atomkraftwerk erbringen.",
+      "tags": [],
+      "regions": [
+        "DE-BW"
+      ]
+    },
+    {
+      "id": "c62daf3c6c38567c5f913c5d",
+      "title": "Elektroautos präziser laden mit der ISO 15118-20",
+      "url": "https://www.pv-magazine.de/2026/12/18/elektroautos-praziser-laden-mit-der-iso-15118-20/",
+      "published_at": "2026-12-18T15:25:58Z",
+      "source_id": "pv-magazine-de",
+      "language": "de",
+      "summary": "Elektroautos präziser laden mit der ISO 15118-20 Ab dem 1. Januar 2027 müssen neue Wallboxen mit der ISO 15118-20 kompatibel sein. Der Standard verbessert die Voraussetzungen für solaroptimiertes und bidirektionales Laden. In Elektroautos ist die neue Norm jedoch noch nicht implementiert – das sollte sich rasch ändern, erklärt Bernhard Wille-Haußmann vom Fraunhofer-Institut für Solare Energiesyste",
+      "tags": [],
+      "regions": []
+    },
+    {
+      "id": "53764e5918a0a27e4d288918",
+      "title": "Chinas Autohersteller profitieren besonders von E-Auto-Prämie",
+      "url": "https://www.tagesschau.de/wirtschaft/unternehmen/china-profitiert-stark-von-e-auto-praemie-100.html",
+      "published_at": "2026-12-18T14:09:48Z",
+      "source_id": "tagesschau-wirtschaft",
+      "language": "de",
+      "summary": "Chinas Autohersteller profitieren besonders von E-Auto-Prämie Die staatliche Kaufprämie für Elektroautos kommt offenbar zahlreichen Herstellern außerhalb Europas zugute. Gut ein Drittel der geförderten E-Autos wird laut Studie außerhalb der EU produziert - vor allem in China.",
+      "tags": [],
+      "regions": []
+    },
+    {
       "id": "8494b5ae4ac933c74496d421",
       "title": "Probleme mit dem EX60: Startschwierigkeiten bei Volvos wichtigstem neuen E-Auto",
       "url": "https://www.golem.de/news/probleme-mit-dem-ex60-startschwierigkeiten-bei-volvos-wichtigstem-neuen-e-auto-2612-216535.html",
@@ -35,17 +81,6 @@
       "regions": []
     },
     {
-      "id": "d6581cd0ad5bc66a0d959783",
-      "title": "E-Autos: Jeder vierte geförderte Elektro-Neuwagen stammt aus China",
-      "url": "https://www.spiegel.de/mobilitaet/e-autos-jeder-vierte-gefoerderte-elektro-neuwagen-stammt-aus-china-a-44dc5b85-5131-4716-99f5-d7190feee4a2",
-      "published_at": "2026-12-18T09:13:00Z",
-      "source_id": "spiegel-schlagzeilen",
-      "language": "de",
-      "summary": "E-Autos: Jeder vierte geförderte Elektro-Neuwagen stammt aus China Bis zu 6000 Euro: Wer sich ein neues Elektroauto zulegt, kann mit üppigen Zuwendungen vom Staat rechnen. Die bezuschussten Autos stammen jedoch meist nicht aus Deutschland. Kritiker fordern eine Neuregelung.",
-      "tags": [],
-      "regions": []
-    },
-    {
       "id": "3e606e77356fdb8e2add205c",
       "title": "Joint Venture mit EMP: Foxconn will E-Autos in Polen fertigen",
       "url": "https://www.golem.de/news/joint-venture-mit-emp-foxconn-will-e-autos-in-polen-fertigen-2612-216526.html",
@@ -53,28 +88,6 @@
       "source_id": "golem-rss",
       "language": "de",
       "summary": "Joint Venture mit EMP: Foxconn will E-Autos in Polen fertigen Foxconn und Electromobility Poland wollen gemeinsam Elektroautos in Jaworzno fertigen. Dort sollen drei Mittelklassemodelle entstehen. ( Elektroauto , Foxconn )",
-      "tags": [],
-      "regions": []
-    },
-    {
-      "id": "c359b19f0b3468767fdf7136",
-      "title": "Kompakter Elektro-SUV: Cupra Raval Delta - kleiner Elektro-SUV könnte 2027 kommen",
-      "url": "https://www.golem.de/news/kompakter-elektro-suv-cupra-raval-delta-kleiner-elektro-suv-koennte-2027-kommen-2612-216522.html",
-      "published_at": "2026-12-17T17:25:02Z",
-      "source_id": "golem-rss",
-      "language": "de",
-      "summary": "Kompakter Elektro-SUV: Cupra Raval Delta - kleiner Elektro-SUV könnte 2027 kommen Cupra arbeitet offenbar an einem kompakten Elektro-SUV auf Basis des Raval. Ein Marktstart Ende 2027 ist möglich. ( Cupra , Elektroauto )",
-      "tags": [],
-      "regions": []
-    },
-    {
-      "id": "f2c57a63ce6f26f3daa8e66a",
-      "title": "Bundesnetzagentur: Bis zu 25 GW Kraftwerksleistung fehlen bald",
-      "url": "https://www.golem.de/news/bundesnetzagentur-bis-zu-25-gw-kraftwerksleistung-fehlen-bald-2612-216521.html",
-      "published_at": "2026-12-17T16:52:02Z",
-      "source_id": "golem-rss",
-      "language": "de",
-      "summary": "Bundesnetzagentur: Bis zu 25 GW Kraftwerksleistung fehlen bald Laut Bundesnetzagentur werden in wenigen Jahren enorme Kapazitäten fehlen. Allerdings sind die Prognosen sehr vorsichtig gehalten. ( Energiewende , Elektromobilität )",
       "tags": [],
       "regions": []
     },
@@ -90,54 +103,6 @@
       "regions": []
     },
     {
-      "id": "ded48c3a24374e8636e98fe1",
-      "title": "Kraftwerke überbewertet, Speicher kommen zu kurz: BNE kritisiert Versorgungssicherheitsmonitoring der Bundesnetzagentur",
-      "url": "https://www.pv-magazine.de/2026/12/17/kraftwerke-ueberbewertet-speicher-kommen-zu-kurz-bne-kritisiert-versorgungssicherheitsmonitoring-der-bundesnetzagentur/",
-      "published_at": "2026-12-17T14:31:00Z",
-      "source_id": "pv-magazine-de",
-      "language": "de",
-      "summary": "Kraftwerke überbewertet, Speicher kommen zu kurz: BNE kritisiert Versorgungssicherheitsmonitoring der Bundesnetzagentur Die Bundesregierung hat den Bericht der Bundesnetzagentur zur Elektrizitäts-Versorgungssicherheit beschlossen. Dort wird die Bedeutung der jüngsten Kraftwerksausschreibungen unterstrichen und der Zubau weiterer Kapazitäten gefordert. Der Bundesverband Neue Energiewirtschaft sieht",
-      "tags": [
-        "politik"
-      ],
-      "regions": []
-    },
-    {
-      "id": "7bf7b0821e2991a115159c64",
-      "title": "Vergünstigte Tarife: Hamburg schafft kostenloses Parken für E-Autos ab",
-      "url": "https://www.golem.de/news/verguenstigte-tarife-hamburg-schafft-kostenloses-parken-fuer-e-autos-ab-2612-216495.html",
-      "published_at": "2026-12-17T14:09:02Z",
-      "source_id": "golem-rss",
-      "language": "de",
-      "summary": "Vergünstigte Tarife: Hamburg schafft kostenloses Parken für E-Autos ab Nach rund zehn Jahren endet in Hamburg das kostenlose Parken mit E-Kennzeichen. Ab dem 1. Januar 2027 gilt ein reduzierter Stundentarif. ( Elektroauto , Politik )",
-      "tags": [],
-      "regions": []
-    },
-    {
-      "id": "a18be647f31f606934a2ba03",
-      "title": "Neuausrichtung für Batteriespeichergeschäft von Varta",
-      "url": "https://www.pv-magazine.de/2026/12/17/neuausrichtung-fuer-batteriespeichergeschaeft-von-varta/",
-      "published_at": "2026-12-17T13:25:00Z",
-      "source_id": "pv-magazine-de",
-      "language": "de",
-      "summary": "Neuausrichtung für Batteriespeichergeschäft von Varta Mit den zwei neuen strategischen Investoren sollen die Systeme und Dienstleistungen weiterentwickelt werden. Dafür übernimmt das Konsortium den Standort in Nördlingen. Im Fokus stehen sowohl die Photovoltaik-Heimspeicher als auch der Ausbau des Geschäftsbereichs gewerblicher und industrieller Speicherlösungen.",
-      "tags": [],
-      "regions": []
-    },
-    {
-      "id": "d3b03f6b637134f7f603772b",
-      "title": "Esforin übernimmt Vermarktung der Zink-Halogenid-Batteriespeicher von Capac",
-      "url": "https://www.pv-magazine.de/2026/12/17/esforin-uebernimmt-vermarktung-der-zink-halogenid-batteriespeicher-von-capac/",
-      "published_at": "2026-12-17T12:20:00Z",
-      "source_id": "pv-magazine-de",
-      "language": "de",
-      "summary": "Esforin übernimmt Vermarktung der Zink-Halogenid-Batteriespeicher von Capac Ein Pilotprojekt mit der neuen Batterietechnologie in Bruchsal soll Anfang 2027 ans Netz gehen. Die Projektpipeline von Capac in Europa beläuft sich nach Angaben des Unternehmens aber bereits auf Speicher mit bis zu 2 Gigawattstunden Kapazität, die perspektivisch alle von Esforin an den Strom- und Regelenergiemärkten verma",
-      "tags": [
-        "industrie"
-      ],
-      "regions": []
-    },
-    {
       "id": "ecf82b9be69a1e28870e7ab8",
       "title": "Mit Vollgas auf die Gleise: E-Auto legt Bahnstrecke bei Langenargen lahm",
       "url": "https://www.tagesschau.de/inland/regional/badenwuerttemberg/swr-mit-vollgas-auf-die-gleise-e-auto-legt-bahnstrecke-bei-langenargen-lahm-100.html",
@@ -146,19 +111,6 @@
       "language": "de",
       "summary": "Mit Vollgas auf die Gleise: E-Auto legt Bahnstrecke bei Langenargen lahm Eine Autofahrerin verwechselt beim Losfahren die Gänge und landet mit ihrem Elektroauto auf den Bahngleisen. Die Bergung dauert fast vier Stunden. Züge fallen aus.",
       "tags": [],
-      "regions": []
-    },
-    {
-      "id": "077671fa2858bd6584bc964e",
-      "title": "Assisted Driving: EU gibt grünes Licht für Teslas Fahrassistenzsystem",
-      "url": "https://t3n.de/news/assisted-driving-eu-gibt-gruenes-licht-fuer-teslas-fahrassistenzsystem-1778741/",
-      "published_at": "2026-12-15T12:30:44Z",
-      "source_id": "t3n-news",
-      "language": "de",
-      "summary": "Assisted Driving: EU gibt grünes Licht für Teslas Fahrassistenzsystem US-Elektroautobauer Tesla setzt verstärkt auf das Fahren ohne Fahrer. Eine Vorstufe davon nähert sich der Zulassung unter anderem in Deutschland. Teslas verbessertes Fahrassistenzsystem steht Jahre nach dem US-Start vor der Zulassung in der gesamten EU &#8211; und damit auch in Deutschland. Ein Fachausschuss der EU-Kommission sp",
-      "tags": [
-        "politik"
-      ],
       "regions": []
     }
   ]
