@@ -2,6 +2,61 @@
   "schema_version": "0.3.0",
   "articles": [
     {
+      "id": "8494b5ae4ac933c74496d421",
+      "title": "Probleme mit dem EX60: Startschwierigkeiten bei Volvos wichtigstem neuen E-Auto",
+      "url": "https://www.golem.de/news/probleme-mit-dem-ex60-startschwierigkeiten-bei-volvos-wichtigstem-neuen-e-auto-2612-216535.html",
+      "published_at": "2026-12-18T11:03:01Z",
+      "source_id": "golem-rss",
+      "language": "de",
+      "summary": "Probleme mit dem EX60: Startschwierigkeiten bei Volvos wichtigstem neuen E-Auto Volvo gerät in finanzielle Schwierigkeiten, weil der Start seines Hoffnungsträgers EX60 misslingt. Doch Produktions- und Softwareprobleme gibt es schon länger bei neuen Modellen. Eine Analyse von Dirk Kunde ( Volvo , Elektroauto )",
+      "tags": [],
+      "regions": []
+    },
+    {
+      "id": "325fbff6397b412422a29a8e",
+      "title": "Schwarzstart-Wechselrichter versorgt ganzes Dorf – ein Weilchen",
+      "url": "https://www.pv-magazine.de/2026/12/18/schwarzstart-wechselrichter-versorgt-ganzes-dorf-ein-weilchen/",
+      "published_at": "2026-12-18T10:49:45Z",
+      "source_id": "pv-magazine-de",
+      "language": "de",
+      "summary": "Schwarzstart-Wechselrichter versorgt ganzes Dorf – ein Weilchen Die Gemeinde Fuchstal zeigt in einem Feldversuch, dass sich auch größere Netzregionen nur mit Wechselrichtern schwarzstarten lassen. Es ging auch darum, ob sie nur mit einem großen Batteriespeicher im Notfall als autarke Inseln laufen können. Der vorzeitige Abbruch des Tests sorgt nun für unterschiedliche Interpretationen, ob es ein E",
+      "tags": [],
+      "regions": []
+    },
+    {
+      "id": "055e8a680ad291430b4bd60c",
+      "title": "heise+ | E-Auto als Stromspeicher: Ein Blick auf Wallboxen für V2G und V2H",
+      "url": "https://www.heise.de/ratgeber/E-Auto-als-Stromspeicher-Ein-Blick-auf-Wallboxen-fuer-V2G-und-V2H-11488335.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
+      "published_at": "2026-12-18T09:30:00Z",
+      "source_id": "heise-news",
+      "language": "de",
+      "summary": "heise+ | E-Auto als Stromspeicher: Ein Blick auf Wallboxen für V2G und V2H Neue Vorgaben ab 2027, AC oder DC und erste V2G-Tarife: Wir erklären, welche Wallbox zu welchem E-Auto passt und welche Einschränkungen weiterhin bestehen.",
+      "tags": [],
+      "regions": []
+    },
+    {
+      "id": "d6581cd0ad5bc66a0d959783",
+      "title": "E-Autos: Jeder vierte geförderte Elektro-Neuwagen stammt aus China",
+      "url": "https://www.spiegel.de/mobilitaet/e-autos-jeder-vierte-gefoerderte-elektro-neuwagen-stammt-aus-china-a-44dc5b85-5131-4716-99f5-d7190feee4a2",
+      "published_at": "2026-12-18T09:13:00Z",
+      "source_id": "spiegel-schlagzeilen",
+      "language": "de",
+      "summary": "E-Autos: Jeder vierte geförderte Elektro-Neuwagen stammt aus China Bis zu 6000 Euro: Wer sich ein neues Elektroauto zulegt, kann mit üppigen Zuwendungen vom Staat rechnen. Die bezuschussten Autos stammen jedoch meist nicht aus Deutschland. Kritiker fordern eine Neuregelung.",
+      "tags": [],
+      "regions": []
+    },
+    {
+      "id": "3e606e77356fdb8e2add205c",
+      "title": "Joint Venture mit EMP: Foxconn will E-Autos in Polen fertigen",
+      "url": "https://www.golem.de/news/joint-venture-mit-emp-foxconn-will-e-autos-in-polen-fertigen-2612-216526.html",
+      "published_at": "2026-12-18T06:28:02Z",
+      "source_id": "golem-rss",
+      "language": "de",
+      "summary": "Joint Venture mit EMP: Foxconn will E-Autos in Polen fertigen Foxconn und Electromobility Poland wollen gemeinsam Elektroautos in Jaworzno fertigen. Dort sollen drei Mittelklassemodelle entstehen. ( Elektroauto , Foxconn )",
+      "tags": [],
+      "regions": []
+    },
+    {
       "id": "c359b19f0b3468767fdf7136",
       "title": "Kompakter Elektro-SUV: Cupra Raval Delta - kleiner Elektro-SUV könnte 2027 kommen",
       "url": "https://www.golem.de/news/kompakter-elektro-suv-cupra-raval-delta-kleiner-elektro-suv-koennte-2027-kommen-2612-216522.html",
