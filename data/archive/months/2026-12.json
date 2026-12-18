@@ -1,8 +1,54 @@
 {
   "schema_version": "0.3.0",
   "month": "2026-12",
-  "article_count": 107,
+  "article_count": 111,
   "articles": [
+    {
+      "id": "32e54cf9e0c8f9e9b565f6a8",
+      "title": "Streit um die Ausgestaltung: Der Verbrenner-Streit zeigt Europas Misere",
+      "url": "https://rp-online.de/politik/eu/verbrenner-aus-2035-gekippt-streit-zeigt-europas-misere_aid-160264413",
+      "published_at": "2026-12-18T17:31:00Z",
+      "source_id": "rp-online-wirtschaft",
+      "language": "de",
+      "summary": "Streit um die Ausgestaltung: Der Verbrenner-Streit zeigt Europas Misere Merz kämpft für eine alte Technologie, Italien und Frankreich schützen ihre Konzerne: Europa macht sich damit kleiner, als es ist. Das Geschäft mit den Elektroautos machen derweil andere.",
+      "tags": [],
+      "regions": []
+    },
+    {
+      "id": "0d2e9d028c776bbb35977d36",
+      "title": "Batteriespeicherkraftwerk: Einer der größten Batteriespeicher Europas entsteht bei Stuttgart",
+      "url": "https://www.zeit.de/wirtschaft/2026-12/batteriespeicherkraftwerk-ads-tec-energy-pulverdingen-baden-wuerttemberg-gxe",
+      "published_at": "2026-12-18T15:29:06Z",
+      "source_id": "zeit-wirtschaft",
+      "language": "de",
+      "summary": "Batteriespeicherkraftwerk: Einer der größten Batteriespeicher Europas entsteht bei Stuttgart 2027 ist der Bau eines der größten Batteriespeicherkraftwerke Europas in Baden-Württemberg geplant. Die Anlage soll so viel Leistung wie ein Atomkraftwerk erbringen.",
+      "tags": [],
+      "regions": [
+        "DE-BW"
+      ]
+    },
+    {
+      "id": "c62daf3c6c38567c5f913c5d",
+      "title": "Elektroautos präziser laden mit der ISO 15118-20",
+      "url": "https://www.pv-magazine.de/2026/12/18/elektroautos-praziser-laden-mit-der-iso-15118-20/",
+      "published_at": "2026-12-18T15:25:58Z",
+      "source_id": "pv-magazine-de",
+      "language": "de",
+      "summary": "Elektroautos präziser laden mit der ISO 15118-20 Ab dem 1. Januar 2027 müssen neue Wallboxen mit der ISO 15118-20 kompatibel sein. Der Standard verbessert die Voraussetzungen für solaroptimiertes und bidirektionales Laden. In Elektroautos ist die neue Norm jedoch noch nicht implementiert – das sollte sich rasch ändern, erklärt Bernhard Wille-Haußmann vom Fraunhofer-Institut für Solare Energiesyste",
+      "tags": [],
+      "regions": []
+    },
+    {
+      "id": "53764e5918a0a27e4d288918",
+      "title": "Chinas Autohersteller profitieren besonders von E-Auto-Prämie",
+      "url": "https://www.tagesschau.de/wirtschaft/unternehmen/china-profitiert-stark-von-e-auto-praemie-100.html",
+      "published_at": "2026-12-18T14:09:48Z",
+      "source_id": "tagesschau-wirtschaft",
+      "language": "de",
+      "summary": "Chinas Autohersteller profitieren besonders von E-Auto-Prämie Die staatliche Kaufprämie für Elektroautos kommt offenbar zahlreichen Herstellern außerhalb Europas zugute. Gut ein Drittel der geförderten E-Autos wird laut Studie außerhalb der EU produziert - vor allem in China.",
+      "tags": [],
+      "regions": []
+    },
     {
       "id": "8494b5ae4ac933c74496d421",
       "title": "Probleme mit dem EX60: Startschwierigkeiten bei Volvos wichtigstem neuen E-Auto",
