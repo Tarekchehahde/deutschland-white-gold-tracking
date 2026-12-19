@@ -2,11 +2,12 @@
   "schema_version": "0.2.0",
   "articles_per_day": {
     "2026-12-17": 2,
-    "2026-12-18": 8
+    "2026-12-18": 8,
+    "2026-12-19": 2
   },
   "tag_counts": {},
   "by_source_category": {
-    "national": 8,
-    "regional": 2
+    "national": 9,
+    "regional": 3
   }
 }
