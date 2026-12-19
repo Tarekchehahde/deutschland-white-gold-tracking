@@ -2,13 +2,39 @@
   "schema_version": "0.3.0",
   "articles": [
     {
+      "id": "c1acbf18cc2ceaa635c585c0",
+      "title": "Baugenehmigung für Gigawatt-Batteriespeicher in Baden-Württemberg erteilt",
+      "url": "https://www.heise.de/news/Europas-XXL-Batteriespeicher-kommt-nach-Baden-Wuerttemberg-11567026.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "published_at": "2026-12-19T16:54:00Z",
+      "source_id": "heise-news",
+      "language": "de",
+      "summary": "Baugenehmigung für Gigawatt-Batteriespeicher in Baden-Württemberg erteilt Ein gigantischer Batteriespeicher bei Pulverdingen soll eine Strommenge vorhalten, die dem Tagesstromverbrauch hunderttausender Einfamilienhäuser entspricht.",
+      "tags": [
+        "politik"
+      ],
+      "regions": [
+        "DE-BW"
+      ]
+    },
+    {
+      "id": "32e54cf9e0c8f9e9b565f6a8",
+      "title": "Streit um die Ausgestaltung: Der Verbrenner-Streit zeigt Europas Misere",
+      "url": "https://rp-online.de/politik/eu/verbrenner-aus-2035-gekippt-streit-zeigt-europas-misere_aid-160264413",
+      "published_at": "2026-12-19T11:52:00Z",
+      "source_id": "rp-online-wirtschaft",
+      "language": "de",
+      "summary": "Streit um die Ausgestaltung: Der Verbrenner-Streit zeigt Europas Misere Merz kämpft für eine alte Technologie, Italien und Frankreich schützen ihre Konzerne: Europa macht sich damit kleiner, als es ist. Das Geschäft mit den Elektroautos machen derweil andere.",
+      "tags": [],
+      "regions": []
+    },
+    {
       "id": "b236426d0c414f48aad9d2c6",
-      "title": "Nürburgring: BYD verdrängt Porsche vom Nordschleifen-Thron",
+      "title": "Nürburgring: BYD unterbietet Porsches Nordschleifenrekord für Serien-Elektroautos",
       "url": "https://www.golem.de/news/nuerburgring-byd-verdraengt-porsche-vom-nordschleifen-thron-2612-216568.html",
       "published_at": "2026-12-19T09:34:01Z",
       "source_id": "golem-rss",
       "language": "de",
-      "summary": "Nürburgring: BYD verdrängt Porsche vom Nordschleifen-Thron Porsche ist um 4,569 Sekunden langsamer: BYDs Denza Z Racing hat in der Grünen Hölle am Nürburgring einen neuen Rekord aufgestellt. ( BYD , Elektroauto )",
+      "summary": "Nürburgring: BYD unterbietet Porsches Nordschleifenrekord für Serien-Elektroautos Porsche ist um 4,569 Sekunden langsamer: BYDs Denza Z Racing hat in der Grünen Hölle am Nürburgring einen neuen Rekord aufgestellt. ( BYD , Elektroauto )",
       "tags": [],
       "regions": []
     },
@@ -20,17 +46,6 @@
       "source_id": "rp-online-wirtschaft",
       "language": "de",
       "summary": "Stromspeicher in Deutschland: Batteriespeicher boomen – Kapazität wächst doppelt so schnell Rund drei Millionen Batteriespeicher sind in Deutschland inzwischen in Betrieb. Laut Branchenverband hat sich der Kapazitätszubau verdoppelt. Besonders eine Entwicklung sticht hervor.",
-      "tags": [],
-      "regions": []
-    },
-    {
-      "id": "32e54cf9e0c8f9e9b565f6a8",
-      "title": "Streit um die Ausgestaltung: Der Verbrenner-Streit zeigt Europas Misere",
-      "url": "https://rp-online.de/politik/eu/verbrenner-aus-2035-gekippt-streit-zeigt-europas-misere_aid-160264413",
-      "published_at": "2026-12-18T17:31:00Z",
-      "source_id": "rp-online-wirtschaft",
-      "language": "de",
-      "summary": "Streit um die Ausgestaltung: Der Verbrenner-Streit zeigt Europas Misere Merz kämpft für eine alte Technologie, Italien und Frankreich schützen ihre Konzerne: Europa macht sich damit kleiner, als es ist. Das Geschäft mit den Elektroautos machen derweil andere.",
       "tags": [],
       "regions": []
     },
