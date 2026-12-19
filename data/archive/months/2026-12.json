@@ -1,8 +1,30 @@
 {
   "schema_version": "0.3.0",
   "month": "2026-12",
-  "article_count": 111,
+  "article_count": 113,
   "articles": [
+    {
+      "id": "b236426d0c414f48aad9d2c6",
+      "title": "Nürburgring: BYD verdrängt Porsche vom Nordschleifen-Thron",
+      "url": "https://www.golem.de/news/nuerburgring-byd-verdraengt-porsche-vom-nordschleifen-thron-2612-216568.html",
+      "published_at": "2026-12-19T09:34:01Z",
+      "source_id": "golem-rss",
+      "language": "de",
+      "summary": "Nürburgring: BYD verdrängt Porsche vom Nordschleifen-Thron Porsche ist um 4,569 Sekunden langsamer: BYDs Denza Z Racing hat in der Grünen Hölle am Nürburgring einen neuen Rekord aufgestellt. ( BYD , Elektroauto )",
+      "tags": [],
+      "regions": []
+    },
+    {
+      "id": "557fce5f473aa1d84f1594d2",
+      "title": "Stromspeicher in Deutschland: Batteriespeicher boomen – Kapazität wächst doppelt so schnell",
+      "url": "https://rp-online.de/wirtschaft/unternehmen/batteriespeicher-in-deutschland-kapazitaet-waechst-rasant_aid-160327037",
+      "published_at": "2026-12-19T09:20:48Z",
+      "source_id": "rp-online-wirtschaft",
+      "language": "de",
+      "summary": "Stromspeicher in Deutschland: Batteriespeicher boomen – Kapazität wächst doppelt so schnell Rund drei Millionen Batteriespeicher sind in Deutschland inzwischen in Betrieb. Laut Branchenverband hat sich der Kapazitätszubau verdoppelt. Besonders eine Entwicklung sticht hervor.",
+      "tags": [],
+      "regions": []
+    },
     {
       "id": "32e54cf9e0c8f9e9b565f6a8",
       "title": "Streit um die Ausgestaltung: Der Verbrenner-Streit zeigt Europas Misere",

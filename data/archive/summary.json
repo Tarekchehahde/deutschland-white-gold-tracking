@@ -1,8 +1,8 @@
 {
   "schema_version": "0.3.0",
-  "generated_at_utc": "2026-12-18T22:00:08Z",
+  "generated_at_utc": "2026-12-19T10:45:44Z",
   "archive_article_cap": 3500,
-  "total_in_archive": 1199,
+  "total_in_archive": 1201,
   "articles_per_month": {
     "2026-05": 100,
     "2026-06": 162,
@@ -11,9 +11,31 @@
     "2026-09": 175,
     "2026-10": 176,
     "2026-11": 180,
-    "2026-12": 111
+    "2026-12": 113
   },
   "recent_for_ui": [
+    {
+      "id": "b236426d0c414f48aad9d2c6",
+      "title": "Nürburgring: BYD verdrängt Porsche vom Nordschleifen-Thron",
+      "url": "https://www.golem.de/news/nuerburgring-byd-verdraengt-porsche-vom-nordschleifen-thron-2612-216568.html",
+      "published_at": "2026-12-19T09:34:01Z",
+      "source_id": "golem-rss",
+      "language": "de",
+      "summary": "Nürburgring: BYD verdrängt Porsche vom Nordschleifen-Thron Porsche ist um 4,569 Sekunden langsamer: BYDs Denza Z Racing hat in der Grünen Hölle am Nürburgring einen neuen Rekord aufgestellt. ( BYD , Elektroauto )",
+      "tags": [],
+      "regions": []
+    },
+    {
+      "id": "557fce5f473aa1d84f1594d2",
+      "title": "Stromspeicher in Deutschland: Batteriespeicher boomen – Kapazität wächst doppelt so schnell",
+      "url": "https://rp-online.de/wirtschaft/unternehmen/batteriespeicher-in-deutschland-kapazitaet-waechst-rasant_aid-160327037",
+      "published_at": "2026-12-19T09:20:48Z",
+      "source_id": "rp-online-wirtschaft",
+      "language": "de",
+      "summary": "Stromspeicher in Deutschland: Batteriespeicher boomen – Kapazität wächst doppelt so schnell Rund drei Millionen Batteriespeicher sind in Deutschland inzwischen in Betrieb. Laut Branchenverband hat sich der Kapazitätszubau verdoppelt. Besonders eine Entwicklung sticht hervor.",
+      "tags": [],
+      "regions": []
+    },
     {
       "id": "32e54cf9e0c8f9e9b565f6a8",
       "title": "Streit um die Ausgestaltung: Der Verbrenner-Streit zeigt Europas Misere",
@@ -4601,28 +4623,6 @@
       "source_id": "tagesschau-europa",
       "language": "de",
       "summary": "EU begrenzt chinesische Hybridauto-Importe auf 350.000 pro Jahr Seit zwei Jahren sind EU-Zölle auf Elektroautos aus China in Kraft, viele chinesische Hersteller steigerten seitdem ihre Exporte von Hybridfahrzeugen. Dem setzt die Europäische Union jetzt Grenzen.",
-      "tags": [],
-      "regions": []
-    },
-    {
-      "id": "4c943f35faa8a6257ebf7343",
-      "title": "EU begrenzt chinesische Hybridauto-Importe auf 350.000 pro Jahr",
-      "url": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/eu-china-hybridautos-102.html",
-      "published_at": "2026-10-12T11:38:03Z",
-      "source_id": "tagesschau-wirtschaft",
-      "language": "de",
-      "summary": "EU begrenzt chinesische Hybridauto-Importe auf 350.000 pro Jahr Seit zwei Jahren sind EU-Zölle auf Elektroautos aus China in Kraft, viele chinesische Hersteller steigerten seitdem trotzdem ihre Exporte von Hybridfahrzeugen. Dem setzt die Europäische Union jetzt Grenzen.",
-      "tags": [],
-      "regions": []
-    },
-    {
-      "id": "e7863846c9394c930df336cb",
-      "title": "E-Auto-Verkäufe rückläufig: Starke Einbrüche von VW auf wichtigen Märkten",
-      "url": "https://www.golem.de/news/e-auto-verkaeufe-ruecklaeufig-starke-einbrueche-von-vw-auf-wichtigen-maerkten-2610-213999.html",
-      "published_at": "2026-10-12T11:01:02Z",
-      "source_id": "golem-rss",
-      "language": "de",
-      "summary": "E-Auto-Verkäufe rückläufig: Starke Einbrüche von VW auf wichtigen Märkten Nur in Europa kann VW in diesem Jahr mehr E-Autos verkaufen. Das kann den starken Rückgang in anderen Regionen nicht ausgleichen. ( Elektroauto , Auto )",
       "tags": [],
       "regions": []
     }
