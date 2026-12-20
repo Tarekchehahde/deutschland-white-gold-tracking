@@ -1,8 +1,8 @@
 {
   "schema_version": "0.3.0",
-  "generated_at_utc": "2026-12-20T10:49:36Z",
+  "generated_at_utc": "2026-12-20T21:38:15Z",
   "archive_article_cap": 3500,
-  "total_in_archive": 1205,
+  "total_in_archive": 1209,
   "articles_per_month": {
     "2026-05": 100,
     "2026-06": 162,
@@ -11,9 +11,55 @@
     "2026-09": 175,
     "2026-10": 176,
     "2026-11": 180,
-    "2026-12": 117
+    "2026-12": 121
   },
   "recent_for_ui": [
+    {
+      "id": "80f2041323269aa0c5293713",
+      "title": "Grünheide: Tesla plant Tausende neue Jobs für Robotaxi-Produktion",
+      "url": "https://www.golem.de/news/gruenheide-tesla-plant-tausende-neue-jobs-fuer-robotaxi-produktion-2612-216580.html",
+      "published_at": "2026-12-20T14:33:02Z",
+      "source_id": "golem-rss",
+      "language": "de",
+      "summary": "Grünheide: Tesla plant Tausende neue Jobs für Robotaxi-Produktion Tesla will sein Werk in Grünheide für den Bau autonomer Cybercabs erweitern. Zugleich sind Tausende zusätzliche Stellen geplant. ( Gigafactory Berlin , Elektroauto )",
+      "tags": [],
+      "regions": []
+    },
+    {
+      "id": "d984436368b73b83187f941e",
+      "title": "ADS-TEC: In Süddeutschland entsteht ein 4-GWh-Großspeicher",
+      "url": "https://www.golem.de/news/ads-tec-in-sueddeutschland-entsteht-ein-4-gwh-grossspeicher-2612-216583.html",
+      "published_at": "2026-12-20T13:21:01Z",
+      "source_id": "golem-rss",
+      "language": "de",
+      "summary": "ADS-TEC: In Süddeutschland entsteht ein 4-GWh-Großspeicher ADS-TEC Energy hat die Genehmigung für einen Batteriespeicher mit 4 GWh Kapazität bei Markgröningen erhalten. ( Energiewende , Akku )",
+      "tags": [
+        "politik"
+      ],
+      "regions": []
+    },
+    {
+      "id": "0e24e9dc3fdc7d1423fbfd2b",
+      "title": "Werksleiter: Tesla stellt für Cybercab-Produktion massiv ein",
+      "url": "https://www.heise.de/news/Tesla-plant-Tausende-neue-Mitarbeiter-fuer-Werksausbau-11567228.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "published_at": "2026-12-20T13:13:00Z",
+      "source_id": "heise-news",
+      "language": "de",
+      "summary": "Werksleiter: Tesla stellt für Cybercab-Produktion massiv ein Tesla will die Gigafactory für die Cybercab-Produktion ausbauen. Dafür sind 20.000 Pfähle und viele neue Beschäftigte geplant.",
+      "tags": [],
+      "regions": []
+    },
+    {
+      "id": "cef2c006fef486d5b228b5f5",
+      "title": "Batteriespeicher: Speicherboom in den USA vorhergesagt",
+      "url": "https://www.golem.de/news/batteriespeicher-speicherboom-in-den-usa-vorhergesagt-2612-216581.html",
+      "published_at": "2026-12-20T11:52:02Z",
+      "source_id": "golem-rss",
+      "language": "de",
+      "summary": "Batteriespeicher: Speicherboom in den USA vorhergesagt Immer mehr Batteriespeicher an Rechenzentren und Umspannwerken dürften in den kommenden fünf Jahren zusammen fast eine Terawattstunde erreichen. ( Energiewende , Rechenzentrum )",
+      "tags": [],
+      "regions": []
+    },
     {
       "id": "aaac4b59a2e92cbff27137c9",
       "title": "Grünheide: Tesla plant mit Tausenden neuen Mitarbeitern für den Werksausbau",
@@ -4583,50 +4629,6 @@
       "source_id": "golem-rss",
       "language": "de",
       "summary": "Zink-Luft-Batterie: Leistungsstarker Akku statt Wegwerfzelle Zink-Luft-Batterien speichern die fünffache Energie im Vergleich zu Lithium-Ionen-Akkus. Ein weitverbreitetes Mineral könnte sie langlebig machen. ( Akku , Energiewende )",
-      "tags": [],
-      "regions": []
-    },
-    {
-      "id": "7684ae5e2d2b9e4f98fd9cd2",
-      "title": "CATL und Intilion streben Bau von bis zu 3 Gigawattstunde Natrium-Ionen-Speichern an",
-      "url": "https://www.pv-magazine.de/2026/10/13/catl-und-intilion-streben-bau-von-bis-zu-3-gigawattstunde-natrium-ionen-speichern-an/",
-      "published_at": "2026-10-13T10:26:43Z",
-      "source_id": "pv-magazine-de",
-      "language": "de",
-      "summary": "CATL und Intilion streben Bau von bis zu 3 Gigawattstunde Natrium-Ionen-Speichern an Die auf fünf Jahre angelegte Vereinbarung erweitert eine bestehende Partnerschaft für Natrium-Ionen-Batteriespeicher auf Deutschland, Österreich und die Schweiz. Die Umsetzung soll wohl in den nächsten fünf Jahren erfolgen, wenngleich es noch keine bestätigten Lieferungen gibt.",
-      "tags": [],
-      "regions": []
-    },
-    {
-      "id": "b35ef98a85994ac3ddbd97e0",
-      "title": "Österreich reformiert Netzentgelte – Kritik an Regelungen für Batteriespeicher",
-      "url": "https://www.pv-magazine.de/2026/10/13/oesterreich-reformiert-netzentgelte-kritik-an-regelungen-fuer-batteriespeicher/",
-      "published_at": "2026-10-13T09:37:00Z",
-      "source_id": "pv-magazine-de",
-      "language": "de",
-      "summary": "Österreich reformiert Netzentgelte – Kritik an Regelungen für Batteriespeicher E-Control hat eine neue Netzentgeltstruktur erarbeitet, die ab 2027 schrittweise wirksam wird. Sie soll Leistungsspitzen stärker berücksichtigen und flexible Stromnutzung belohnen. Für systemdienliche Speicher sind Vergünstigungen vorgesehen. Branchenverbände warnen allerdings, dass die beschlossenen Regelungen den drin",
-      "tags": [],
-      "regions": []
-    },
-    {
-      "id": "22d18b2b3ddb7a54c23961a4",
-      "title": "Drei Elektromotoren: Peugeot E-T16 Concept lässt die Rallye-Tradition als E-Auto aufleben",
-      "url": "https://www.golem.de/news/drei-elektromotoren-peugeot-e-t16-concept-laesst-die-rallye-tradition-als-e-auto-aufleben-2610-214039.html",
-      "published_at": "2026-10-13T08:51:01Z",
-      "source_id": "golem-rss",
-      "language": "de",
-      "summary": "Drei Elektromotoren: Peugeot E-T16 Concept lässt die Rallye-Tradition als E-Auto aufleben Peugeot hat das E-T16 Concept vorgestellt, eine Elektroauto-Studie, die offenbar stark an die Rallye-Vergangenheit der Marke anknüpft. ( Peugeot , Elektroauto )",
-      "tags": [],
-      "regions": []
-    },
-    {
-      "id": "6c0b882541a93dfebcc25e1d",
-      "title": "Vereinbarung mit EU: China soll nur noch 350.000 Hybride jährlich einführen",
-      "url": "https://www.golem.de/news/vereinbarung-mit-eu-china-soll-nur-noch-350-000-hybride-jaehrlich-einfuehren-2610-214024.html",
-      "published_at": "2026-10-12T17:54:02Z",
-      "source_id": "golem-rss",
-      "language": "de",
-      "summary": "Vereinbarung mit EU: China soll nur noch 350.000 Hybride jährlich einführen Die EU und China haben sich auf Exportbeschränkungen für Hybrid-Pkw geeinigt. Das dürfte die Zahl der chinesischen Fahrzeuge stark senken. ( Plugin-Hybrid , Elektroauto )",
       "tags": [],
       "regions": []
     }
