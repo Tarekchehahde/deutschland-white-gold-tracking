@@ -2,6 +2,28 @@
   "schema_version": "0.2.0",
   "articles": [
     {
+      "id": "aaac4b59a2e92cbff27137c9",
+      "title": "Grünheide: Tesla plant mit Tausenden neuen Mitarbeitern für den Werksausbau",
+      "url": "https://www.faz.net/aktuell/wirtschaft/unternehmen/tesla-plant-in-gruenheide-mit-tausenden-neuen-mitarbeitern-accg-201792680.html",
+      "published_at": "2026-12-20T08:37:04Z",
+      "source_id": "faz-aktuell",
+      "language": "de",
+      "summary": "Grünheide: Tesla plant mit Tausenden neuen Mitarbeitern für den Werksausbau 20.000 Pfähle und viele neue Beschäftigte: Der US-Elektroautobauer will in der Gigafactory den Ausbau zur Cybercab-Produktion vorbereiten. Das sind noch nicht alle Pläne für 2027.",
+      "tags": [],
+      "regions": []
+    },
+    {
+      "id": "1634491229af51a695e50377",
+      "title": "Über 3 Millionen Batteriespeicher in Deutschland registriert",
+      "url": "https://www.heise.de/news/Ueber-3-Millionen-Batteriespeicher-in-Deutschland-registriert-11567020.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "published_at": "2026-12-20T07:08:00Z",
+      "source_id": "heise-news",
+      "language": "de",
+      "summary": "Über 3 Millionen Batteriespeicher in Deutschland registriert In Deutschland sind über drei Millionen Batteriespeicher aktiv. Vor allem Großspeicher verzeichnen laut Branchenverband BSB ein Rekordplus.",
+      "tags": [],
+      "regions": []
+    },
+    {
       "id": "c1acbf18cc2ceaa635c585c0",
       "title": "Baugenehmigung für Gigawatt-Batteriespeicher in Baden-Württemberg erteilt",
       "url": "https://www.heise.de/news/Europas-XXL-Batteriespeicher-kommt-nach-Baden-Wuerttemberg-11567026.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
@@ -35,6 +57,17 @@
       "source_id": "golem-rss",
       "language": "de",
       "summary": "Nürburgring: BYD unterbietet Porsches Nordschleifenrekord für Serien-Elektroautos Porsche ist um 4,569 Sekunden langsamer: BYDs Denza Z Racing hat in der Grünen Hölle am Nürburgring einen neuen Rekord aufgestellt. ( BYD , Elektroauto )",
+      "tags": [],
+      "regions": []
+    },
+    {
+      "id": "85e07ae9b04bc82a5b8416fd",
+      "title": "Solarzellen am E-Auto im Test: Wie viele Kilometer bringen sie wirklich?",
+      "url": "https://t3n.de/news/solar-e-auto-reichweite-test-1778407/",
+      "published_at": "2026-12-19T09:30:00Z",
+      "source_id": "t3n-news",
+      "language": "de",
+      "summary": "Solarzellen am E-Auto im Test: Wie viele Kilometer bringen sie wirklich? Solarzellen auf dem Autodach sollen Elektroautos seit Jahren unabhängiger von der Ladesäule machen. Ein Forschungsteam aus China hat nun eine neue Zellgeneration monatelang im Alltag getestet – mit zwei sehr unterschiedlichen Zahlen als Ergebnis. Das getestete Modul lieferte demnach im Schnitt 0,564 Kilowattstunden Strom pro ",
       "tags": [],
       "regions": []
     },
