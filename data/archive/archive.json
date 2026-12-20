@@ -2,6 +2,52 @@
   "schema_version": "0.3.0",
   "articles": [
     {
+      "id": "80f2041323269aa0c5293713",
+      "title": "Grünheide: Tesla plant Tausende neue Jobs für Robotaxi-Produktion",
+      "url": "https://www.golem.de/news/gruenheide-tesla-plant-tausende-neue-jobs-fuer-robotaxi-produktion-2612-216580.html",
+      "published_at": "2026-12-20T14:33:02Z",
+      "source_id": "golem-rss",
+      "language": "de",
+      "summary": "Grünheide: Tesla plant Tausende neue Jobs für Robotaxi-Produktion Tesla will sein Werk in Grünheide für den Bau autonomer Cybercabs erweitern. Zugleich sind Tausende zusätzliche Stellen geplant. ( Gigafactory Berlin , Elektroauto )",
+      "tags": [],
+      "regions": []
+    },
+    {
+      "id": "d984436368b73b83187f941e",
+      "title": "ADS-TEC: In Süddeutschland entsteht ein 4-GWh-Großspeicher",
+      "url": "https://www.golem.de/news/ads-tec-in-sueddeutschland-entsteht-ein-4-gwh-grossspeicher-2612-216583.html",
+      "published_at": "2026-12-20T13:21:01Z",
+      "source_id": "golem-rss",
+      "language": "de",
+      "summary": "ADS-TEC: In Süddeutschland entsteht ein 4-GWh-Großspeicher ADS-TEC Energy hat die Genehmigung für einen Batteriespeicher mit 4 GWh Kapazität bei Markgröningen erhalten. ( Energiewende , Akku )",
+      "tags": [
+        "politik"
+      ],
+      "regions": []
+    },
+    {
+      "id": "0e24e9dc3fdc7d1423fbfd2b",
+      "title": "Werksleiter: Tesla stellt für Cybercab-Produktion massiv ein",
+      "url": "https://www.heise.de/news/Tesla-plant-Tausende-neue-Mitarbeiter-fuer-Werksausbau-11567228.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "published_at": "2026-12-20T13:13:00Z",
+      "source_id": "heise-news",
+      "language": "de",
+      "summary": "Werksleiter: Tesla stellt für Cybercab-Produktion massiv ein Tesla will die Gigafactory für die Cybercab-Produktion ausbauen. Dafür sind 20.000 Pfähle und viele neue Beschäftigte geplant.",
+      "tags": [],
+      "regions": []
+    },
+    {
+      "id": "cef2c006fef486d5b228b5f5",
+      "title": "Batteriespeicher: Speicherboom in den USA vorhergesagt",
+      "url": "https://www.golem.de/news/batteriespeicher-speicherboom-in-den-usa-vorhergesagt-2612-216581.html",
+      "published_at": "2026-12-20T11:52:02Z",
+      "source_id": "golem-rss",
+      "language": "de",
+      "summary": "Batteriespeicher: Speicherboom in den USA vorhergesagt Immer mehr Batteriespeicher an Rechenzentren und Umspannwerken dürften in den kommenden fünf Jahren zusammen fast eine Terawattstunde erreichen. ( Energiewende , Rechenzentrum )",
+      "tags": [],
+      "regions": []
+    },
+    {
       "id": "aaac4b59a2e92cbff27137c9",
       "title": "Grünheide: Tesla plant mit Tausenden neuen Mitarbeitern für den Werksausbau",
       "url": "https://www.faz.net/aktuell/wirtschaft/unternehmen/tesla-plant-in-gruenheide-mit-tausenden-neuen-mitarbeitern-accg-201792680.html",
