@@ -2,6 +2,134 @@
   "schema_version": "0.3.0",
   "articles": [
     {
+      "id": "b3fc8afb3f0d37c08f2401bd",
+      "title": "Hightech-Rechenzentrum: Telekom plant milliardenschwere „KI-Gigafactory“ in Bayern",
+      "url": "https://www.volksfreund.de/nachrichten/wirtschaft/telekom-plant-milliardenschwere-ki-gigafactory-in-bayern_aid-160412183",
+      "published_at": "2026-12-21T12:38:18Z",
+      "source_id": "volksfreund",
+      "language": "de",
+      "summary": "Hightech-Rechenzentrum: Telekom plant milliardenschwere „KI-Gigafactory“ in Bayern Die Künstliche Intelligenz verändert Wirtschaft und Gesellschaft in einem rasanten Tempo, der Bedarf an Hochleistungs-Rechenzentren ist groß. Nun verkündet die Telekom ein neues Vorhaben.",
+      "tags": [],
+      "regions": []
+    },
+    {
+      "id": "cc69a62dba381dd3565a02c8",
+      "title": "Zelestra und BKW schließen 7-jährige Tolling-Vereinbarung für Großspeicher-Projekt in Deutschland",
+      "url": "https://www.pv-magazine.de/2026/12/21/zelestra-und-bkw-schliessen-7-jaehrige-tolling-vereinbarung-fuer-grossspeicher-projekt-in-deutschland/",
+      "published_at": "2026-12-21T12:00:30Z",
+      "source_id": "pv-magazine-de",
+      "language": "de",
+      "summary": "Zelestra und BKW schließen 7-jährige Tolling-Vereinbarung für Großspeicher-Projekt in Deutschland Der Batteriespeicher soll nach der Fertigstellung im Frühjahr 2028 eine Kapazität von 412,5 Megawattstunden haben. Der Bau soll dank der nun geschlossenen Finanzierungsvereinbarung in Kürze beginnen.",
+      "tags": [],
+      "regions": []
+    },
+    {
+      "id": "78cd2e02a52be640688d810e",
+      "title": "Energiewende: Deutschland hat jetzt drei Millionen Batteriespeicher",
+      "url": "https://www.golem.de/news/energiewende-deutschland-hat-jetzt-drei-millionen-batteriespeicher-2612-216604.html",
+      "published_at": "2026-12-21T11:39:01Z",
+      "source_id": "golem-rss",
+      "language": "de",
+      "summary": "Energiewende: Deutschland hat jetzt drei Millionen Batteriespeicher In Deutschland laufen rund drei Millionen Batteriespeicher. Der Zubau verdoppelte sich gegenüber dem Vorjahr, vor allem Großbatterien boomen. ( Energiewende , Studien )",
+      "tags": [],
+      "regions": []
+    },
+    {
+      "id": "878e9cf6a882b6e84e59ffbe",
+      "title": "Made-in-Europe-Quoten für E-Autos weiter umstritten",
+      "url": "https://www.heise.de/news/Verbrenner-Aus-und-Made-in-Europe-bleiben-2027-auf-der-Agenda-11568020.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "published_at": "2026-12-21T11:33:00Z",
+      "source_id": "heise-news",
+      "language": "de",
+      "summary": "Made-in-Europe-Quoten für E-Autos weiter umstritten Die EU-Staaten verhandeln über die Zukunft des Verbrenners und Fördergelder für Elektroautos. Kurz vor Weihnachten bleibt eine Einigung weiter aus.",
+      "tags": [],
+      "regions": []
+    },
+    {
+      "id": "72264fe46a387cb9ed1244a8",
+      "title": "Mit Unterstützung Bayerns: Telekom will in Bayern KI-Gigafactory bauen",
+      "url": "https://www.golem.de/news/mit-unterstuetzung-bayerns-telekom-will-in-bayern-ki-gigafactory-bauen-2612-216602.html",
+      "published_at": "2026-12-21T11:13:01Z",
+      "source_id": "golem-rss",
+      "language": "de",
+      "summary": "Mit Unterstützung Bayerns: Telekom will in Bayern KI-Gigafactory bauen Auf einem alten Kasernengelände in Schweinfurt soll ein KI-Rechenzentrum entstehen. Finale Planungen zur Kapazität fehlen noch. ( KI , Telekom )",
+      "tags": [],
+      "regions": []
+    },
+    {
+      "id": "451f6d5a8996def48bdce64b",
+      "title": "Northvolt-Reste bei Heide in Schleswig-Holstein: Lyten unterzeichnet Kaufvertrag",
+      "url": "https://www.spiegel.de/wirtschaft/unternehmen/northvolt-reste-bei-heide-in-schleswig-holstein-lyten-unterzeichnet-kaufvertrag-a-f1adba21-3e60-481b-a43c-0c1588c4cdb2",
+      "published_at": "2026-12-21T10:42:00Z",
+      "source_id": "spiegel-schlagzeilen",
+      "language": "de",
+      "summary": "Northvolt-Reste bei Heide in Schleswig-Holstein: Lyten unterzeichnet Kaufvertrag Erst mal Rechenzentrum statt Batteriezellfabrik: Das US-Start-up Lyten hat einen Kaufvertrag für die Northvolt-Reste bei Heide unterschrieben. Die Pläne fallen deutlich kleiner aus als für das Gelände ursprünglich geplant.",
+      "tags": [
+        "industrie"
+      ],
+      "regions": []
+    },
+    {
+      "id": "5adac194799d84b78014b992",
+      "title": "Telekom will erste KI-Gigafactory in Bayern bauen",
+      "url": "https://www.heise.de/news/Telekom-will-erste-KI-Gigafactory-in-Bayern-bauen-11567894.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "published_at": "2026-12-21T10:23:00Z",
+      "source_id": "heise-news",
+      "language": "de",
+      "summary": "Telekom will erste KI-Gigafactory in Bayern bauen Andeutungen gab es lange, nun steht fest: Die erste KI-Gigafactory der Telekom wird im bayerischen Schweinfurt gebaut.",
+      "tags": [],
+      "regions": []
+    },
+    {
+      "id": "4a6d13f17a6c9dc6485a3940",
+      "title": "Bundesumweltminister: Elektromobilität bleibt auf Wachstumskurs",
+      "url": "https://www.heise.de/news/Bundesumweltminister-Elektromobilitaet-bleibt-auf-Wachstumskurs-11567760.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "published_at": "2026-12-21T10:03:00Z",
+      "source_id": "heise-news",
+      "language": "de",
+      "summary": "Bundesumweltminister: Elektromobilität bleibt auf Wachstumskurs Die Nachfrage nach E-Autos war zuletzt hoch. Umweltminister Schneider blickt auch auf das kommende Jahr optimistisch.",
+      "tags": [
+        "politik",
+        "umwelt"
+      ],
+      "regions": []
+    },
+    {
+      "id": "7e1f127aae1e2a8b643d96c6",
+      "title": "2026 bereits mehr als 500.000 Batteriespeicher installiert",
+      "url": "https://www.pv-magazine.de/2026/12/21/2026-bereits-mehr-als-500-000-batteriespeicher-installiert/",
+      "published_at": "2026-12-21T09:49:53Z",
+      "source_id": "pv-magazine-de",
+      "language": "de",
+      "summary": "2026 bereits mehr als 500.000 Batteriespeicher installiert Insgesamt erreicht die Zahl der installierten Batteriespeicher in Deutschland damit die Marke von drei Millionen. Der Großteil der installierten mehr als 36 Gigawattstunden entfällt auf Photovoltaik-Heimspeicher, doch Großspeicher treiben mittlerweile das Marktwachstum, wie die Auswertung des Bundesverbands Solar- &#38; Batteriewirtschaft ",
+      "tags": [],
+      "regions": []
+    },
+    {
+      "id": "7f0116ddf9dbb6bb86928536",
+      "title": "Business-Ticker: Windkraft-Managerin teilt aus: „Ganz Europa lacht über Deutschland, weil wir die dümmsten Netze haben“",
+      "url": "https://www.faz.net/aktuell/wirtschaft/unternehmen/business-liveticker-windkraft-managerin-baerbel-heidebroek-teilt-gegen-katherina-reiche-aus-faz-200452404.html",
+      "published_at": "2026-12-21T07:34:19Z",
+      "source_id": "faz-aktuell",
+      "language": "de",
+      "summary": "Business-Ticker: Windkraft-Managerin teilt aus: „Ganz Europa lacht über Deutschland, weil wir die dümmsten Netze haben“ Telekom will KI-„Gigafactory“ in Unterfranken bauen +++ Ifo: Unternehmen wollen mehr Stellen abbauen +++ Roche will wieder in Deutschland investieren +++ alle Neuigkeiten im Unternehmen-Liveblog",
+      "tags": [
+        "industrie"
+      ],
+      "regions": []
+    },
+    {
+      "id": "1d4847556ccb586c610fc3a7",
+      "title": "heise+ | Elektroauto Hyundai Ioniq 3 Prime im Test: Was kann der ID. Polo-Konkurrent?",
+      "url": "https://www.heise.de/tests/Elektroauto-Hyundai-Ioniq-3-Prime-im-Test-Was-kann-der-ID-Polo-Konkurrent-11557515.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
+      "published_at": "2026-12-21T06:00:00Z",
+      "source_id": "heise-news",
+      "language": "de",
+      "summary": "heise+ | Elektroauto Hyundai Ioniq 3 Prime im Test: Was kann der ID. Polo-Konkurrent? Der Hyundai Ioniq 3 Prime tritt gegen den VW ID. Polo an: mehr Radstand, mehr Reichweite, viel Komfort. Ein ausführlicher Praxistest.",
+      "tags": [],
+      "regions": []
+    },
+    {
       "id": "80f2041323269aa0c5293713",
       "title": "Grünheide: Tesla plant Tausende neue Jobs für Robotaxi-Produktion",
       "url": "https://www.golem.de/news/gruenheide-tesla-plant-tausende-neue-jobs-fuer-robotaxi-produktion-2612-216580.html",
@@ -149,6 +277,17 @@
       "source_id": "pv-magazine-de",
       "language": "de",
       "summary": "Elektroautos präziser laden mit der ISO 15118-20 Ab dem 1. Januar 2027 müssen neue Wallboxen mit der ISO 15118-20 kompatibel sein. Der Standard verbessert die Voraussetzungen für solaroptimiertes und bidirektionales Laden. In Elektroautos ist die neue Norm jedoch noch nicht implementiert – das sollte sich rasch ändern, erklärt Bernhard Wille-Haußmann vom Fraunhofer-Institut für Solare Energiesyste",
+      "tags": [],
+      "regions": []
+    },
+    {
+      "id": "4a9538473ffeec4da382fd65",
+      "title": "In Mosbach bauen Studenten den alten VW Käfer ihres Dozenten zum E-Auto um",
+      "url": "https://www.swr.de/swraktuell/baden-wuerttemberg/mannheim/studenten-bauen-den-oldtimer-vom-dozenten-um-100.html",
+      "published_at": "2026-12-18T15:14:51Z",
+      "source_id": "swr-aktuell-rss",
+      "language": "de",
+      "summary": "In Mosbach bauen Studenten den alten VW Käfer ihres Dozenten zum E-Auto um Drei Studenten der Dualen Hochschule in Mosbach bauen einen Oldtimer zu einem Elektroauto um. Der Wagen hat ihren Dozenten schon bei seiner Hochzeit vor 30 Jahren begleitet.",
       "tags": [],
       "regions": []
     },
