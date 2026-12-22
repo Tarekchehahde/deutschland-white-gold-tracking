@@ -2,14 +2,84 @@
   "schema_version": "0.2.0",
   "articles": [
     {
-      "id": "b3fc8afb3f0d37c08f2401bd",
-      "title": "Hightech-Rechenzentrum: Telekom plant milliardenschwere „KI-Gigafactory“ in Bayern",
-      "url": "https://www.volksfreund.de/nachrichten/wirtschaft/telekom-plant-milliardenschwere-ki-gigafactory-in-bayern_aid-160412183",
-      "published_at": "2026-12-21T12:38:18Z",
+      "id": "29e0e59d825a4df6a936846f",
+      "title": "E-Autos: EU und Großbritannien wenden Zölle erneut ab",
+      "url": "https://www.spiegel.de/wirtschaft/e-autos-eu-und-grossbritannien-wenden-zoelle-erneut-ab-a-36ec7aab-6ccf-457f-a424-091192e67312",
+      "published_at": "2026-12-21T19:57:00Z",
+      "source_id": "spiegel-schlagzeilen",
+      "language": "de",
+      "summary": "E-Autos: EU und Großbritannien wenden Zölle erneut ab Mit neuen Ursprungsregeln wollten die EU und Großbritannien dafür sorgen, dass mehr heimische Batterien in E-Autos verbaut werden. Doch weil die Produktion schleppend läuft, werden die Vorgaben gelockert.",
+      "tags": [],
+      "regions": []
+    },
+    {
+      "id": "51c117a8f7d5e4244bd1756a",
+      "title": "EU und Großbritannien wenden Zölle auf E-Autos vorerst ab",
+      "url": "https://www.heise.de/news/EU-und-Grossbritannien-wenden-Zoelle-auf-E-Autos-vorerst-ab-11568714.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "published_at": "2026-12-21T18:07:00Z",
+      "source_id": "heise-news",
+      "language": "de",
+      "summary": "EU und Großbritannien wenden Zölle auf E-Autos vorerst ab Großbritannien ist für europäische Elektroautos der größte Exportmarkt. Ab Januar drohten zehn Prozent Zoll. Kurz vor Jahresende kommt eine Erleichterung.",
+      "tags": [],
+      "regions": []
+    },
+    {
+      "id": "90fc987489e10ba8fdacc1d9",
+      "title": "Energie: Tschechische EPH-Gruppe übernimmt Neptune Energy",
+      "url": "https://www.volksfreund.de/region/rheinland-pfalz/tschechische-eph-gruppe-uebernimmt-neptune-energy_aid-160433951",
+      "published_at": "2026-12-21T17:57:01Z",
       "source_id": "volksfreund",
       "language": "de",
-      "summary": "Hightech-Rechenzentrum: Telekom plant milliardenschwere „KI-Gigafactory“ in Bayern Die Künstliche Intelligenz verändert Wirtschaft und Gesellschaft in einem rasanten Tempo, der Bedarf an Hochleistungs-Rechenzentren ist groß. Nun verkündet die Telekom ein neues Vorhaben.",
+      "summary": "Energie: Tschechische EPH-Gruppe übernimmt Neptune Energy Braunkohle im Osten, Öl und Gas im Westen: EPH baut seine Energieaktivitäten in Deutschland aus. Welche Rolle spielt Neptune Energy in den Plänen des tschechischen Konzerns?",
       "tags": [],
+      "regions": []
+    },
+    {
+      "id": "1a4f9920910c8a7034055a2c",
+      "title": "Brexit-Folge: EU und Großbritannien wenden Zölle auf E-Autos vorerst ab",
+      "url": "https://rp-online.de/politik/eu/eu-und-grossbritannien-wenden-zoelle-auf-e-autos-vorerst-ab_aid-160430033",
+      "published_at": "2026-12-21T17:19:00Z",
+      "source_id": "rp-online-wirtschaft",
+      "language": "de",
+      "summary": "Brexit-Folge: EU und Großbritannien wenden Zölle auf E-Autos vorerst ab Großbritannien ist für europäische Elektroautos der größte Exportmarkt. Doch ab Januar drohen zehn Prozent Zoll. Kurz vor knapp wird eine Erleichterung für Hersteller beschlossen.",
+      "tags": [],
+      "regions": []
+    },
+    {
+      "id": "b2d55f400c82cd9005a92f35",
+      "title": "Was 15 Monate Großspeicher-Betriebsdaten zeigen",
+      "url": "https://www.pv-magazine.de/2026/12/21/was-15-monate-grossspeicher-betriebsdaten-zeigen/",
+      "published_at": "2026-12-21T15:39:28Z",
+      "source_id": "pv-magazine-de",
+      "language": "de",
+      "summary": "Was 15 Monate Großspeicher-Betriebsdaten zeigen Imbalance, also ein Ungleichgewicht im Ladezustand von Batteriespeichern, ist eine bekannte Performance-Einschränkung. Ein Autorenteam von Tauber Energy und Twaice zeigt anhand von realen Betriebsdaten über 15 Monate, wie ein solches entsteht und wie lange es dauert, bis Gegenmaßnahmen in den Daten sichtbar werden. Sie erläutern, was das für die Betr",
+      "tags": [],
+      "regions": []
+    },
+    {
+      "id": "18c908bfdb291943dbd257c6",
+      "title": "Heide: Lyten übernimmt Northvolt-Baustelle für 60 Millionen Euro",
+      "url": "https://www.rnd.de/wirtschaft/heide-lyten-uebernimmt-northvolt-baustelle-fuer-60-millionen-euro-Z64DTUVCWRAGPETWYMT4B4W3ZY.html",
+      "published_at": "2026-12-21T14:31:06Z",
+      "source_id": "rnd-wirtschaft",
+      "language": "de",
+      "summary": "Heide: Lyten übernimmt Northvolt-Baustelle für 60 Millionen Euro Endlich Vollzug: Das US-Start-up Lyten übernimmt die Northvolt-Baustelle bei Heide für gut 60 Millionen Euro. Statt der geplanten Batteriefabrik mit 3000 Arbeitsplätzen soll zunächst ein Rechenzentrum entstehen. Was das Unternehmen mit dem 100 Hektar großen Areal vorhat – und wie viele Jobs tatsächlich entstehen.",
+      "tags": [
+        "industrie"
+      ],
+      "regions": []
+    },
+    {
+      "id": "d815a97efad4fcc2f241019e",
+      "title": "Telekom plant riesiges KI-Rechenzentrum",
+      "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktbericht-telekom-rechenzentren-100.html",
+      "published_at": "2026-12-21T13:45:06Z",
+      "source_id": "tagesschau-wirtschaft",
+      "language": "de",
+      "summary": "Telekom plant riesiges KI-Rechenzentrum Auch in Europa denken Unternehmen und Politik mit Blick auf Künstliche Intelligenz mittlerweile in größeren Dimensionen. Die Deutsche Telekom will nun in Bayern ihre erste \"KI-Gigafactory\" errichten.",
+      "tags": [
+        "industrie"
+      ],
       "regions": []
     },
     {
@@ -57,19 +127,6 @@
       "regions": []
     },
     {
-      "id": "451f6d5a8996def48bdce64b",
-      "title": "Northvolt-Reste bei Heide in Schleswig-Holstein: Lyten unterzeichnet Kaufvertrag",
-      "url": "https://www.spiegel.de/wirtschaft/unternehmen/northvolt-reste-bei-heide-in-schleswig-holstein-lyten-unterzeichnet-kaufvertrag-a-f1adba21-3e60-481b-a43c-0c1588c4cdb2",
-      "published_at": "2026-12-21T10:42:00Z",
-      "source_id": "spiegel-schlagzeilen",
-      "language": "de",
-      "summary": "Northvolt-Reste bei Heide in Schleswig-Holstein: Lyten unterzeichnet Kaufvertrag Erst mal Rechenzentrum statt Batteriezellfabrik: Das US-Start-up Lyten hat einen Kaufvertrag für die Northvolt-Reste bei Heide unterschrieben. Die Pläne fallen deutlich kleiner aus als für das Gelände ursprünglich geplant.",
-      "tags": [
-        "industrie"
-      ],
-      "regions": []
-    },
-    {
       "id": "5adac194799d84b78014b992",
       "title": "Telekom will erste KI-Gigafactory in Bayern bauen",
       "url": "https://www.heise.de/news/Telekom-will-erste-KI-Gigafactory-in-Bayern-bauen-11567894.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
@@ -106,19 +163,6 @@
       "regions": []
     },
     {
-      "id": "7f0116ddf9dbb6bb86928536",
-      "title": "Business-Ticker: Windkraft-Managerin teilt aus: „Ganz Europa lacht über Deutschland, weil wir die dümmsten Netze haben“",
-      "url": "https://www.faz.net/aktuell/wirtschaft/unternehmen/business-liveticker-windkraft-managerin-baerbel-heidebroek-teilt-gegen-katherina-reiche-aus-faz-200452404.html",
-      "published_at": "2026-12-21T07:34:19Z",
-      "source_id": "faz-aktuell",
-      "language": "de",
-      "summary": "Business-Ticker: Windkraft-Managerin teilt aus: „Ganz Europa lacht über Deutschland, weil wir die dümmsten Netze haben“ Telekom will KI-„Gigafactory“ in Unterfranken bauen +++ Ifo: Unternehmen wollen mehr Stellen abbauen +++ Roche will wieder in Deutschland investieren +++ alle Neuigkeiten im Unternehmen-Liveblog",
-      "tags": [
-        "industrie"
-      ],
-      "regions": []
-    },
-    {
       "id": "1d4847556ccb586c610fc3a7",
       "title": "heise+ | Elektroauto Hyundai Ioniq 3 Prime im Test: Was kann der ID. Polo-Konkurrent?",
       "url": "https://www.heise.de/tests/Elektroauto-Hyundai-Ioniq-3-Prime-im-Test-Was-kann-der-ID-Polo-Konkurrent-11557515.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
@@ -141,19 +185,6 @@
       "regions": []
     },
     {
-      "id": "d984436368b73b83187f941e",
-      "title": "ADS-TEC: In Süddeutschland entsteht ein 4-GWh-Großspeicher",
-      "url": "https://www.golem.de/news/ads-tec-in-sueddeutschland-entsteht-ein-4-gwh-grossspeicher-2612-216583.html",
-      "published_at": "2026-12-20T13:21:01Z",
-      "source_id": "golem-rss",
-      "language": "de",
-      "summary": "ADS-TEC: In Süddeutschland entsteht ein 4-GWh-Großspeicher ADS-TEC Energy hat die Genehmigung für einen Batteriespeicher mit 4 GWh Kapazität bei Markgröningen erhalten. ( Energiewende , Akku )",
-      "tags": [
-        "politik"
-      ],
-      "regions": []
-    },
-    {
       "id": "0e24e9dc3fdc7d1423fbfd2b",
       "title": "Werksleiter: Tesla stellt für Cybercab-Produktion massiv ein",
       "url": "https://www.heise.de/news/Tesla-plant-Tausende-neue-Mitarbeiter-fuer-Werksausbau-11567228.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
@@ -161,17 +192,6 @@
       "source_id": "heise-news",
       "language": "de",
       "summary": "Werksleiter: Tesla stellt für Cybercab-Produktion massiv ein Tesla will die Gigafactory für die Cybercab-Produktion ausbauen. Dafür sind 20.000 Pfähle und viele neue Beschäftigte geplant.",
-      "tags": [],
-      "regions": []
-    },
-    {
-      "id": "cef2c006fef486d5b228b5f5",
-      "title": "Batteriespeicher: Speicherboom in den USA vorhergesagt",
-      "url": "https://www.golem.de/news/batteriespeicher-speicherboom-in-den-usa-vorhergesagt-2612-216581.html",
-      "published_at": "2026-12-20T11:52:02Z",
-      "source_id": "golem-rss",
-      "language": "de",
-      "summary": "Batteriespeicher: Speicherboom in den USA vorhergesagt Immer mehr Batteriespeicher an Rechenzentren und Umspannwerken dürften in den kommenden fünf Jahren zusammen fast eine Terawattstunde erreichen. ( Energiewende , Rechenzentrum )",
       "tags": [],
       "regions": []
     },
@@ -202,13 +222,13 @@
       ]
     },
     {
-      "id": "32e54cf9e0c8f9e9b565f6a8",
-      "title": "Streit um die Ausgestaltung: Der Verbrenner-Streit zeigt Europas Misere",
-      "url": "https://rp-online.de/politik/eu/verbrenner-aus-2035-gekippt-streit-zeigt-europas-misere_aid-160264413",
-      "published_at": "2026-12-19T11:52:00Z",
-      "source_id": "rp-online-wirtschaft",
+      "id": "85e07ae9b04bc82a5b8416fd",
+      "title": "Solarzellen am E-Auto im Test: Wie viele Kilometer bringen sie wirklich?",
+      "url": "https://t3n.de/news/solar-e-auto-reichweite-test-1778407/",
+      "published_at": "2026-12-19T09:30:00Z",
+      "source_id": "t3n-news",
       "language": "de",
-      "summary": "Streit um die Ausgestaltung: Der Verbrenner-Streit zeigt Europas Misere Merz kämpft für eine alte Technologie, Italien und Frankreich schützen ihre Konzerne: Europa macht sich damit kleiner, als es ist. Das Geschäft mit den Elektroautos machen derweil andere.",
+      "summary": "Solarzellen am E-Auto im Test: Wie viele Kilometer bringen sie wirklich? Solarzellen auf dem Autodach sollen Elektroautos seit Jahren unabhängiger von der Ladesäule machen. Ein Forschungsteam aus China hat nun eine neue Zellgeneration monatelang im Alltag getestet – mit zwei sehr unterschiedlichen Zahlen als Ergebnis. Das getestete Modul lieferte demnach im Schnitt 0,564 Kilowattstunden Strom pro ",
       "tags": [],
       "regions": []
     },
@@ -231,28 +251,6 @@
       "source_id": "swr-aktuell-rss",
       "language": "de",
       "summary": "In Mosbach bauen Studenten den alten VW Käfer ihres Dozenten zum E-Auto um Drei Studenten der Dualen Hochschule in Mosbach bauen einen Oldtimer zu einem Elektroauto um. Der Wagen hat ihren Dozenten schon bei seiner Hochzeit vor 30 Jahren begleitet.",
-      "tags": [],
-      "regions": []
-    },
-    {
-      "id": "53764e5918a0a27e4d288918",
-      "title": "Chinas Autohersteller profitieren besonders von E-Auto-Prämie",
-      "url": "https://www.tagesschau.de/wirtschaft/unternehmen/china-profitiert-stark-von-e-auto-praemie-100.html",
-      "published_at": "2026-12-18T14:09:48Z",
-      "source_id": "tagesschau-wirtschaft",
-      "language": "de",
-      "summary": "Chinas Autohersteller profitieren besonders von E-Auto-Prämie Die staatliche Kaufprämie für Elektroautos kommt offenbar zahlreichen Herstellern außerhalb Europas zugute. Gut ein Drittel der geförderten E-Autos wird laut Studie außerhalb der EU produziert - vor allem in China.",
-      "tags": [],
-      "regions": []
-    },
-    {
-      "id": "325fbff6397b412422a29a8e",
-      "title": "Schwarzstart-Wechselrichter versorgt ganzes Dorf – ein Weilchen",
-      "url": "https://www.pv-magazine.de/2026/12/18/schwarzstart-wechselrichter-versorgt-ganzes-dorf-ein-weilchen/",
-      "published_at": "2026-12-18T10:49:45Z",
-      "source_id": "pv-magazine-de",
-      "language": "de",
-      "summary": "Schwarzstart-Wechselrichter versorgt ganzes Dorf – ein Weilchen Die Gemeinde Fuchstal zeigt in einem Feldversuch, dass sich auch größere Netzregionen nur mit Wechselrichtern schwarzstarten lassen. Es ging auch darum, ob sie nur mit einem großen Batteriespeicher im Notfall als autarke Inseln laufen können. Der vorzeitige Abbruch des Tests sorgt nun für unterschiedliche Interpretationen, ob es ein E",
       "tags": [],
       "regions": []
     }

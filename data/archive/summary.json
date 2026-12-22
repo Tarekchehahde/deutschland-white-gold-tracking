@@ -1,8 +1,8 @@
 {
   "schema_version": "0.3.0",
-  "generated_at_utc": "2026-12-21T12:57:39Z",
+  "generated_at_utc": "2026-12-22T00:37:25Z",
   "archive_article_cap": 3500,
-  "total_in_archive": 1221,
+  "total_in_archive": 1228,
   "articles_per_month": {
     "2026-05": 100,
     "2026-06": 162,
@@ -11,9 +11,90 @@
     "2026-09": 175,
     "2026-10": 176,
     "2026-11": 180,
-    "2026-12": 133
+    "2026-12": 140
   },
   "recent_for_ui": [
+    {
+      "id": "29e0e59d825a4df6a936846f",
+      "title": "E-Autos: EU und Großbritannien wenden Zölle erneut ab",
+      "url": "https://www.spiegel.de/wirtschaft/e-autos-eu-und-grossbritannien-wenden-zoelle-erneut-ab-a-36ec7aab-6ccf-457f-a424-091192e67312",
+      "published_at": "2026-12-21T19:57:00Z",
+      "source_id": "spiegel-schlagzeilen",
+      "language": "de",
+      "summary": "E-Autos: EU und Großbritannien wenden Zölle erneut ab Mit neuen Ursprungsregeln wollten die EU und Großbritannien dafür sorgen, dass mehr heimische Batterien in E-Autos verbaut werden. Doch weil die Produktion schleppend läuft, werden die Vorgaben gelockert.",
+      "tags": [],
+      "regions": []
+    },
+    {
+      "id": "51c117a8f7d5e4244bd1756a",
+      "title": "EU und Großbritannien wenden Zölle auf E-Autos vorerst ab",
+      "url": "https://www.heise.de/news/EU-und-Grossbritannien-wenden-Zoelle-auf-E-Autos-vorerst-ab-11568714.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "published_at": "2026-12-21T18:07:00Z",
+      "source_id": "heise-news",
+      "language": "de",
+      "summary": "EU und Großbritannien wenden Zölle auf E-Autos vorerst ab Großbritannien ist für europäische Elektroautos der größte Exportmarkt. Ab Januar drohten zehn Prozent Zoll. Kurz vor Jahresende kommt eine Erleichterung.",
+      "tags": [],
+      "regions": []
+    },
+    {
+      "id": "90fc987489e10ba8fdacc1d9",
+      "title": "Energie: Tschechische EPH-Gruppe übernimmt Neptune Energy",
+      "url": "https://www.volksfreund.de/region/rheinland-pfalz/tschechische-eph-gruppe-uebernimmt-neptune-energy_aid-160433951",
+      "published_at": "2026-12-21T17:57:01Z",
+      "source_id": "volksfreund",
+      "language": "de",
+      "summary": "Energie: Tschechische EPH-Gruppe übernimmt Neptune Energy Braunkohle im Osten, Öl und Gas im Westen: EPH baut seine Energieaktivitäten in Deutschland aus. Welche Rolle spielt Neptune Energy in den Plänen des tschechischen Konzerns?",
+      "tags": [],
+      "regions": []
+    },
+    {
+      "id": "1a4f9920910c8a7034055a2c",
+      "title": "Brexit-Folge: EU und Großbritannien wenden Zölle auf E-Autos vorerst ab",
+      "url": "https://rp-online.de/politik/eu/eu-und-grossbritannien-wenden-zoelle-auf-e-autos-vorerst-ab_aid-160430033",
+      "published_at": "2026-12-21T17:19:00Z",
+      "source_id": "rp-online-wirtschaft",
+      "language": "de",
+      "summary": "Brexit-Folge: EU und Großbritannien wenden Zölle auf E-Autos vorerst ab Großbritannien ist für europäische Elektroautos der größte Exportmarkt. Doch ab Januar drohen zehn Prozent Zoll. Kurz vor knapp wird eine Erleichterung für Hersteller beschlossen.",
+      "tags": [],
+      "regions": []
+    },
+    {
+      "id": "b2d55f400c82cd9005a92f35",
+      "title": "Was 15 Monate Großspeicher-Betriebsdaten zeigen",
+      "url": "https://www.pv-magazine.de/2026/12/21/was-15-monate-grossspeicher-betriebsdaten-zeigen/",
+      "published_at": "2026-12-21T15:39:28Z",
+      "source_id": "pv-magazine-de",
+      "language": "de",
+      "summary": "Was 15 Monate Großspeicher-Betriebsdaten zeigen Imbalance, also ein Ungleichgewicht im Ladezustand von Batteriespeichern, ist eine bekannte Performance-Einschränkung. Ein Autorenteam von Tauber Energy und Twaice zeigt anhand von realen Betriebsdaten über 15 Monate, wie ein solches entsteht und wie lange es dauert, bis Gegenmaßnahmen in den Daten sichtbar werden. Sie erläutern, was das für die Betr",
+      "tags": [],
+      "regions": []
+    },
+    {
+      "id": "18c908bfdb291943dbd257c6",
+      "title": "Heide: Lyten übernimmt Northvolt-Baustelle für 60 Millionen Euro",
+      "url": "https://www.rnd.de/wirtschaft/heide-lyten-uebernimmt-northvolt-baustelle-fuer-60-millionen-euro-Z64DTUVCWRAGPETWYMT4B4W3ZY.html",
+      "published_at": "2026-12-21T14:31:06Z",
+      "source_id": "rnd-wirtschaft",
+      "language": "de",
+      "summary": "Heide: Lyten übernimmt Northvolt-Baustelle für 60 Millionen Euro Endlich Vollzug: Das US-Start-up Lyten übernimmt die Northvolt-Baustelle bei Heide für gut 60 Millionen Euro. Statt der geplanten Batteriefabrik mit 3000 Arbeitsplätzen soll zunächst ein Rechenzentrum entstehen. Was das Unternehmen mit dem 100 Hektar großen Areal vorhat – und wie viele Jobs tatsächlich entstehen.",
+      "tags": [
+        "industrie"
+      ],
+      "regions": []
+    },
+    {
+      "id": "d815a97efad4fcc2f241019e",
+      "title": "Telekom plant riesiges KI-Rechenzentrum",
+      "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktbericht-telekom-rechenzentren-100.html",
+      "published_at": "2026-12-21T13:45:06Z",
+      "source_id": "tagesschau-wirtschaft",
+      "language": "de",
+      "summary": "Telekom plant riesiges KI-Rechenzentrum Auch in Europa denken Unternehmen und Politik mit Blick auf Künstliche Intelligenz mittlerweile in größeren Dimensionen. Die Deutsche Telekom will nun in Bayern ihre erste \"KI-Gigafactory\" errichten.",
+      "tags": [
+        "industrie"
+      ],
+      "regions": []
+    },
     {
       "id": "b3fc8afb3f0d37c08f2401bd",
       "title": "Hightech-Rechenzentrum: Telekom plant milliardenschwere „KI-Gigafactory“ in Bayern",
@@ -4553,87 +4634,6 @@
       "source_id": "faz-aktuell",
       "language": "de",
       "summary": "Neuzulassungen 2026: In manchen Regionen boomen Elektroautos ganz besonders E-Autos sind in Großstädten beliebt? Offizielle Zahlen zeigen ein anderes Bild. In zwei ländlich geprägten Bundesländern fahren mehr als 30 Prozent der Neuzulassungen mit Strom – in einem Stadtstaat besonders wenige.",
-      "tags": [],
-      "regions": []
-    },
-    {
-      "id": "a50ca94cb7f741f06f6d19e5",
-      "title": "Elektromobilität: VW bereitet Rückruf wegen fehlerhafter Batteriezellen vor",
-      "url": "https://www.zeit.de/wirtschaft/2026-10/vw-rueckruf-batterie-elektroautos-id3-id4-gxe",
-      "published_at": "2026-10-16T03:04:39Z",
-      "source_id": "zeit-wirtschaft",
-      "language": "de",
-      "summary": "Elektromobilität: VW bereitet Rückruf wegen fehlerhafter Batteriezellen vor Wegen Qualitätsmängeln plant Volkswagen den Rückruf einzelner E-Auto-Modelle. Betroffen sind einige Tausend Fahrzeuge. Im Extremfall könnte ein Brand entstehen.",
-      "tags": [],
-      "regions": []
-    },
-    {
-      "id": "dc8ccb0240960b676a8b4124",
-      "title": "Hypersportwagen: Tesla Roadster kann fliegen",
-      "url": "https://www.golem.de/news/hypersportwagen-tesla-roadster-kann-fliegen-2610-214167.html",
-      "published_at": "2026-10-16T02:39:01Z",
-      "source_id": "golem-rss",
-      "language": "de",
-      "summary": "Hypersportwagen: Tesla Roadster kann fliegen Tesla hat seinen neuen Roadster vorgestellt - mit rekordverdächtiger Beschleunigung, Kaltgastriebwerken und einer Show voller Stunts. ( Tesla , Elektroauto )",
-      "tags": [],
-      "regions": []
-    },
-    {
-      "id": "00cb78155a7e905fc4935a5e",
-      "title": "Brandgefahr bei E-Autos: VW bereitet Rückruf wegen fehlerhafter Batteriezellen vor",
-      "url": "https://rp-online.de/wirtschaft/unternehmen/brandgefahr-vw-bereitet-rueckruf-wegen-fehlerhafter-batteriezellen-vor_aid-156638219",
-      "published_at": "2026-10-15T17:24:00Z",
-      "source_id": "rp-online-wirtschaft",
-      "language": "de",
-      "summary": "Brandgefahr bei E-Autos: VW bereitet Rückruf wegen fehlerhafter Batteriezellen vor Der Rückruf von Millionen Fahrzeugen wegen einer fehlerhaften Schraube ist erst wenige Wochen her – nun muss VW den nächsten Mangel ausräumen. Betroffen sind dieses Mal E‑Autos. Was bislang bekannt ist.",
-      "tags": [],
-      "regions": []
-    },
-    {
-      "id": "633323d77328f678f025cde0",
-      "title": "Schweizer Organisation präsentiert Mustervertrag für die Beschaffung von großen Batteriespeichern aus Käufersicht",
-      "url": "https://www.pv-magazine.de/2026/10/15/schweizer-organisation-praesentiert-mustervertrag-fuer-die-beschaffung-von-grossen-batteriespeichern-aus-kaeufersicht/",
-      "published_at": "2026-10-15T14:00:00Z",
-      "source_id": "pv-magazine-de",
-      "language": "de",
-      "summary": "Schweizer Organisation präsentiert Mustervertrag für die Beschaffung von großen Batteriespeichern aus Käufersicht Eine gemeinnützige Organisation aus der Schweiz hat einen Musterliefervertrag für Großspeicher aus Käufersicht vorgelegt. Dessen Kernklauseln können kostenlos heruntergeladen werden. Die Organisation wird von Unternehmen unterstützt, die Speicher im Umfang von insgesamt mehr als 40 Gig",
-      "tags": [
-        "industrie"
-      ],
-      "regions": []
-    },
-    {
-      "id": "398e0cdafd3049740bad4c1e",
-      "title": "Rabot Energy erhält Finanzierung über 50 Millionen Euro",
-      "url": "https://www.pv-magazine.de/2026/10/15/rabot-energy-erhaelt-finanzierung-ueber-50-millionen-euro/",
-      "published_at": "2026-10-15T13:00:00Z",
-      "source_id": "pv-magazine-de",
-      "language": "de",
-      "summary": "Rabot Energy erhält Finanzierung über 50 Millionen Euro An der Series-B-Finanzierungsrunde beteiligt sich neben Bestandsinvestoren auch ein neuer Lead Investor. Mit dem Kapital will Rabot Energy seinen Kundenstamm verfünffachen und seine Technologieplattform zu erweitern. Im Fokus steht dabei die Vernetzung von Batteriespeichern in Haushalten.",
-      "tags": [],
-      "regions": []
-    },
-    {
-      "id": "585e5d763115194500b2cb69",
-      "title": "Geothermie und Lithium in Insheim: Vulcan testet Rückleitung für Thermalwasser in den Untergrund",
-      "url": "https://www.pfalz-express.de/geothermie-und-lithium-in-insheim-vulcan-testet-rueckleitung-fuer-thermalwasser-in-den-untergrund/",
-      "published_at": "2026-10-15T09:08:19Z",
-      "source_id": "pfalz-express",
-      "language": "de",
-      "summary": "Geothermie und Lithium in Insheim: Vulcan testet Rückleitung für Thermalwasser in den Untergrund Insheim – Vulcan Energy hat am Bohrplatz Schleidberg getestet, ob sich Thermalwasser in einen stärker durchlässigen Gesteinsbereich zurückleiten lässt. Nach Angaben des Unternehmens hat das funktioniert. Der Test ist ein Schritt für das Projekt „Lionheart“, mit dem Vulcan Lithium und Wärme gewinnen wil",
-      "tags": [
-        "industrie"
-      ],
-      "regions": []
-    },
-    {
-      "id": "5b586791020878b2123f7f2d",
-      "title": "NASA entwickelt Feststoffbatterie für Einsatz in extremer Kälte und Hitze",
-      "url": "https://www.heise.de/news/NASA-entwickelt-Feststoffbatterie-fuer-Einsatz-in-extremer-Kaelte-und-Hitze-11488875.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "published_at": "2026-10-15T08:07:00Z",
-      "source_id": "heise-news",
-      "language": "de",
-      "summary": "NASA entwickelt Feststoffbatterie für Einsatz in extremer Kälte und Hitze Herkömmliche Batterien können extremer Hitze und Kälte auf dem Mond nicht standhalten. Die NASA hat Prototypen von Feststoffbatterien entwickelt, die es können.",
       "tags": [],
       "regions": []
     }
