@@ -1,8 +1,41 @@
 {
   "schema_version": "0.3.0",
   "month": "2026-12",
-  "article_count": 140,
+  "article_count": 143,
   "articles": [
+    {
+      "id": "fd4d9c0127f65515af5c998b",
+      "title": "Ein fest fürs Auto: Weihnachtsmarkt",
+      "url": "https://www.faz.net/aktuell/technik-motor/ein-wunsch-zum-fest-moege-die-autobranche-nicht-ganz-geschreddert-werden-201782301.html",
+      "published_at": "2026-12-22T09:22:06Z",
+      "source_id": "faz-aktuell",
+      "language": "de",
+      "summary": "Ein fest fürs Auto: Weihnachtsmarkt Die Zulassungen von Elektroautos steigen und steigen. Damit lügen wir uns zwar in die Tasche, aber das Gefühl stimmt, und der Fortschritt ist ja wirklich spürbar. Ein Wunsch zum Fest: Möge die Branche nicht ganz geschreddert werden.",
+      "tags": [],
+      "regions": []
+    },
+    {
+      "id": "3b1a2a4daca8334428552d7f",
+      "title": "Umfrage zur Photovoltaik- und Batteriespeicherförderung in Österreich: Für 43 Prozent ist Verlässlichkeit am wichtigsten",
+      "url": "https://www.pv-magazine.de/2026/12/22/umfrage-zur-photovoltaik-und-batteriespeicherfoerderung-in-oesterreich-fuer-43-prozent-ist-verlaesslichkeit-am-wichtigsten/",
+      "published_at": "2026-12-22T08:10:00Z",
+      "source_id": "pv-magazine-de",
+      "language": "de",
+      "summary": "Umfrage zur Photovoltaik- und Batteriespeicherförderung in Österreich: Für 43 Prozent ist Verlässlichkeit am wichtigsten Bei einer von Photovoltaic &#38; Battery Austria in Auftrag gegebenen Erhebung bekannte sich die größte Gruppe der Befragten zu einer niedrigen, dafür aber verlässlichen Förderung. Der Verband fordert vor diesem Hintergrund schnelle Planungssicherheit rund um das Erneuerbaren-Au",
+      "tags": [],
+      "regions": []
+    },
+    {
+      "id": "c3f26b8d2a459997e953bb18",
+      "title": "Mobilität: 255 Millionen Euro für 341 neue Hamburger Busse",
+      "url": "https://www.golem.de/news/mobilitaet-255-millionen-euro-fuer-341-neue-hamburger-busse-2612-216630.html",
+      "published_at": "2026-12-22T06:37:02Z",
+      "source_id": "golem-rss",
+      "language": "de",
+      "summary": "Mobilität: 255 Millionen Euro für 341 neue Hamburger Busse Hamburg plant 255 Millionen Euro für 341 neue Busse ein. Die Flotte soll elektrisch wachsen, mit Dieselbussen als Reserve. ( Elektrobus , Elektromobilität )",
+      "tags": [],
+      "regions": []
+    },
     {
       "id": "29e0e59d825a4df6a936846f",
       "title": "E-Autos: EU und Großbritannien wenden Zölle erneut ab",
