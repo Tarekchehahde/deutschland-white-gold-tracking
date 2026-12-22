@@ -1,16 +1,16 @@
 {
   "schema_version": "0.2.0",
   "articles_per_day": {
-    "2026-12-21": 8,
-    "2026-12-22": 3
+    "2026-12-21": 6,
+    "2026-12-22": 8
   },
   "tag_counts": {
-    "industrie": 1,
-    "politik": 1,
-    "umwelt": 1
+    "exploration": 3,
+    "industrie": 4
   },
   "by_source_category": {
-    "national": 10,
-    "regional": 1
+    "broadcast": 1,
+    "national": 9,
+    "regional": 4
   }
 }
