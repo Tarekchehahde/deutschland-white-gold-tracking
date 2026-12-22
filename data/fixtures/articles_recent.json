@@ -2,13 +2,35 @@
   "schema_version": "0.2.0",
   "articles": [
     {
-      "id": "29e0e59d825a4df6a936846f",
-      "title": "E-Autos: EU und Großbritannien wenden Zölle erneut ab",
-      "url": "https://www.spiegel.de/wirtschaft/e-autos-eu-und-grossbritannien-wenden-zoelle-erneut-ab-a-36ec7aab-6ccf-457f-a424-091192e67312",
-      "published_at": "2026-12-21T19:57:00Z",
-      "source_id": "spiegel-schlagzeilen",
+      "id": "fd4d9c0127f65515af5c998b",
+      "title": "Ein fest fürs Auto: Weihnachtsmarkt",
+      "url": "https://www.faz.net/aktuell/technik-motor/ein-wunsch-zum-fest-moege-die-autobranche-nicht-ganz-geschreddert-werden-201782301.html",
+      "published_at": "2026-12-22T09:22:06Z",
+      "source_id": "faz-aktuell",
       "language": "de",
-      "summary": "E-Autos: EU und Großbritannien wenden Zölle erneut ab Mit neuen Ursprungsregeln wollten die EU und Großbritannien dafür sorgen, dass mehr heimische Batterien in E-Autos verbaut werden. Doch weil die Produktion schleppend läuft, werden die Vorgaben gelockert.",
+      "summary": "Ein fest fürs Auto: Weihnachtsmarkt Die Zulassungen von Elektroautos steigen und steigen. Damit lügen wir uns zwar in die Tasche, aber das Gefühl stimmt, und der Fortschritt ist ja wirklich spürbar. Ein Wunsch zum Fest: Möge die Branche nicht ganz geschreddert werden.",
+      "tags": [],
+      "regions": []
+    },
+    {
+      "id": "3b1a2a4daca8334428552d7f",
+      "title": "Umfrage zur Photovoltaik- und Batteriespeicherförderung in Österreich: Für 43 Prozent ist Verlässlichkeit am wichtigsten",
+      "url": "https://www.pv-magazine.de/2026/12/22/umfrage-zur-photovoltaik-und-batteriespeicherfoerderung-in-oesterreich-fuer-43-prozent-ist-verlaesslichkeit-am-wichtigsten/",
+      "published_at": "2026-12-22T08:10:00Z",
+      "source_id": "pv-magazine-de",
+      "language": "de",
+      "summary": "Umfrage zur Photovoltaik- und Batteriespeicherförderung in Österreich: Für 43 Prozent ist Verlässlichkeit am wichtigsten Bei einer von Photovoltaic &#38; Battery Austria in Auftrag gegebenen Erhebung bekannte sich die größte Gruppe der Befragten zu einer niedrigen, dafür aber verlässlichen Förderung. Der Verband fordert vor diesem Hintergrund schnelle Planungssicherheit rund um das Erneuerbaren-Au",
+      "tags": [],
+      "regions": []
+    },
+    {
+      "id": "c3f26b8d2a459997e953bb18",
+      "title": "Mobilität: 255 Millionen Euro für 341 neue Hamburger Busse",
+      "url": "https://www.golem.de/news/mobilitaet-255-millionen-euro-fuer-341-neue-hamburger-busse-2612-216630.html",
+      "published_at": "2026-12-22T06:37:02Z",
+      "source_id": "golem-rss",
+      "language": "de",
+      "summary": "Mobilität: 255 Millionen Euro für 341 neue Hamburger Busse Hamburg plant 255 Millionen Euro für 341 neue Busse ein. Die Flotte soll elektrisch wachsen, mit Dieselbussen als Reserve. ( Elektrobus , Elektromobilität )",
       "tags": [],
       "regions": []
     },
@@ -20,17 +42,6 @@
       "source_id": "heise-news",
       "language": "de",
       "summary": "EU und Großbritannien wenden Zölle auf E-Autos vorerst ab Großbritannien ist für europäische Elektroautos der größte Exportmarkt. Ab Januar drohten zehn Prozent Zoll. Kurz vor Jahresende kommt eine Erleichterung.",
-      "tags": [],
-      "regions": []
-    },
-    {
-      "id": "90fc987489e10ba8fdacc1d9",
-      "title": "Energie: Tschechische EPH-Gruppe übernimmt Neptune Energy",
-      "url": "https://www.volksfreund.de/region/rheinland-pfalz/tschechische-eph-gruppe-uebernimmt-neptune-energy_aid-160433951",
-      "published_at": "2026-12-21T17:57:01Z",
-      "source_id": "volksfreund",
-      "language": "de",
-      "summary": "Energie: Tschechische EPH-Gruppe übernimmt Neptune Energy Braunkohle im Osten, Öl und Gas im Westen: EPH baut seine Energieaktivitäten in Deutschland aus. Welche Rolle spielt Neptune Energy in den Plänen des tschechischen Konzerns?",
       "tags": [],
       "regions": []
     },
@@ -70,41 +81,6 @@
       "regions": []
     },
     {
-      "id": "d815a97efad4fcc2f241019e",
-      "title": "Telekom plant riesiges KI-Rechenzentrum",
-      "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktbericht-telekom-rechenzentren-100.html",
-      "published_at": "2026-12-21T13:45:06Z",
-      "source_id": "tagesschau-wirtschaft",
-      "language": "de",
-      "summary": "Telekom plant riesiges KI-Rechenzentrum Auch in Europa denken Unternehmen und Politik mit Blick auf Künstliche Intelligenz mittlerweile in größeren Dimensionen. Die Deutsche Telekom will nun in Bayern ihre erste \"KI-Gigafactory\" errichten.",
-      "tags": [
-        "industrie"
-      ],
-      "regions": []
-    },
-    {
-      "id": "cc69a62dba381dd3565a02c8",
-      "title": "Zelestra und BKW schließen 7-jährige Tolling-Vereinbarung für Großspeicher-Projekt in Deutschland",
-      "url": "https://www.pv-magazine.de/2026/12/21/zelestra-und-bkw-schliessen-7-jaehrige-tolling-vereinbarung-fuer-grossspeicher-projekt-in-deutschland/",
-      "published_at": "2026-12-21T12:00:30Z",
-      "source_id": "pv-magazine-de",
-      "language": "de",
-      "summary": "Zelestra und BKW schließen 7-jährige Tolling-Vereinbarung für Großspeicher-Projekt in Deutschland Der Batteriespeicher soll nach der Fertigstellung im Frühjahr 2028 eine Kapazität von 412,5 Megawattstunden haben. Der Bau soll dank der nun geschlossenen Finanzierungsvereinbarung in Kürze beginnen.",
-      "tags": [],
-      "regions": []
-    },
-    {
-      "id": "78cd2e02a52be640688d810e",
-      "title": "Energiewende: Deutschland hat jetzt drei Millionen Batteriespeicher",
-      "url": "https://www.golem.de/news/energiewende-deutschland-hat-jetzt-drei-millionen-batteriespeicher-2612-216604.html",
-      "published_at": "2026-12-21T11:39:01Z",
-      "source_id": "golem-rss",
-      "language": "de",
-      "summary": "Energiewende: Deutschland hat jetzt drei Millionen Batteriespeicher In Deutschland laufen rund drei Millionen Batteriespeicher. Der Zubau verdoppelte sich gegenüber dem Vorjahr, vor allem Großbatterien boomen. ( Energiewende , Studien )",
-      "tags": [],
-      "regions": []
-    },
-    {
       "id": "878e9cf6a882b6e84e59ffbe",
       "title": "Made-in-Europe-Quoten für E-Autos weiter umstritten",
       "url": "https://www.heise.de/news/Verbrenner-Aus-und-Made-in-Europe-bleiben-2027-auf-der-Agenda-11568020.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
@@ -112,17 +88,6 @@
       "source_id": "heise-news",
       "language": "de",
       "summary": "Made-in-Europe-Quoten für E-Autos weiter umstritten Die EU-Staaten verhandeln über die Zukunft des Verbrenners und Fördergelder für Elektroautos. Kurz vor Weihnachten bleibt eine Einigung weiter aus.",
-      "tags": [],
-      "regions": []
-    },
-    {
-      "id": "72264fe46a387cb9ed1244a8",
-      "title": "Mit Unterstützung Bayerns: Telekom will in Bayern KI-Gigafactory bauen",
-      "url": "https://www.golem.de/news/mit-unterstuetzung-bayerns-telekom-will-in-bayern-ki-gigafactory-bauen-2612-216602.html",
-      "published_at": "2026-12-21T11:13:01Z",
-      "source_id": "golem-rss",
-      "language": "de",
-      "summary": "Mit Unterstützung Bayerns: Telekom will in Bayern KI-Gigafactory bauen Auf einem alten Kasernengelände in Schweinfurt soll ein KI-Rechenzentrum entstehen. Finale Planungen zur Kapazität fehlen noch. ( KI , Telekom )",
       "tags": [],
       "regions": []
     },
@@ -152,17 +117,6 @@
       "regions": []
     },
     {
-      "id": "7e1f127aae1e2a8b643d96c6",
-      "title": "2026 bereits mehr als 500.000 Batteriespeicher installiert",
-      "url": "https://www.pv-magazine.de/2026/12/21/2026-bereits-mehr-als-500-000-batteriespeicher-installiert/",
-      "published_at": "2026-12-21T09:49:53Z",
-      "source_id": "pv-magazine-de",
-      "language": "de",
-      "summary": "2026 bereits mehr als 500.000 Batteriespeicher installiert Insgesamt erreicht die Zahl der installierten Batteriespeicher in Deutschland damit die Marke von drei Millionen. Der Großteil der installierten mehr als 36 Gigawattstunden entfällt auf Photovoltaik-Heimspeicher, doch Großspeicher treiben mittlerweile das Marktwachstum, wie die Auswertung des Bundesverbands Solar- &#38; Batteriewirtschaft ",
-      "tags": [],
-      "regions": []
-    },
-    {
       "id": "1d4847556ccb586c610fc3a7",
       "title": "heise+ | Elektroauto Hyundai Ioniq 3 Prime im Test: Was kann der ID. Polo-Konkurrent?",
       "url": "https://www.heise.de/tests/Elektroauto-Hyundai-Ioniq-3-Prime-im-Test-Was-kann-der-ID-Polo-Konkurrent-11557515.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
@@ -170,87 +124,6 @@
       "source_id": "heise-news",
       "language": "de",
       "summary": "heise+ | Elektroauto Hyundai Ioniq 3 Prime im Test: Was kann der ID. Polo-Konkurrent? Der Hyundai Ioniq 3 Prime tritt gegen den VW ID. Polo an: mehr Radstand, mehr Reichweite, viel Komfort. Ein ausführlicher Praxistest.",
-      "tags": [],
-      "regions": []
-    },
-    {
-      "id": "80f2041323269aa0c5293713",
-      "title": "Grünheide: Tesla plant Tausende neue Jobs für Robotaxi-Produktion",
-      "url": "https://www.golem.de/news/gruenheide-tesla-plant-tausende-neue-jobs-fuer-robotaxi-produktion-2612-216580.html",
-      "published_at": "2026-12-20T14:33:02Z",
-      "source_id": "golem-rss",
-      "language": "de",
-      "summary": "Grünheide: Tesla plant Tausende neue Jobs für Robotaxi-Produktion Tesla will sein Werk in Grünheide für den Bau autonomer Cybercabs erweitern. Zugleich sind Tausende zusätzliche Stellen geplant. ( Gigafactory Berlin , Elektroauto )",
-      "tags": [],
-      "regions": []
-    },
-    {
-      "id": "0e24e9dc3fdc7d1423fbfd2b",
-      "title": "Werksleiter: Tesla stellt für Cybercab-Produktion massiv ein",
-      "url": "https://www.heise.de/news/Tesla-plant-Tausende-neue-Mitarbeiter-fuer-Werksausbau-11567228.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "published_at": "2026-12-20T13:13:00Z",
-      "source_id": "heise-news",
-      "language": "de",
-      "summary": "Werksleiter: Tesla stellt für Cybercab-Produktion massiv ein Tesla will die Gigafactory für die Cybercab-Produktion ausbauen. Dafür sind 20.000 Pfähle und viele neue Beschäftigte geplant.",
-      "tags": [],
-      "regions": []
-    },
-    {
-      "id": "1634491229af51a695e50377",
-      "title": "Über 3 Millionen Batteriespeicher in Deutschland registriert",
-      "url": "https://www.heise.de/news/Ueber-3-Millionen-Batteriespeicher-in-Deutschland-registriert-11567020.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "published_at": "2026-12-20T07:08:00Z",
-      "source_id": "heise-news",
-      "language": "de",
-      "summary": "Über 3 Millionen Batteriespeicher in Deutschland registriert In Deutschland sind über drei Millionen Batteriespeicher aktiv. Vor allem Großspeicher verzeichnen laut Branchenverband BSB ein Rekordplus.",
-      "tags": [],
-      "regions": []
-    },
-    {
-      "id": "c1acbf18cc2ceaa635c585c0",
-      "title": "Baugenehmigung für Gigawatt-Batteriespeicher in Baden-Württemberg erteilt",
-      "url": "https://www.heise.de/news/Europas-XXL-Batteriespeicher-kommt-nach-Baden-Wuerttemberg-11567026.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "published_at": "2026-12-19T16:54:00Z",
-      "source_id": "heise-news",
-      "language": "de",
-      "summary": "Baugenehmigung für Gigawatt-Batteriespeicher in Baden-Württemberg erteilt Ein gigantischer Batteriespeicher bei Pulverdingen soll eine Strommenge vorhalten, die dem Tagesstromverbrauch hunderttausender Einfamilienhäuser entspricht.",
-      "tags": [
-        "politik"
-      ],
-      "regions": [
-        "DE-BW"
-      ]
-    },
-    {
-      "id": "85e07ae9b04bc82a5b8416fd",
-      "title": "Solarzellen am E-Auto im Test: Wie viele Kilometer bringen sie wirklich?",
-      "url": "https://t3n.de/news/solar-e-auto-reichweite-test-1778407/",
-      "published_at": "2026-12-19T09:30:00Z",
-      "source_id": "t3n-news",
-      "language": "de",
-      "summary": "Solarzellen am E-Auto im Test: Wie viele Kilometer bringen sie wirklich? Solarzellen auf dem Autodach sollen Elektroautos seit Jahren unabhängiger von der Ladesäule machen. Ein Forschungsteam aus China hat nun eine neue Zellgeneration monatelang im Alltag getestet – mit zwei sehr unterschiedlichen Zahlen als Ergebnis. Das getestete Modul lieferte demnach im Schnitt 0,564 Kilowattstunden Strom pro ",
-      "tags": [],
-      "regions": []
-    },
-    {
-      "id": "c62daf3c6c38567c5f913c5d",
-      "title": "Elektroautos präziser laden mit der ISO 15118-20",
-      "url": "https://www.pv-magazine.de/2026/12/18/elektroautos-praziser-laden-mit-der-iso-15118-20/",
-      "published_at": "2026-12-18T15:25:58Z",
-      "source_id": "pv-magazine-de",
-      "language": "de",
-      "summary": "Elektroautos präziser laden mit der ISO 15118-20 Ab dem 1. Januar 2027 müssen neue Wallboxen mit der ISO 15118-20 kompatibel sein. Der Standard verbessert die Voraussetzungen für solaroptimiertes und bidirektionales Laden. In Elektroautos ist die neue Norm jedoch noch nicht implementiert – das sollte sich rasch ändern, erklärt Bernhard Wille-Haußmann vom Fraunhofer-Institut für Solare Energiesyste",
-      "tags": [],
-      "regions": []
-    },
-    {
-      "id": "4a9538473ffeec4da382fd65",
-      "title": "In Mosbach bauen Studenten den alten VW Käfer ihres Dozenten zum E-Auto um",
-      "url": "https://www.swr.de/swraktuell/baden-wuerttemberg/mannheim/studenten-bauen-den-oldtimer-vom-dozenten-um-100.html",
-      "published_at": "2026-12-18T15:14:51Z",
-      "source_id": "swr-aktuell-rss",
-      "language": "de",
-      "summary": "In Mosbach bauen Studenten den alten VW Käfer ihres Dozenten zum E-Auto um Drei Studenten der Dualen Hochschule in Mosbach bauen einen Oldtimer zu einem Elektroauto um. Der Wagen hat ihren Dozenten schon bei seiner Hochzeit vor 30 Jahren begleitet.",
       "tags": [],
       "regions": []
     }

@@ -1,8 +1,8 @@
 {
   "schema_version": "0.3.0",
-  "generated_at_utc": "2026-12-22T00:37:25Z",
+  "generated_at_utc": "2026-12-22T12:41:01Z",
   "archive_article_cap": 3500,
-  "total_in_archive": 1228,
+  "total_in_archive": 1231,
   "articles_per_month": {
     "2026-05": 100,
     "2026-06": 162,
@@ -11,9 +11,42 @@
     "2026-09": 175,
     "2026-10": 176,
     "2026-11": 180,
-    "2026-12": 140
+    "2026-12": 143
   },
   "recent_for_ui": [
+    {
+      "id": "fd4d9c0127f65515af5c998b",
+      "title": "Ein fest fürs Auto: Weihnachtsmarkt",
+      "url": "https://www.faz.net/aktuell/technik-motor/ein-wunsch-zum-fest-moege-die-autobranche-nicht-ganz-geschreddert-werden-201782301.html",
+      "published_at": "2026-12-22T09:22:06Z",
+      "source_id": "faz-aktuell",
+      "language": "de",
+      "summary": "Ein fest fürs Auto: Weihnachtsmarkt Die Zulassungen von Elektroautos steigen und steigen. Damit lügen wir uns zwar in die Tasche, aber das Gefühl stimmt, und der Fortschritt ist ja wirklich spürbar. Ein Wunsch zum Fest: Möge die Branche nicht ganz geschreddert werden.",
+      "tags": [],
+      "regions": []
+    },
+    {
+      "id": "3b1a2a4daca8334428552d7f",
+      "title": "Umfrage zur Photovoltaik- und Batteriespeicherförderung in Österreich: Für 43 Prozent ist Verlässlichkeit am wichtigsten",
+      "url": "https://www.pv-magazine.de/2026/12/22/umfrage-zur-photovoltaik-und-batteriespeicherfoerderung-in-oesterreich-fuer-43-prozent-ist-verlaesslichkeit-am-wichtigsten/",
+      "published_at": "2026-12-22T08:10:00Z",
+      "source_id": "pv-magazine-de",
+      "language": "de",
+      "summary": "Umfrage zur Photovoltaik- und Batteriespeicherförderung in Österreich: Für 43 Prozent ist Verlässlichkeit am wichtigsten Bei einer von Photovoltaic &#38; Battery Austria in Auftrag gegebenen Erhebung bekannte sich die größte Gruppe der Befragten zu einer niedrigen, dafür aber verlässlichen Förderung. Der Verband fordert vor diesem Hintergrund schnelle Planungssicherheit rund um das Erneuerbaren-Au",
+      "tags": [],
+      "regions": []
+    },
+    {
+      "id": "c3f26b8d2a459997e953bb18",
+      "title": "Mobilität: 255 Millionen Euro für 341 neue Hamburger Busse",
+      "url": "https://www.golem.de/news/mobilitaet-255-millionen-euro-fuer-341-neue-hamburger-busse-2612-216630.html",
+      "published_at": "2026-12-22T06:37:02Z",
+      "source_id": "golem-rss",
+      "language": "de",
+      "summary": "Mobilität: 255 Millionen Euro für 341 neue Hamburger Busse Hamburg plant 255 Millionen Euro für 341 neue Busse ein. Die Flotte soll elektrisch wachsen, mit Dieselbussen als Reserve. ( Elektrobus , Elektromobilität )",
+      "tags": [],
+      "regions": []
+    },
     {
       "id": "29e0e59d825a4df6a936846f",
       "title": "E-Autos: EU und Großbritannien wenden Zölle erneut ab",
@@ -4602,39 +4635,6 @@
       "tags": [
         "umwelt"
       ],
-      "regions": []
-    },
-    {
-      "id": "76394c236f26d91d37221e76",
-      "title": "ID.3, ID.4 und Cupra Born: VW könnte 11.000 E-Autos zurückrufen",
-      "url": "https://www.golem.de/news/id-3-id-4-und-cupra-born-vw-ruft-tausende-e-autos-zurueck-2610-214165.html",
-      "published_at": "2026-10-16T06:00:02Z",
-      "source_id": "golem-rss",
-      "language": "de",
-      "summary": "ID.3, ID.4 und Cupra Born: VW könnte 11.000 E-Autos zurückrufen Rund 11.000 VW-Elektroautos in Deutschland könnten von einem Rückruf betroffen sein. Bis zur endgültigen Lösung gilt: Ladelimit auf 80 Prozent. ( VW , Akku )",
-      "tags": [],
-      "regions": []
-    },
-    {
-      "id": "ad2580430325015efea49ad3",
-      "title": "Grenzwerte: E-Auto-Boom macht CO2-Ziele erreichbar",
-      "url": "https://www.golem.de/news/grenzwerte-e-auto-boom-macht-co2-ziele-erreichbar-2610-214166.html",
-      "published_at": "2026-10-16T05:15:01Z",
-      "source_id": "golem-rss",
-      "language": "de",
-      "summary": "Grenzwerte: E-Auto-Boom macht CO2-Ziele erreichbar Eine neue Analyse zeigt: Wenn der Elektroauto-Boom anhält, schaffen die Autobauer die strengen CO2-Ziele der EU auch ohne Nachbesserung. ( Elektroauto , Auto )",
-      "tags": [],
-      "regions": []
-    },
-    {
-      "id": "57cc10461a64039cf394232c",
-      "title": "Neuzulassungen 2026: In manchen Regionen boomen Elektroautos ganz besonders",
-      "url": "https://www.faz.net/aktuell/wirtschaft/auto-verkehr/elektroautos-wo-die-meisten-neuzulassungen-mit-strom-fahren-accg-201458988.html",
-      "published_at": "2026-10-16T04:58:15Z",
-      "source_id": "faz-aktuell",
-      "language": "de",
-      "summary": "Neuzulassungen 2026: In manchen Regionen boomen Elektroautos ganz besonders E-Autos sind in Großstädten beliebt? Offizielle Zahlen zeigen ein anderes Bild. In zwei ländlich geprägten Bundesländern fahren mehr als 30 Prozent der Neuzulassungen mit Strom – in einem Stadtstaat besonders wenige.",
-      "tags": [],
       "regions": []
     }
   ]
