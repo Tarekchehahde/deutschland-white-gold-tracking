@@ -2,6 +2,87 @@
   "schema_version": "0.3.0",
   "articles": [
     {
+      "id": "29e0e59d825a4df6a936846f",
+      "title": "E-Autos: EU und Großbritannien wenden Zölle erneut ab",
+      "url": "https://www.spiegel.de/wirtschaft/e-autos-eu-und-grossbritannien-wenden-zoelle-erneut-ab-a-36ec7aab-6ccf-457f-a424-091192e67312",
+      "published_at": "2026-12-21T19:57:00Z",
+      "source_id": "spiegel-schlagzeilen",
+      "language": "de",
+      "summary": "E-Autos: EU und Großbritannien wenden Zölle erneut ab Mit neuen Ursprungsregeln wollten die EU und Großbritannien dafür sorgen, dass mehr heimische Batterien in E-Autos verbaut werden. Doch weil die Produktion schleppend läuft, werden die Vorgaben gelockert.",
+      "tags": [],
+      "regions": []
+    },
+    {
+      "id": "51c117a8f7d5e4244bd1756a",
+      "title": "EU und Großbritannien wenden Zölle auf E-Autos vorerst ab",
+      "url": "https://www.heise.de/news/EU-und-Grossbritannien-wenden-Zoelle-auf-E-Autos-vorerst-ab-11568714.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "published_at": "2026-12-21T18:07:00Z",
+      "source_id": "heise-news",
+      "language": "de",
+      "summary": "EU und Großbritannien wenden Zölle auf E-Autos vorerst ab Großbritannien ist für europäische Elektroautos der größte Exportmarkt. Ab Januar drohten zehn Prozent Zoll. Kurz vor Jahresende kommt eine Erleichterung.",
+      "tags": [],
+      "regions": []
+    },
+    {
+      "id": "90fc987489e10ba8fdacc1d9",
+      "title": "Energie: Tschechische EPH-Gruppe übernimmt Neptune Energy",
+      "url": "https://www.volksfreund.de/region/rheinland-pfalz/tschechische-eph-gruppe-uebernimmt-neptune-energy_aid-160433951",
+      "published_at": "2026-12-21T17:57:01Z",
+      "source_id": "volksfreund",
+      "language": "de",
+      "summary": "Energie: Tschechische EPH-Gruppe übernimmt Neptune Energy Braunkohle im Osten, Öl und Gas im Westen: EPH baut seine Energieaktivitäten in Deutschland aus. Welche Rolle spielt Neptune Energy in den Plänen des tschechischen Konzerns?",
+      "tags": [],
+      "regions": []
+    },
+    {
+      "id": "1a4f9920910c8a7034055a2c",
+      "title": "Brexit-Folge: EU und Großbritannien wenden Zölle auf E-Autos vorerst ab",
+      "url": "https://rp-online.de/politik/eu/eu-und-grossbritannien-wenden-zoelle-auf-e-autos-vorerst-ab_aid-160430033",
+      "published_at": "2026-12-21T17:19:00Z",
+      "source_id": "rp-online-wirtschaft",
+      "language": "de",
+      "summary": "Brexit-Folge: EU und Großbritannien wenden Zölle auf E-Autos vorerst ab Großbritannien ist für europäische Elektroautos der größte Exportmarkt. Doch ab Januar drohen zehn Prozent Zoll. Kurz vor knapp wird eine Erleichterung für Hersteller beschlossen.",
+      "tags": [],
+      "regions": []
+    },
+    {
+      "id": "b2d55f400c82cd9005a92f35",
+      "title": "Was 15 Monate Großspeicher-Betriebsdaten zeigen",
+      "url": "https://www.pv-magazine.de/2026/12/21/was-15-monate-grossspeicher-betriebsdaten-zeigen/",
+      "published_at": "2026-12-21T15:39:28Z",
+      "source_id": "pv-magazine-de",
+      "language": "de",
+      "summary": "Was 15 Monate Großspeicher-Betriebsdaten zeigen Imbalance, also ein Ungleichgewicht im Ladezustand von Batteriespeichern, ist eine bekannte Performance-Einschränkung. Ein Autorenteam von Tauber Energy und Twaice zeigt anhand von realen Betriebsdaten über 15 Monate, wie ein solches entsteht und wie lange es dauert, bis Gegenmaßnahmen in den Daten sichtbar werden. Sie erläutern, was das für die Betr",
+      "tags": [],
+      "regions": []
+    },
+    {
+      "id": "18c908bfdb291943dbd257c6",
+      "title": "Heide: Lyten übernimmt Northvolt-Baustelle für 60 Millionen Euro",
+      "url": "https://www.rnd.de/wirtschaft/heide-lyten-uebernimmt-northvolt-baustelle-fuer-60-millionen-euro-Z64DTUVCWRAGPETWYMT4B4W3ZY.html",
+      "published_at": "2026-12-21T14:31:06Z",
+      "source_id": "rnd-wirtschaft",
+      "language": "de",
+      "summary": "Heide: Lyten übernimmt Northvolt-Baustelle für 60 Millionen Euro Endlich Vollzug: Das US-Start-up Lyten übernimmt die Northvolt-Baustelle bei Heide für gut 60 Millionen Euro. Statt der geplanten Batteriefabrik mit 3000 Arbeitsplätzen soll zunächst ein Rechenzentrum entstehen. Was das Unternehmen mit dem 100 Hektar großen Areal vorhat – und wie viele Jobs tatsächlich entstehen.",
+      "tags": [
+        "industrie"
+      ],
+      "regions": []
+    },
+    {
+      "id": "d815a97efad4fcc2f241019e",
+      "title": "Telekom plant riesiges KI-Rechenzentrum",
+      "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktbericht-telekom-rechenzentren-100.html",
+      "published_at": "2026-12-21T13:45:06Z",
+      "source_id": "tagesschau-wirtschaft",
+      "language": "de",
+      "summary": "Telekom plant riesiges KI-Rechenzentrum Auch in Europa denken Unternehmen und Politik mit Blick auf Künstliche Intelligenz mittlerweile in größeren Dimensionen. Die Deutsche Telekom will nun in Bayern ihre erste \"KI-Gigafactory\" errichten.",
+      "tags": [
+        "industrie"
+      ],
+      "regions": []
+    },
+    {
       "id": "b3fc8afb3f0d37c08f2401bd",
       "title": "Hightech-Rechenzentrum: Telekom plant milliardenschwere „KI-Gigafactory“ in Bayern",
       "url": "https://www.volksfreund.de/nachrichten/wirtschaft/telekom-plant-milliardenschwere-ki-gigafactory-in-bayern_aid-160412183",
