@@ -1,8 +1,8 @@
 {
   "schema_version": "0.3.0",
-  "generated_at_utc": "2026-12-23T12:17:49Z",
+  "generated_at_utc": "2026-12-23T22:58:10Z",
   "archive_article_cap": 3500,
-  "total_in_archive": 1240,
+  "total_in_archive": 1244,
   "articles_per_month": {
     "2026-05": 100,
     "2026-06": 162,
@@ -11,9 +11,66 @@
     "2026-09": 175,
     "2026-10": 176,
     "2026-11": 180,
-    "2026-12": 152
+    "2026-12": 156
   },
   "recent_for_ui": [
+    {
+      "id": "9f45b53d41bbb344d45cbb5a",
+      "title": "Co-Location: Wer bis Ende 2026 handeln muss",
+      "url": "https://www.pv-magazine.de/2026/12/23/co-location-wer-bis-ende-2026-handeln-muss/",
+      "published_at": "2026-12-23T16:25:00Z",
+      "source_id": "pv-magazine-de",
+      "language": "de",
+      "summary": "Co-Location: Wer bis Ende 2026 handeln muss Der Vertrauensschutz bei der geplanten AgNes-Reform bei einer rechtzeitigen finalen Investitionsentscheidung ist nicht nur für Stand-alone-Großspeicher relevant, sondern auch für Photovoltaikanlagen mit und ohne Batteriespeicher. Rechtsanwältin Margarete von Oppen, Partnerin bei Orka, beantwortet Fragen von Teilnehmern des pv magazine Webinar+ vom 28. Se",
+      "tags": [],
+      "regions": []
+    },
+    {
+      "id": "f0c8f22a16ace63441246246",
+      "title": "Jahresrückblick 2026: Einigung im EU-Trilog zu Kundenanlage, schnelleren Genehmigungen und Netzanschlussverfahren",
+      "url": "https://www.pv-magazine.de/2026/12/23/jahresrueckblick-2026-einigung-im-eu-trilog-zu-kundenanlage-schnelleren-genehmigungen-und-netzanschlussverfahren/",
+      "published_at": "2026-12-23T15:21:00Z",
+      "source_id": "pv-magazine-de",
+      "language": "de",
+      "summary": "Jahresrückblick 2026: Einigung im EU-Trilog zu Kundenanlage, schnelleren Genehmigungen und Netzanschlussverfahren Parlament, Rat und Kommission formulieren Vorgaben für schnellere und einfachere Genehmigungs- und Netzanschlussverfahren für Erneuerbare-Energien-Anlagen, Batteriespeicher und Elektroauto-Ladeinfrastruktur. Und fast nebenbei zeigen sie einen Weg zur langfristigen Rechtssicherheit für ",
+      "tags": [
+        "politik"
+      ],
+      "regions": []
+    },
+    {
+      "id": "9496bcd9a0e542a46bfa17bf",
+      "title": "Batteriespeicher: Europa verdoppelt Speicherkapazität im Stromnetz",
+      "url": "https://www.golem.de/news/batteriespeicher-europa-verdoppelt-speicherkapazitaet-im-stromnetz-2612-216699.html",
+      "published_at": "2026-12-23T14:44:01Z",
+      "source_id": "golem-rss",
+      "language": "de",
+      "summary": "Batteriespeicher: Europa verdoppelt Speicherkapazität im Stromnetz Zahlen aus aller Welt zeigen eine rasante Zunahme von Großspeichern im Stromnetz, darunter mehrere Projekte im Gigawattbereich. Europa ist mittendrin. ( Akku , Solarenergie )",
+      "tags": [],
+      "regions": []
+    },
+    {
+      "id": "0bc2a6465ec72f7e8167ed5b",
+      "title": "Jahresrückblick 2026: Geheimpapier zur Kraftwerksstrategie – RWE drängte auf Hürden für Batteriespeicher und Privilegien für Gas",
+      "url": "https://www.pv-magazine.de/2026/12/23/jahresrueckblick-2026-geheimpapier-zur-kraftwerksstrategie-rwe-draengte-auf-huerden-fuer-batteriespeicher-und-privilegien-fuer-gas/",
+      "published_at": "2026-12-23T13:54:00Z",
+      "source_id": "pv-magazine-de",
+      "language": "de",
+      "summary": "Jahresrückblick 2026: Geheimpapier zur Kraftwerksstrategie – RWE drängte auf Hürden für Batteriespeicher und Privilegien für Gas Ein internes RWE-Papier zur Kraftwerksstrategie, das pv magazine vorliegt, formuliert klare Forderungen für die T-5-Auktionen. Verschärfte Zehn-Stunden-Kriterien, Local-Content-Vorgaben und eine höhere Preisobergrenze würden die Ausschreibungen deutlich zugunsten von Gas",
+      "tags": [],
+      "regions": []
+    },
+    {
+      "id": "616cdbe1103a62244ec9eefd",
+      "title": "Netzentgelte: Bundesnetzagentur beteiligt Stromerzeuger ab 2029 an Netzkosten",
+      "url": "https://www.zeit.de/wirtschaft/2026-12/netzentgelte-stromerzeuger-batteriespeicher-bundesnetzagentur-kosten-gxe",
+      "published_at": "2026-12-23T12:13:34Z",
+      "source_id": "zeit-wirtschaft",
+      "language": "de",
+      "summary": "Netzentgelte: Bundesnetzagentur beteiligt Stromerzeuger ab 2029 an Netzkosten Ab 2029 sollen sich Stromerzeuger und Betreiber von Batteriespeichern an Kosten der Stromnetze beteiligen. Für Haushalte mit ​eigenen Solaranlagen steigt der Grundpreis.",
+      "tags": [],
+      "regions": []
+    },
     {
       "id": "f662c793b5d1d472a7035f2f",
       "title": "Helmholtz-Forscher entwickeln Salzbatterie ohne kritische Rohstoffe",
@@ -22,17 +79,6 @@
       "source_id": "heise-news",
       "language": "de",
       "summary": "Helmholtz-Forscher entwickeln Salzbatterie ohne kritische Rohstoffe Ein deutsch-schweizerisches Team will die bewährten Salzbatterien verbessern, indem es einen kritischen Rohstoff ersetzt.",
-      "tags": [],
-      "regions": []
-    },
-    {
-      "id": "616cdbe1103a62244ec9eefd",
-      "title": "Netzentgelte: Bundesnetzagentur beteiligt Stromerzeuger ab 2029 an Netzkosten",
-      "url": "https://www.zeit.de/wirtschaft/2026-12/netzentgelte-stromerzeuger-batteriespeicher-bundesnetzagentur-kosten-gxe",
-      "published_at": "2026-12-23T11:52:51Z",
-      "source_id": "zeit-wirtschaft",
-      "language": "de",
-      "summary": "Netzentgelte: Bundesnetzagentur beteiligt Stromerzeuger ab 2029 an Netzkosten Ab 2029 sollen sich Stromerzeuger und Betreiber von Batteriespeichern an Kosten der Stromnetze beteiligen. Für Haushalte mit ​eigenen Solaranlagen steigt der Grundpreis.",
       "tags": [],
       "regions": []
     },
@@ -4597,50 +4643,6 @@
       "source_id": "golem-rss",
       "language": "de",
       "summary": "Elektroauto: Mercedes-AMG GT SUV lädt in 12 Minuten nach Der Mercedes-AMG GT SUV debütiert als Elektro-SUV mit bis zu 1.169 PS, 800-Volt-Technik und Schnellladen bis 710 kW. ( Elektroauto , Auto )",
-      "tags": [],
-      "regions": []
-    },
-    {
-      "id": "fe32ab3461aa62ce2d1ed67e",
-      "title": "Autosalon Paris: Europas Autobauer stecken in der China-Falle",
-      "url": "https://www.golem.de/news/autosalon-paris-europas-autobauer-stecken-in-der-china-falle-2610-214195.html",
-      "published_at": "2026-10-17T05:30:02Z",
-      "source_id": "golem-rss",
-      "language": "de",
-      "summary": "Autosalon Paris: Europas Autobauer stecken in der China-Falle Europas Autobauer wollen sich vor chinesischer Konkurrenz schützen. Doch auf dem Pariser Autosalon zeigt sich, wie abhängig sie von China sind. Eine Analyse von Dirk Kunde ( Auto , Elektroauto )",
-      "tags": [],
-      "regions": []
-    },
-    {
-      "id": "cd15ae2a967b91978e1bfdc5",
-      "title": "Tesla Roadster fliegt durch die Luft: Elon Musk hat die Bodenhaftung verloren. Buchstäblich",
-      "url": "https://www.spiegel.de/mobilitaet/auto/tesla-roadster-fliegt-durch-die-luft-elon-musk-hat-die-bodenhaftung-verloren-buchstaeblich-a-ed7a0234-7b5c-4c95-8744-5e4575995ecb",
-      "published_at": "2026-10-16T14:47:00Z",
-      "source_id": "spiegel-schlagzeilen",
-      "language": "de",
-      "summary": "Tesla Roadster fliegt durch die Luft: Elon Musk hat die Bodenhaftung verloren. Buchstäblich Tesla stellt 20 Jahre nach seinem ersten Elektroauto den Nachfolger vor. Der Roadster ist Elon Musks aktuelle Vision eines Zukunftsautos: Es soll von 0 auf 100 in weniger als einer Sekunde beschleunigen – und fliegen können.",
-      "tags": [],
-      "regions": []
-    },
-    {
-      "id": "475dc6db4a833ac96a92e85a",
-      "title": "AfD-Antrag zu Technologieoffenheit im mVerkehrsbereich",
-      "url": "https://www.phoenix.de/php/mediaplayer/vod_embed.php?cmsid=5240419",
-      "published_at": "2026-10-16T13:21:00Z",
-      "source_id": "zdf-nachrichten",
-      "language": "de",
-      "summary": "AfD-Antrag zu Technologieoffenheit im mVerkehrsbereich AfD-Fraktion mit dem Titel „Technologieoffenheit im Verkehrssektor gewährleisten – Privilegierung der Elektromobilität beenden“",
-      "tags": [],
-      "regions": []
-    },
-    {
-      "id": "8c12f973fb07d640d3379f08",
-      "title": "Schluss mit Batteriewechsel: Wie schlagende Herzzellen bald Implantate mit Strom versorgen könnten",
-      "url": "https://t3n.de/news/schluss-mit-batteriewechsel-herzschrittmacher-1767769/",
-      "published_at": "2026-10-16T12:55:00Z",
-      "source_id": "t3n-news",
-      "language": "de",
-      "summary": "Schluss mit Batteriewechsel: Wie schlagende Herzzellen bald Implantate mit Strom versorgen könnten Medizinische Implantate benötigen zuverlässig Strom. Ein neuartiges System nutzt die natürliche Bewegung von Muskelzellen, um elektrische Energie zu gewinnen. Der Ansatz könnte riskante Eingriffe für Batteriewechsel künftig dauerhaft überflüssig machen. Bislang sind medizinische Geräte wie Herzschrit",
       "tags": [],
       "regions": []
     }
