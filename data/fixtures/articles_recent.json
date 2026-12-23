@@ -2,17 +2,36 @@
   "schema_version": "0.2.0",
   "articles": [
     {
-      "id": "56dedada531396ae57b70362",
-      "title": "Insheim: Elf Erdbeben in einer Nacht im Bereich der Geothermiebohrung am Schleidberg",
-      "url": "https://www.pfalz-express.de/insheim-elf-erdbeben-in-einer-nacht-im-bereich-der-geothermiebohrung-am-schleidberg/",
-      "published_at": "2026-12-22T16:23:30Z",
-      "source_id": "pfalz-express",
+      "id": "f662c793b5d1d472a7035f2f",
+      "title": "Helmholtz-Forscher entwickeln Salzbatterie ohne kritische Rohstoffe",
+      "url": "https://www.heise.de/news/Forschungsteam-entwickelt-Salzbatterie-ohne-Nickel-11570735.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "published_at": "2026-12-23T11:53:00Z",
+      "source_id": "heise-news",
       "language": "de",
-      "summary": "Insheim: Elf Erdbeben in einer Nacht im Bereich der Geothermiebohrung am Schleidberg Insheim – In der Nacht von Sonntag auf Montag (21. Dezember 2026) hat in Insheim wieder die Erde gebebt. Anwohner spürten die Erschütterungen. Der Erdbebendienst Südwest registrierte innerhalb von knapp sieben Stunden insgesamt elf Erdbeben bei Insheim. Die Beben standen nach Angaben des Geothermie- und Lithiumunt",
-      "tags": [
-        "exploration",
-        "industrie"
-      ],
+      "summary": "Helmholtz-Forscher entwickeln Salzbatterie ohne kritische Rohstoffe Ein deutsch-schweizerisches Team will die bewährten Salzbatterien verbessern, indem es einen kritischen Rohstoff ersetzt.",
+      "tags": [],
+      "regions": []
+    },
+    {
+      "id": "616cdbe1103a62244ec9eefd",
+      "title": "Netzentgelte: Bundesnetzagentur beteiligt Stromerzeuger ab 2029 an Netzkosten",
+      "url": "https://www.zeit.de/wirtschaft/2026-12/netzentgelte-stromerzeuger-batteriespeicher-bundesnetzagentur-kosten-gxe",
+      "published_at": "2026-12-23T11:52:51Z",
+      "source_id": "zeit-wirtschaft",
+      "language": "de",
+      "summary": "Netzentgelte: Bundesnetzagentur beteiligt Stromerzeuger ab 2029 an Netzkosten Ab 2029 sollen sich Stromerzeuger und Betreiber von Batteriespeichern an Kosten der Stromnetze beteiligen. Für Haushalte mit ​eigenen Solaranlagen steigt der Grundpreis.",
+      "tags": [],
+      "regions": []
+    },
+    {
+      "id": "d9114b15ca44d9ae59730382",
+      "title": "Autonomes Fahren: Hamburg erlaubt 100 Robotaxis",
+      "url": "https://www.golem.de/news/autonomes-fahren-hamburg-erlaubt-100-robotaxis-2612-216682.html",
+      "published_at": "2026-12-23T07:39:02Z",
+      "source_id": "golem-rss",
+      "language": "de",
+      "summary": "Autonomes Fahren: Hamburg erlaubt 100 Robotaxis Neun Firmen sprechen mit der Stadt über autonome Taxis. Wer mehr als 100 Autos will, muss den Nutzen belegen. ( Elektroauto , Tesla )",
+      "tags": [],
       "regions": []
     },
     {
@@ -24,20 +43,6 @@
       "language": "de",
       "summary": "FSD Supervised: Tesla führt Assisted Driving in Deutschland ein Das jüngst umbenannte FSD Supervised kommt nach Deutschland: Tesla Assisted Driving ist die Zulassung erteilt worden. ( Tesla , Elektroauto )",
       "tags": [],
-      "regions": []
-    },
-    {
-      "id": "9e82121ef87102e5278705ac",
-      "title": "Leichte Erdbeben in der Südpfalz: Warum in Insheim der Boden bebte",
-      "url": "https://www.swr.de/swraktuell/rheinland-pfalz/ludwigshafen/leichtes-erdbeben-in-insheim-100.html",
-      "published_at": "2026-12-22T14:39:09Z",
-      "source_id": "swr-aktuell-rss",
-      "language": "de",
-      "summary": "Leichte Erdbeben in der Südpfalz: Warum in Insheim der Boden bebte Am Wochenende hat es in Insheim mehrere schwache Erdstöße gegeben. Wie das Geothermieunternehmen Vulcan Energy mitteilte, hing das mit einem Test an einer Bohrung zusammen.",
-      "tags": [
-        "exploration",
-        "industrie"
-      ],
       "regions": []
     },
     {
@@ -76,96 +81,6 @@
         "exploration",
         "industrie"
       ],
-      "regions": []
-    },
-    {
-      "id": "fd4d9c0127f65515af5c998b",
-      "title": "Ein fest fürs Auto: Weihnachtsmarkt",
-      "url": "https://www.faz.net/aktuell/technik-motor/ein-wunsch-zum-fest-moege-die-autobranche-nicht-ganz-geschreddert-werden-201782301.html",
-      "published_at": "2026-12-22T09:22:06Z",
-      "source_id": "faz-aktuell",
-      "language": "de",
-      "summary": "Ein fest fürs Auto: Weihnachtsmarkt Die Zulassungen von Elektroautos steigen und steigen. Damit lügen wir uns zwar in die Tasche, aber das Gefühl stimmt, und der Fortschritt ist ja wirklich spürbar. Ein Wunsch zum Fest: Möge die Branche nicht ganz geschreddert werden.",
-      "tags": [],
-      "regions": []
-    },
-    {
-      "id": "3b1a2a4daca8334428552d7f",
-      "title": "Umfrage zur Photovoltaik- und Batteriespeicherförderung in Österreich: Für 43 Prozent ist Verlässlichkeit am wichtigsten",
-      "url": "https://www.pv-magazine.de/2026/12/22/umfrage-zur-photovoltaik-und-batteriespeicherfoerderung-in-oesterreich-fuer-43-prozent-ist-verlaesslichkeit-am-wichtigsten/",
-      "published_at": "2026-12-22T08:10:00Z",
-      "source_id": "pv-magazine-de",
-      "language": "de",
-      "summary": "Umfrage zur Photovoltaik- und Batteriespeicherförderung in Österreich: Für 43 Prozent ist Verlässlichkeit am wichtigsten Bei einer von Photovoltaic &#38; Battery Austria in Auftrag gegebenen Erhebung bekannte sich die größte Gruppe der Befragten zu einer niedrigen, dafür aber verlässlichen Förderung. Der Verband fordert vor diesem Hintergrund schnelle Planungssicherheit rund um das Erneuerbaren-Au",
-      "tags": [],
-      "regions": []
-    },
-    {
-      "id": "51c117a8f7d5e4244bd1756a",
-      "title": "EU und Großbritannien wenden Zölle auf E-Autos vorerst ab",
-      "url": "https://www.heise.de/news/EU-und-Grossbritannien-wenden-Zoelle-auf-E-Autos-vorerst-ab-11568714.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "published_at": "2026-12-21T18:07:00Z",
-      "source_id": "heise-news",
-      "language": "de",
-      "summary": "EU und Großbritannien wenden Zölle auf E-Autos vorerst ab Großbritannien ist für europäische Elektroautos der größte Exportmarkt. Ab Januar drohten zehn Prozent Zoll. Kurz vor Jahresende kommt eine Erleichterung.",
-      "tags": [],
-      "regions": []
-    },
-    {
-      "id": "1a4f9920910c8a7034055a2c",
-      "title": "Brexit-Folge: EU und Großbritannien wenden Zölle auf E-Autos vorerst ab",
-      "url": "https://rp-online.de/politik/eu/eu-und-grossbritannien-wenden-zoelle-auf-e-autos-vorerst-ab_aid-160430033",
-      "published_at": "2026-12-21T17:19:00Z",
-      "source_id": "rp-online-wirtschaft",
-      "language": "de",
-      "summary": "Brexit-Folge: EU und Großbritannien wenden Zölle auf E-Autos vorerst ab Großbritannien ist für europäische Elektroautos der größte Exportmarkt. Doch ab Januar drohen zehn Prozent Zoll. Kurz vor knapp wird eine Erleichterung für Hersteller beschlossen.",
-      "tags": [],
-      "regions": []
-    },
-    {
-      "id": "b2d55f400c82cd9005a92f35",
-      "title": "Was 15 Monate Großspeicher-Betriebsdaten zeigen",
-      "url": "https://www.pv-magazine.de/2026/12/21/was-15-monate-grossspeicher-betriebsdaten-zeigen/",
-      "published_at": "2026-12-21T15:39:28Z",
-      "source_id": "pv-magazine-de",
-      "language": "de",
-      "summary": "Was 15 Monate Großspeicher-Betriebsdaten zeigen Imbalance, also ein Ungleichgewicht im Ladezustand von Batteriespeichern, ist eine bekannte Performance-Einschränkung. Ein Autorenteam von Tauber Energy und Twaice zeigt anhand von realen Betriebsdaten über 15 Monate, wie ein solches entsteht und wie lange es dauert, bis Gegenmaßnahmen in den Daten sichtbar werden. Sie erläutern, was das für die Betr",
-      "tags": [],
-      "regions": []
-    },
-    {
-      "id": "18c908bfdb291943dbd257c6",
-      "title": "Heide: Lyten übernimmt Northvolt-Baustelle für 60 Millionen Euro",
-      "url": "https://www.rnd.de/wirtschaft/heide-lyten-uebernimmt-northvolt-baustelle-fuer-60-millionen-euro-Z64DTUVCWRAGPETWYMT4B4W3ZY.html",
-      "published_at": "2026-12-21T14:31:06Z",
-      "source_id": "rnd-wirtschaft",
-      "language": "de",
-      "summary": "Heide: Lyten übernimmt Northvolt-Baustelle für 60 Millionen Euro Endlich Vollzug: Das US-Start-up Lyten übernimmt die Northvolt-Baustelle bei Heide für gut 60 Millionen Euro. Statt der geplanten Batteriefabrik mit 3000 Arbeitsplätzen soll zunächst ein Rechenzentrum entstehen. Was das Unternehmen mit dem 100 Hektar großen Areal vorhat – und wie viele Jobs tatsächlich entstehen.",
-      "tags": [
-        "industrie"
-      ],
-      "regions": []
-    },
-    {
-      "id": "878e9cf6a882b6e84e59ffbe",
-      "title": "Made-in-Europe-Quoten für E-Autos weiter umstritten",
-      "url": "https://www.heise.de/news/Verbrenner-Aus-und-Made-in-Europe-bleiben-2027-auf-der-Agenda-11568020.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "published_at": "2026-12-21T11:33:00Z",
-      "source_id": "heise-news",
-      "language": "de",
-      "summary": "Made-in-Europe-Quoten für E-Autos weiter umstritten Die EU-Staaten verhandeln über die Zukunft des Verbrenners und Fördergelder für Elektroautos. Kurz vor Weihnachten bleibt eine Einigung weiter aus.",
-      "tags": [],
-      "regions": []
-    },
-    {
-      "id": "5adac194799d84b78014b992",
-      "title": "Telekom will erste KI-Gigafactory in Bayern bauen",
-      "url": "https://www.heise.de/news/Telekom-will-erste-KI-Gigafactory-in-Bayern-bauen-11567894.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "published_at": "2026-12-21T10:23:00Z",
-      "source_id": "heise-news",
-      "language": "de",
-      "summary": "Telekom will erste KI-Gigafactory in Bayern bauen Andeutungen gab es lange, nun steht fest: Die erste KI-Gigafactory der Telekom wird im bayerischen Schweinfurt gebaut.",
-      "tags": [],
       "regions": []
     }
   ]
