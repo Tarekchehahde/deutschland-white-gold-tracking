@@ -2,6 +2,39 @@
   "schema_version": "0.3.0",
   "articles": [
     {
+      "id": "f662c793b5d1d472a7035f2f",
+      "title": "Helmholtz-Forscher entwickeln Salzbatterie ohne kritische Rohstoffe",
+      "url": "https://www.heise.de/news/Forschungsteam-entwickelt-Salzbatterie-ohne-Nickel-11570735.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "published_at": "2026-12-23T11:53:00Z",
+      "source_id": "heise-news",
+      "language": "de",
+      "summary": "Helmholtz-Forscher entwickeln Salzbatterie ohne kritische Rohstoffe Ein deutsch-schweizerisches Team will die bewährten Salzbatterien verbessern, indem es einen kritischen Rohstoff ersetzt.",
+      "tags": [],
+      "regions": []
+    },
+    {
+      "id": "616cdbe1103a62244ec9eefd",
+      "title": "Netzentgelte: Bundesnetzagentur beteiligt Stromerzeuger ab 2029 an Netzkosten",
+      "url": "https://www.zeit.de/wirtschaft/2026-12/netzentgelte-stromerzeuger-batteriespeicher-bundesnetzagentur-kosten-gxe",
+      "published_at": "2026-12-23T11:52:51Z",
+      "source_id": "zeit-wirtschaft",
+      "language": "de",
+      "summary": "Netzentgelte: Bundesnetzagentur beteiligt Stromerzeuger ab 2029 an Netzkosten Ab 2029 sollen sich Stromerzeuger und Betreiber von Batteriespeichern an Kosten der Stromnetze beteiligen. Für Haushalte mit ​eigenen Solaranlagen steigt der Grundpreis.",
+      "tags": [],
+      "regions": []
+    },
+    {
+      "id": "d9114b15ca44d9ae59730382",
+      "title": "Autonomes Fahren: Hamburg erlaubt 100 Robotaxis",
+      "url": "https://www.golem.de/news/autonomes-fahren-hamburg-erlaubt-100-robotaxis-2612-216682.html",
+      "published_at": "2026-12-23T07:39:02Z",
+      "source_id": "golem-rss",
+      "language": "de",
+      "summary": "Autonomes Fahren: Hamburg erlaubt 100 Robotaxis Neun Firmen sprechen mit der Stadt über autonome Taxis. Wer mehr als 100 Autos will, muss den Nutzen belegen. ( Elektroauto , Tesla )",
+      "tags": [],
+      "regions": []
+    },
+    {
       "id": "56dedada531396ae57b70362",
       "title": "Insheim: Elf Erdbeben in einer Nacht im Bereich der Geothermiebohrung am Schleidberg",
       "url": "https://www.pfalz-express.de/insheim-elf-erdbeben-in-einer-nacht-im-bereich-der-geothermiebohrung-am-schleidberg/",

@@ -1,8 +1,8 @@
 {
   "schema_version": "0.3.0",
-  "generated_at_utc": "2026-12-22T23:08:30Z",
+  "generated_at_utc": "2026-12-23T12:17:49Z",
   "archive_article_cap": 3500,
-  "total_in_archive": 1237,
+  "total_in_archive": 1240,
   "articles_per_month": {
     "2026-05": 100,
     "2026-06": 162,
@@ -11,9 +11,42 @@
     "2026-09": 175,
     "2026-10": 176,
     "2026-11": 180,
-    "2026-12": 149
+    "2026-12": 152
   },
   "recent_for_ui": [
+    {
+      "id": "f662c793b5d1d472a7035f2f",
+      "title": "Helmholtz-Forscher entwickeln Salzbatterie ohne kritische Rohstoffe",
+      "url": "https://www.heise.de/news/Forschungsteam-entwickelt-Salzbatterie-ohne-Nickel-11570735.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "published_at": "2026-12-23T11:53:00Z",
+      "source_id": "heise-news",
+      "language": "de",
+      "summary": "Helmholtz-Forscher entwickeln Salzbatterie ohne kritische Rohstoffe Ein deutsch-schweizerisches Team will die bewährten Salzbatterien verbessern, indem es einen kritischen Rohstoff ersetzt.",
+      "tags": [],
+      "regions": []
+    },
+    {
+      "id": "616cdbe1103a62244ec9eefd",
+      "title": "Netzentgelte: Bundesnetzagentur beteiligt Stromerzeuger ab 2029 an Netzkosten",
+      "url": "https://www.zeit.de/wirtschaft/2026-12/netzentgelte-stromerzeuger-batteriespeicher-bundesnetzagentur-kosten-gxe",
+      "published_at": "2026-12-23T11:52:51Z",
+      "source_id": "zeit-wirtschaft",
+      "language": "de",
+      "summary": "Netzentgelte: Bundesnetzagentur beteiligt Stromerzeuger ab 2029 an Netzkosten Ab 2029 sollen sich Stromerzeuger und Betreiber von Batteriespeichern an Kosten der Stromnetze beteiligen. Für Haushalte mit ​eigenen Solaranlagen steigt der Grundpreis.",
+      "tags": [],
+      "regions": []
+    },
+    {
+      "id": "d9114b15ca44d9ae59730382",
+      "title": "Autonomes Fahren: Hamburg erlaubt 100 Robotaxis",
+      "url": "https://www.golem.de/news/autonomes-fahren-hamburg-erlaubt-100-robotaxis-2612-216682.html",
+      "published_at": "2026-12-23T07:39:02Z",
+      "source_id": "golem-rss",
+      "language": "de",
+      "summary": "Autonomes Fahren: Hamburg erlaubt 100 Robotaxis Neun Firmen sprechen mit der Stadt über autonome Taxis. Wer mehr als 100 Autos will, muss den Nutzen belegen. ( Elektroauto , Tesla )",
+      "tags": [],
+      "regions": []
+    },
     {
       "id": "56dedada531396ae57b70362",
       "title": "Insheim: Elf Erdbeben in einer Nacht im Bereich der Geothermiebohrung am Schleidberg",
@@ -4608,39 +4641,6 @@
       "source_id": "t3n-news",
       "language": "de",
       "summary": "Schluss mit Batteriewechsel: Wie schlagende Herzzellen bald Implantate mit Strom versorgen könnten Medizinische Implantate benötigen zuverlässig Strom. Ein neuartiges System nutzt die natürliche Bewegung von Muskelzellen, um elektrische Energie zu gewinnen. Der Ansatz könnte riskante Eingriffe für Batteriewechsel künftig dauerhaft überflüssig machen. Bislang sind medizinische Geräte wie Herzschrit",
-      "tags": [],
-      "regions": []
-    },
-    {
-      "id": "82c386301d39aefdaf7f339d",
-      "title": "Schon wieder ein Rückruf bei Volkswagen – dieses Mal sind es die Batteriezellen",
-      "url": "https://www.rnd.de/wirtschaft/schon-wieder-ein-rueckruf-bei-volkswagen-dieses-mal-sind-es-die-batteriezellen-XFKR3GZHSBG4HLW6MAD4MZGZFI.html",
-      "published_at": "2026-10-16T12:49:05Z",
-      "source_id": "rnd-wirtschaft",
-      "language": "de",
-      "summary": "Schon wieder ein Rückruf bei Volkswagen – dieses Mal sind es die Batteriezellen Volkswagen ruft weltweit mehrere Tausend Elektroautos der ID-Familie zurück. Grund sind fehlerhafte Batteriezellen eines Zulieferers. Im Extremfall können die Fahrzeuge in Brand geraten.",
-      "tags": [],
-      "regions": []
-    },
-    {
-      "id": "bcd7f39f3b793a304c5652bb",
-      "title": "Tesla Roadster: Raketenshow statt preiswertem Auto für alle",
-      "url": "https://www.golem.de/news/tesla-roadster-raketenshow-statt-preiswertem-auto-fuer-alle-2610-214187.html",
-      "published_at": "2026-10-16T11:53:02Z",
-      "source_id": "golem-rss",
-      "language": "de",
-      "summary": "Tesla Roadster: Raketenshow statt preiswertem Auto für alle Teslas neuer Roadster ist zweifellos eine technische Meisterleistung, die Präsentation war spektakulär. Aber hilft Tesla das langfristig? Eine Analyse von Tobias Költzsch ( Tesla , Elektroauto )",
-      "tags": [],
-      "regions": []
-    },
-    {
-      "id": "e58137e55afb0a8d5bb3797d",
-      "title": "Sonntag Energy baut nachgeführte Agri-Photovoltaik-Anlage über Erdbeeren",
-      "url": "https://www.pv-magazine.de/2026/10/16/sonntag-energy-baut-nachgefuehrte-agri-photovoltaik-anlage-ueber-erdbeeren/",
-      "published_at": "2026-10-16T11:34:00Z",
-      "source_id": "pv-magazine-de",
-      "language": "de",
-      "summary": "Sonntag Energy baut nachgeführte Agri-Photovoltaik-Anlage über Erdbeeren Am Bodensee entsteht eine Agri-Photovoltaik-Anlage mit einem Megawatt Leistung und einem Batteriespeicher mit fünf Megawattstunden Kapazität. Die nachgeführten Solarmodule sollen zugleich die Erdbeerkulturen vor starker Sonneneinstrahlung und Witterungseinflüssen schützen.",
       "tags": [],
       "regions": []
     }
