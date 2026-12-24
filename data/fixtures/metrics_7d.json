@@ -2,7 +2,7 @@
   "schema_version": "0.2.0",
   "articles_per_day": {
     "2026-12-22": 2,
-    "2026-12-23": 7,
+    "2026-12-23": 5,
     "2026-12-24": 2
   },
   "tag_counts": {
@@ -11,7 +11,7 @@
     "politik": 2
   },
   "by_source_category": {
-    "national": 9,
+    "national": 7,
     "regional": 2
   }
 }
