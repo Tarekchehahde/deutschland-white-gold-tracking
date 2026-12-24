@@ -2,6 +2,31 @@
   "schema_version": "0.2.0",
   "articles": [
     {
+      "id": "32f400230c3e6059dca18990",
+      "title": "Elektroauto: Unsere Lieblingsautos 2026",
+      "url": "https://www.golem.de/news/elektroauto-unsere-lieblingsautos-2026-2612-216545.html",
+      "published_at": "2026-12-24T07:30:02Z",
+      "source_id": "golem-rss",
+      "language": "de",
+      "summary": "Elektroauto: Unsere Lieblingsautos 2026 Im Jahr 2026 haben wir bei Golem von Alfa Romeo bis Xpeng mehr als 30 Elektroautos getestet - das sind die Favoriten unserer drei Autoren. Von Tobias Költzsch, Friedhelm Greis und Dirk Kunde ( Elektroauto , PS Vita )",
+      "tags": [],
+      "regions": []
+    },
+    {
+      "id": "582c6702284b611593ac8816",
+      "title": "Jahresrückblick 2026: EU nimmt Photovoltaik-Wechselrichter ins Visier – Risikoreiche Abhängigkeiten sollen verringert werden",
+      "url": "https://www.pv-magazine.de/2026/12/24/jahresrueckblick-2026-eu-nimmt-photovoltaik-wechselrichter-ins-visier-risikoreiche-abhaengigkeiten-sollen-verringert-werden/",
+      "published_at": "2026-12-24T07:21:00Z",
+      "source_id": "pv-magazine-de",
+      "language": "de",
+      "summary": "Jahresrückblick 2026: EU nimmt Photovoltaik-Wechselrichter ins Visier – Risikoreiche Abhängigkeiten sollen verringert werden Die Europäische Kommission hat Wechselrichter als eine von zwei Lieferketten benannt, in denen im Rahmen ihres neuen „DiversifyEU“-Pakets schneller gehandelt werden muss. Sie verwies dabei auf die hohe Abhängigkeit von 80 Prozent bei Wechselrichtern für Photovoltaik-Anlagen ",
+      "tags": [
+        "industrie",
+        "politik"
+      ],
+      "regions": []
+    },
+    {
       "id": "9f45b53d41bbb344d45cbb5a",
       "title": "Co-Location: Wer bis Ende 2026 handeln muss",
       "url": "https://www.pv-magazine.de/2026/12/23/co-location-wer-bis-ende-2026-handeln-muss/",
@@ -81,17 +106,6 @@
       "regions": []
     },
     {
-      "id": "0e40b2c29edfd6c6258d2f14",
-      "title": "FSD Supervised: Tesla führt Assisted Driving in Deutschland ein",
-      "url": "https://www.golem.de/news/fsd-supervised-tesla-fuehrt-assisted-driving-in-deutschland-ein-2612-216673.html",
-      "published_at": "2026-12-22T16:15:02Z",
-      "source_id": "golem-rss",
-      "language": "de",
-      "summary": "FSD Supervised: Tesla führt Assisted Driving in Deutschland ein Das jüngst umbenannte FSD Supervised kommt nach Deutschland: Tesla Assisted Driving ist die Zulassung erteilt worden. ( Tesla , Elektroauto )",
-      "tags": [],
-      "regions": []
-    },
-    {
       "id": "758704b70d93aaa4ab7a8ea1",
       "title": "EPH übernimmt Neptune Energy: Folgen für die Altmark",
       "url": "https://www.tagesschau.de/inland/regional/sachsenanhalt/tschechischer-energiekonzern-uebernahme,eph-neptune-energy-100.html",
@@ -103,17 +117,6 @@
       "regions": [
         "DE-ST"
       ]
-    },
-    {
-      "id": "1033857ceec7fb05f3759d49",
-      "title": "Der Rahmen steht – jetzt folgt die Umsetzung",
-      "url": "https://www.pv-magazine.de/2026/12/22/der-rahmen-steht-jetzt-folgt-die-umsetzung/",
-      "published_at": "2026-12-22T14:00:00Z",
-      "source_id": "pv-magazine-de",
-      "language": "de",
-      "summary": "Der Rahmen steht – jetzt folgt die Umsetzung 23 Gigawattstunden an Heimspeichern und 3,3 Millionen Elektroautos können künftig am Strommarkt teilnehmen. Die Regeln sind seit dem 7. Oktober in Kraft, ihre praktische Anwendung wird aber noch Zeit benötigen.",
-      "tags": [],
-      "regions": []
     },
     {
       "id": "5c5e753d9d2b4cef1aeb1e4c",

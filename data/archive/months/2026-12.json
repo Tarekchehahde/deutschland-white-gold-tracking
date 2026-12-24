@@ -1,8 +1,33 @@
 {
   "schema_version": "0.3.0",
   "month": "2026-12",
-  "article_count": 156,
+  "article_count": 158,
   "articles": [
+    {
+      "id": "32f400230c3e6059dca18990",
+      "title": "Elektroauto: Unsere Lieblingsautos 2026",
+      "url": "https://www.golem.de/news/elektroauto-unsere-lieblingsautos-2026-2612-216545.html",
+      "published_at": "2026-12-24T07:30:02Z",
+      "source_id": "golem-rss",
+      "language": "de",
+      "summary": "Elektroauto: Unsere Lieblingsautos 2026 Im Jahr 2026 haben wir bei Golem von Alfa Romeo bis Xpeng mehr als 30 Elektroautos getestet - das sind die Favoriten unserer drei Autoren. Von Tobias Költzsch, Friedhelm Greis und Dirk Kunde ( Elektroauto , PS Vita )",
+      "tags": [],
+      "regions": []
+    },
+    {
+      "id": "582c6702284b611593ac8816",
+      "title": "Jahresrückblick 2026: EU nimmt Photovoltaik-Wechselrichter ins Visier – Risikoreiche Abhängigkeiten sollen verringert werden",
+      "url": "https://www.pv-magazine.de/2026/12/24/jahresrueckblick-2026-eu-nimmt-photovoltaik-wechselrichter-ins-visier-risikoreiche-abhaengigkeiten-sollen-verringert-werden/",
+      "published_at": "2026-12-24T07:21:00Z",
+      "source_id": "pv-magazine-de",
+      "language": "de",
+      "summary": "Jahresrückblick 2026: EU nimmt Photovoltaik-Wechselrichter ins Visier – Risikoreiche Abhängigkeiten sollen verringert werden Die Europäische Kommission hat Wechselrichter als eine von zwei Lieferketten benannt, in denen im Rahmen ihres neuen „DiversifyEU“-Pakets schneller gehandelt werden muss. Sie verwies dabei auf die hohe Abhängigkeit von 80 Prozent bei Wechselrichtern für Photovoltaik-Anlagen ",
+      "tags": [
+        "industrie",
+        "politik"
+      ],
+      "regions": []
+    },
     {
       "id": "9f45b53d41bbb344d45cbb5a",
       "title": "Co-Location: Wer bis Ende 2026 handeln muss",
