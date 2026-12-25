@@ -1,8 +1,8 @@
 {
   "schema_version": "0.3.0",
-  "generated_at_utc": "2026-12-25T12:11:58Z",
+  "generated_at_utc": "2026-12-25T22:56:55Z",
   "archive_article_cap": 3500,
-  "total_in_archive": 1247,
+  "total_in_archive": 1248,
   "articles_per_month": {
     "2026-05": 100,
     "2026-06": 162,
@@ -11,9 +11,20 @@
     "2026-09": 175,
     "2026-10": 176,
     "2026-11": 180,
-    "2026-12": 159
+    "2026-12": 160
   },
   "recent_for_ui": [
+    {
+      "id": "b281c0d3fdf65c4b6223f9fd",
+      "title": "Jahresrückblick 2026: 54 neue Netzanschlüsse im ersten Reifegradverfahren der Übertragungsnetzbetreiber vergeben – davon 35 für große Batteriespeicher und 12 für Rechenzentren",
+      "url": "https://www.pv-magazine.de/2026/12/25/jahresrueckblick-2026-54-neue-netzanschluesse-im-ersten-reifegradverfahren-der-uebertragungsnetzbetreiber-vergeben-davon-35-fuer-grosse-batteriespeicher-und-12-fuer-rechenzentren/",
+      "published_at": "2026-12-25T15:24:00Z",
+      "source_id": "pv-magazine-de",
+      "language": "de",
+      "summary": "Jahresrückblick 2026: 54 neue Netzanschlüsse im ersten Reifegradverfahren der Übertragungsnetzbetreiber vergeben – davon 35 für große Batteriespeicher und 12 für Rechenzentren Die Anschlussleistung der Batteriespeicher, die ein Netzanschlussangebot erhalten, liegt bei insgesamt 12,4 Gigawatt. Insgesamt erhielten die Übertragungsnetzbetreiber fast 350 Netzanschlussbegehren und fordern nun von der P",
+      "tags": [],
+      "regions": []
+    },
     {
       "id": "ec808e1545c850aef1b4082e",
       "title": "Jahresrückblick 2026: Netzanschlüsse für Batteriespeicher: 574 Gigawatt angefragt, 54 Gigawatt zugesagt",
@@ -4631,19 +4642,6 @@
       "source_id": "pv-magazine-de",
       "language": "de",
       "summary": "Rabot Energy startet im November sein Direktvermarktungsangebot für kleine Photovoltaik-Anlagen Das Unternehmen bietet einen Festpreis für den Strombezug und eine feste Vergütung für eingespeisten Solarstrom, wobei Energiemanagementsystem und Batteriespeicher vorhanden sein müssen. Mit 12 Cent pro Kilowattstunde liegt die zugesagte Zahlung sogar über der aktuellen EEG-Vergütung für die Überschusse",
-      "tags": [
-        "industrie"
-      ],
-      "regions": []
-    },
-    {
-      "id": "c0474fc935650326fb3ef026",
-      "title": "Chemiewerk als Langzeitspeicher",
-      "url": "https://www.pv-magazine.de/2026/10/20/chemiewerk-als-langzeitspeicher/",
-      "published_at": "2026-10-20T07:07:00Z",
-      "source_id": "pv-magazine-de",
-      "language": "de",
-      "summary": "Chemiewerk als Langzeitspeicher Flow-Batterien, bei denen sich Leistung und Kapazität unabhängig voneinander skalieren lassen, gelten als geeignete Kandidaten für Langzeitspeicher. Für ein Extra an Resilienz hat ein Unternehmen kritische Rohstoffe, die sich in Europa nicht abbauen lassen, durch günstige und ohne einseitige Lieferketten behaftete Materialien ersetzt. Die Batterie hat mittlerweile i",
       "tags": [
         "industrie"
       ],
