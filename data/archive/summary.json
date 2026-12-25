@@ -1,8 +1,8 @@
 {
   "schema_version": "0.3.0",
-  "generated_at_utc": "2026-12-24T22:56:55Z",
+  "generated_at_utc": "2026-12-25T12:11:58Z",
   "archive_article_cap": 3500,
-  "total_in_archive": 1246,
+  "total_in_archive": 1247,
   "articles_per_month": {
     "2026-05": 100,
     "2026-06": 162,
@@ -11,9 +11,20 @@
     "2026-09": 175,
     "2026-10": 176,
     "2026-11": 180,
-    "2026-12": 158
+    "2026-12": 159
   },
   "recent_for_ui": [
+    {
+      "id": "ec808e1545c850aef1b4082e",
+      "title": "Jahresrückblick 2026: Netzanschlüsse für Batteriespeicher: 574 Gigawatt angefragt, 54 Gigawatt zugesagt",
+      "url": "https://www.pv-magazine.de/2026/12/25/jahresrueckblick-2026-netzanschluesse-fuer-batteriespeicher-574-gigawatt-angefragt-54-gigawatt-zugesagt/",
+      "published_at": "2026-12-25T09:44:00Z",
+      "source_id": "pv-magazine-de",
+      "language": "de",
+      "summary": "Jahresrückblick 2026: Netzanschlüsse für Batteriespeicher: 574 Gigawatt angefragt, 54 Gigawatt zugesagt Die Zahl der Netzanschlussbegehren für Batteriespeicher ist 2025 stark gestiegen. Bei den Verteil- und Übertragungsnetzbetreibern gingen insgesamt 18.158 Anfragen über rund 574 Gigawatt Leistung und 1583 Gigawattstunden Kapazität ein. Anschlusszusagen erteilten die Netzbetreiber im Jahresverlauf",
+      "tags": [],
+      "regions": []
+    },
     {
       "id": "32f400230c3e6059dca18990",
       "title": "Elektroauto: Unsere Lieblingsautos 2026",
@@ -4636,17 +4647,6 @@
       "tags": [
         "industrie"
       ],
-      "regions": []
-    },
-    {
-      "id": "f206d1912eabe30eef080b2e",
-      "title": "Startup taps underwater volcano as energy source in \"proof point\" test",
-      "url": "https://arstechnica.com/science/2026/10/startup-taps-underwater-volcano-as-energy-source-in-proof-point-test/",
-      "published_at": "2026-10-19T19:27:24Z",
-      "source_id": "arstechnica-all",
-      "language": "en",
-      "summary": "Startup taps underwater volcano as energy source in \"proof point\" test Can undersea geothermal power help Pacific Rim nations cut down on oil imports?",
-      "tags": [],
       "regions": []
     }
   ]
