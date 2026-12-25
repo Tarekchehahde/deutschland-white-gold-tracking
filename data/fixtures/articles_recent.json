@@ -2,6 +2,17 @@
   "schema_version": "0.2.0",
   "articles": [
     {
+      "id": "b281c0d3fdf65c4b6223f9fd",
+      "title": "Jahresrückblick 2026: 54 neue Netzanschlüsse im ersten Reifegradverfahren der Übertragungsnetzbetreiber vergeben – davon 35 für große Batteriespeicher und 12 für Rechenzentren",
+      "url": "https://www.pv-magazine.de/2026/12/25/jahresrueckblick-2026-54-neue-netzanschluesse-im-ersten-reifegradverfahren-der-uebertragungsnetzbetreiber-vergeben-davon-35-fuer-grosse-batteriespeicher-und-12-fuer-rechenzentren/",
+      "published_at": "2026-12-25T15:24:00Z",
+      "source_id": "pv-magazine-de",
+      "language": "de",
+      "summary": "Jahresrückblick 2026: 54 neue Netzanschlüsse im ersten Reifegradverfahren der Übertragungsnetzbetreiber vergeben – davon 35 für große Batteriespeicher und 12 für Rechenzentren Die Anschlussleistung der Batteriespeicher, die ein Netzanschlussangebot erhalten, liegt bei insgesamt 12,4 Gigawatt. Insgesamt erhielten die Übertragungsnetzbetreiber fast 350 Netzanschlussbegehren und fordern nun von der P",
+      "tags": [],
+      "regions": []
+    },
+    {
       "id": "ec808e1545c850aef1b4082e",
       "title": "Jahresrückblick 2026: Netzanschlüsse für Batteriespeicher: 574 Gigawatt angefragt, 54 Gigawatt zugesagt",
       "url": "https://www.pv-magazine.de/2026/12/25/jahresrueckblick-2026-netzanschluesse-fuer-batteriespeicher-574-gigawatt-angefragt-54-gigawatt-zugesagt/",
@@ -20,17 +31,6 @@
       "source_id": "golem-rss",
       "language": "de",
       "summary": "Elektroauto: Unsere Lieblingsautos 2026 Im Jahr 2026 haben wir bei Golem von Alfa Romeo bis Xpeng mehr als 30 Elektroautos getestet - das sind die Favoriten unserer drei Autoren. Von Tobias Költzsch, Friedhelm Greis und Dirk Kunde ( Elektroauto , PS Vita )",
-      "tags": [],
-      "regions": []
-    },
-    {
-      "id": "9496bcd9a0e542a46bfa17bf",
-      "title": "Batteriespeicher: Europa verdoppelt Speicherkapazität im Stromnetz",
-      "url": "https://www.golem.de/news/batteriespeicher-europa-verdoppelt-speicherkapazitaet-im-stromnetz-2612-216699.html",
-      "published_at": "2026-12-23T14:44:01Z",
-      "source_id": "golem-rss",
-      "language": "de",
-      "summary": "Batteriespeicher: Europa verdoppelt Speicherkapazität im Stromnetz Zahlen aus aller Welt zeigen eine rasante Zunahme von Großspeichern im Stromnetz, darunter mehrere Projekte im Gigawattbereich. Europa ist mittendrin. ( Akku , Solarenergie )",
       "tags": [],
       "regions": []
     },
