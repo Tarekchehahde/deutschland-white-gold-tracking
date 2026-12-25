@@ -2,6 +2,17 @@
   "schema_version": "0.2.0",
   "articles": [
     {
+      "id": "ec808e1545c850aef1b4082e",
+      "title": "Jahresrückblick 2026: Netzanschlüsse für Batteriespeicher: 574 Gigawatt angefragt, 54 Gigawatt zugesagt",
+      "url": "https://www.pv-magazine.de/2026/12/25/jahresrueckblick-2026-netzanschluesse-fuer-batteriespeicher-574-gigawatt-angefragt-54-gigawatt-zugesagt/",
+      "published_at": "2026-12-25T09:44:00Z",
+      "source_id": "pv-magazine-de",
+      "language": "de",
+      "summary": "Jahresrückblick 2026: Netzanschlüsse für Batteriespeicher: 574 Gigawatt angefragt, 54 Gigawatt zugesagt Die Zahl der Netzanschlussbegehren für Batteriespeicher ist 2025 stark gestiegen. Bei den Verteil- und Übertragungsnetzbetreibern gingen insgesamt 18.158 Anfragen über rund 574 Gigawatt Leistung und 1583 Gigawattstunden Kapazität ein. Anschlusszusagen erteilten die Netzbetreiber im Jahresverlauf",
+      "tags": [],
+      "regions": []
+    },
+    {
       "id": "32f400230c3e6059dca18990",
       "title": "Elektroauto: Unsere Lieblingsautos 2026",
       "url": "https://www.golem.de/news/elektroauto-unsere-lieblingsautos-2026-2612-216545.html",
@@ -13,44 +24,6 @@
       "regions": []
     },
     {
-      "id": "582c6702284b611593ac8816",
-      "title": "Jahresrückblick 2026: EU nimmt Photovoltaik-Wechselrichter ins Visier – Risikoreiche Abhängigkeiten sollen verringert werden",
-      "url": "https://www.pv-magazine.de/2026/12/24/jahresrueckblick-2026-eu-nimmt-photovoltaik-wechselrichter-ins-visier-risikoreiche-abhaengigkeiten-sollen-verringert-werden/",
-      "published_at": "2026-12-24T07:21:00Z",
-      "source_id": "pv-magazine-de",
-      "language": "de",
-      "summary": "Jahresrückblick 2026: EU nimmt Photovoltaik-Wechselrichter ins Visier – Risikoreiche Abhängigkeiten sollen verringert werden Die Europäische Kommission hat Wechselrichter als eine von zwei Lieferketten benannt, in denen im Rahmen ihres neuen „DiversifyEU“-Pakets schneller gehandelt werden muss. Sie verwies dabei auf die hohe Abhängigkeit von 80 Prozent bei Wechselrichtern für Photovoltaik-Anlagen ",
-      "tags": [
-        "industrie",
-        "politik"
-      ],
-      "regions": []
-    },
-    {
-      "id": "9f45b53d41bbb344d45cbb5a",
-      "title": "Co-Location: Wer bis Ende 2026 handeln muss",
-      "url": "https://www.pv-magazine.de/2026/12/23/co-location-wer-bis-ende-2026-handeln-muss/",
-      "published_at": "2026-12-23T16:25:00Z",
-      "source_id": "pv-magazine-de",
-      "language": "de",
-      "summary": "Co-Location: Wer bis Ende 2026 handeln muss Der Vertrauensschutz bei der geplanten AgNes-Reform bei einer rechtzeitigen finalen Investitionsentscheidung ist nicht nur für Stand-alone-Großspeicher relevant, sondern auch für Photovoltaikanlagen mit und ohne Batteriespeicher. Rechtsanwältin Margarete von Oppen, Partnerin bei Orka, beantwortet Fragen von Teilnehmern des pv magazine Webinar+ vom 28. Se",
-      "tags": [],
-      "regions": []
-    },
-    {
-      "id": "f0c8f22a16ace63441246246",
-      "title": "Jahresrückblick 2026: Einigung im EU-Trilog zu Kundenanlage, schnelleren Genehmigungen und Netzanschlussverfahren",
-      "url": "https://www.pv-magazine.de/2026/12/23/jahresrueckblick-2026-einigung-im-eu-trilog-zu-kundenanlage-schnelleren-genehmigungen-und-netzanschlussverfahren/",
-      "published_at": "2026-12-23T15:21:00Z",
-      "source_id": "pv-magazine-de",
-      "language": "de",
-      "summary": "Jahresrückblick 2026: Einigung im EU-Trilog zu Kundenanlage, schnelleren Genehmigungen und Netzanschlussverfahren Parlament, Rat und Kommission formulieren Vorgaben für schnellere und einfachere Genehmigungs- und Netzanschlussverfahren für Erneuerbare-Energien-Anlagen, Batteriespeicher und Elektroauto-Ladeinfrastruktur. Und fast nebenbei zeigen sie einen Weg zur langfristigen Rechtssicherheit für ",
-      "tags": [
-        "politik"
-      ],
-      "regions": []
-    },
-    {
       "id": "9496bcd9a0e542a46bfa17bf",
       "title": "Batteriespeicher: Europa verdoppelt Speicherkapazität im Stromnetz",
       "url": "https://www.golem.de/news/batteriespeicher-europa-verdoppelt-speicherkapazitaet-im-stromnetz-2612-216699.html",
@@ -58,17 +31,6 @@
       "source_id": "golem-rss",
       "language": "de",
       "summary": "Batteriespeicher: Europa verdoppelt Speicherkapazität im Stromnetz Zahlen aus aller Welt zeigen eine rasante Zunahme von Großspeichern im Stromnetz, darunter mehrere Projekte im Gigawattbereich. Europa ist mittendrin. ( Akku , Solarenergie )",
-      "tags": [],
-      "regions": []
-    },
-    {
-      "id": "616cdbe1103a62244ec9eefd",
-      "title": "Netzentgelte: Bundesnetzagentur beteiligt Stromerzeuger ab 2029 an Netzkosten",
-      "url": "https://www.zeit.de/wirtschaft/2026-12/netzentgelte-stromerzeuger-batteriespeicher-bundesnetzagentur-kosten-gxe",
-      "published_at": "2026-12-23T12:13:34Z",
-      "source_id": "zeit-wirtschaft",
-      "language": "de",
-      "summary": "Netzentgelte: Bundesnetzagentur beteiligt Stromerzeuger ab 2029 an Netzkosten Ab 2029 sollen sich Stromerzeuger und Betreiber von Batteriespeichern an Kosten der Stromnetze beteiligen. Für Haushalte mit ​eigenen Solaranlagen steigt der Grundpreis.",
       "tags": [],
       "regions": []
     },
