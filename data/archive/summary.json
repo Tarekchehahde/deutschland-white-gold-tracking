@@ -1,8 +1,8 @@
 {
   "schema_version": "0.3.0",
-  "generated_at_utc": "2026-12-26T11:40:27Z",
+  "generated_at_utc": "2026-12-26T21:51:12Z",
   "archive_article_cap": 3500,
-  "total_in_archive": 1249,
+  "total_in_archive": 1250,
   "articles_per_month": {
     "2026-05": 100,
     "2026-06": 162,
@@ -11,9 +11,20 @@
     "2026-09": 175,
     "2026-10": 176,
     "2026-11": 180,
-    "2026-12": 161
+    "2026-12": 162
   },
   "recent_for_ui": [
+    {
+      "id": "3e78133cecefcf041eeb307a",
+      "title": "Auf gefragte E-Autos gibt es weniger Rabatt",
+      "url": "https://www.heise.de/news/Auf-gefragte-E-Autos-gibt-es-weniger-Rabatt-11571893.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "published_at": "2026-12-26T13:05:00Z",
+      "source_id": "heise-news",
+      "language": "de",
+      "summary": "Auf gefragte E-Autos gibt es weniger Rabatt Die Nachfrage nach Elektroautos steigt, doch die Preisnachlässe schrumpfen – und manche Modelle haben lange Lieferzeiten.",
+      "tags": [],
+      "regions": []
+    },
     {
       "id": "b281c0d3fdf65c4b6223f9fd",
       "title": "Jahresrückblick 2026: 54 neue Netzanschlüsse im ersten Reifegradverfahren der Übertragungsnetzbetreiber vergeben – davon 35 für große Batteriespeicher und 12 für Rechenzentren",
@@ -4634,17 +4645,6 @@
       "tags": [
         "industrie"
       ],
-      "regions": []
-    },
-    {
-      "id": "64a30eabf2db72dcba7eb117",
-      "title": "Elektroauto: Toyota Corolla aus China wird auch elektrisch",
-      "url": "https://www.golem.de/news/toyota-neuer-corolla-wird-auch-elektrisch-und-kommt-aus-china-2610-214291.html",
-      "published_at": "2026-10-20T09:58:01Z",
-      "source_id": "golem-rss",
-      "language": "de",
-      "summary": "Elektroauto: Toyota Corolla aus China wird auch elektrisch Toyota will seinen neuen Corolla als vollelektrische Version anbieten - aber auch als Verbrenner und Hybrid. ( Toyota , Elektroauto )",
-      "tags": [],
       "regions": []
     }
   ]
