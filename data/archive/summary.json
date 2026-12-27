@@ -1,8 +1,8 @@
 {
   "schema_version": "0.3.0",
-  "generated_at_utc": "2026-12-26T21:51:12Z",
+  "generated_at_utc": "2026-12-27T11:47:09Z",
   "archive_article_cap": 3500,
-  "total_in_archive": 1250,
+  "total_in_archive": 1251,
   "articles_per_month": {
     "2026-05": 100,
     "2026-06": 162,
@@ -11,9 +11,20 @@
     "2026-09": 175,
     "2026-10": 176,
     "2026-11": 180,
-    "2026-12": 162
+    "2026-12": 163
   },
   "recent_for_ui": [
+    {
+      "id": "82d703809d374c5ec3fe720f",
+      "title": "Volkswagen und Xpeng: Chinesische VWs könnten nach Deutschland kommen",
+      "url": "https://www.golem.de/news/volkswagen-und-xpeng-chinesische-vws-koennten-nach-deutschland-kommen-2612-216739.html",
+      "published_at": "2026-12-27T10:16:02Z",
+      "source_id": "golem-rss",
+      "language": "de",
+      "summary": "Volkswagen und Xpeng: Chinesische VWs könnten nach Deutschland kommen VW prüft, in China entwickelte Autos nach Europa zu holen. Damit könnten in Deutschland zwei technische VW-Welten nebeneinander stehen. ( VW , Elektroauto )",
+      "tags": [],
+      "regions": []
+    },
     {
       "id": "3e78133cecefcf041eeb307a",
       "title": "Auf gefragte E-Autos gibt es weniger Rabatt",
@@ -4629,19 +4640,6 @@
       "source_id": "pv-magazine-de",
       "language": "de",
       "summary": "Poweredge steigt in finnischen Großspeicher-Markt ein Das Schweizer Unternehmen realisiert in Pelkosenniemi einen Batteriespeicher mit 10 Megawatt Leistung und 37 Megawattstunden Kapazität. Für eine flexible Optimierung und Vermarktung wählte es „Gridle“ von Elisa Industriq aus.",
-      "tags": [
-        "industrie"
-      ],
-      "regions": []
-    },
-    {
-      "id": "8bc851ea7f5014d0e5d5780b",
-      "title": "Emaldo und KKI wollen 500 Gewerbespeicher in Europa realisieren",
-      "url": "https://www.pv-magazine.de/2026/10/20/emaldo-und-kki-wollen-500-gewerbespeicher-in-europa-realisieren/",
-      "published_at": "2026-10-20T10:28:55Z",
-      "source_id": "pv-magazine-de",
-      "language": "de",
-      "summary": "Emaldo und KKI wollen 500 Gewerbespeicher in Europa realisieren Die Unternehmen wollen den Ausbau von Batteriespeichern an Gewerbe- und Industriestandorten, darunter in Deutschland, vorantreiben. Die erste Installation könnte noch in diesem Jahr beginnen.",
       "tags": [
         "industrie"
       ],
