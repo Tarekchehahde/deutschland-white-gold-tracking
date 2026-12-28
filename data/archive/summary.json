@@ -1,8 +1,8 @@
 {
   "schema_version": "0.3.0",
-  "generated_at_utc": "2026-12-27T22:17:34Z",
+  "generated_at_utc": "2026-12-28T14:15:23Z",
   "archive_article_cap": 3500,
-  "total_in_archive": 1251,
+  "total_in_archive": 1255,
   "articles_per_month": {
     "2026-05": 100,
     "2026-06": 162,
@@ -11,9 +11,53 @@
     "2026-09": 175,
     "2026-10": 176,
     "2026-11": 180,
-    "2026-12": 163
+    "2026-12": 167
   },
   "recent_for_ui": [
+    {
+      "id": "aa42e89a6dc0d4792ffb6474",
+      "title": "Slate Truck: Produktion des E-Pickups ab 24.950 Dollar läuft",
+      "url": "https://www.golem.de/news/slate-truck-produktion-des-e-pickups-ab-24-950-dollar-laeuft-2612-216770.html",
+      "published_at": "2026-12-28T12:17:02Z",
+      "source_id": "golem-rss",
+      "language": "de",
+      "summary": "Slate Truck: Produktion des E-Pickups ab 24.950 Dollar läuft Slate Auto fertigt seinen elektrischen Pickup nun in Indiana. Der Einstiegspreis liegt bei 24.950 US-Dollar. ( Elektroauto , Wirtschaft )",
+      "tags": [],
+      "regions": []
+    },
+    {
+      "id": "2e987fde7fbcc9d231c24376",
+      "title": "Mobilität: Gewinne in Chinas Autobranche brechen um fast 30 Prozent ein",
+      "url": "https://www.golem.de/news/mobilitaet-gewinne-in-chinas-autobranche-brechen-um-fast-30-prozent-ein-2612-216762.html",
+      "published_at": "2026-12-28T09:42:02Z",
+      "source_id": "golem-rss",
+      "language": "de",
+      "summary": "Mobilität: Gewinne in Chinas Autobranche brechen um fast 30 Prozent ein China exportiert so viele Autos wie nie zuvor. Doch auf dem Heimatmarkt steckt die Branche in einer tiefen Krise. ( China , Elektroauto )",
+      "tags": [],
+      "regions": []
+    },
+    {
+      "id": "9e73015fd197ea35f464ad6c",
+      "title": "Jahresrückblick 2026: Stimmen der Energiewende – Bundesnetzagentur-Vize Barbie Haller über steigende Netzkosten und Prosumer-Beiträge",
+      "url": "https://www.pv-magazine.de/2026/12/28/jahresrueckblick-2026-stimmen-der-energiewende-bundesnetzagentur-vize-barbie-haller-ueber-steigende-netzkosten-und-prosumer-beitraege/",
+      "published_at": "2026-12-28T08:20:00Z",
+      "source_id": "pv-magazine-de",
+      "language": "de",
+      "summary": "Jahresrückblick 2026: Stimmen der Energiewende – Bundesnetzagentur-Vize Barbie Haller über steigende Netzkosten und Prosumer-Beiträge Wir diskutieren mit Barbie Haller, Vizepräsidentin der Bundesnetzagentur, wie sich die steigenden Netzkosten senken und besser auf die Nutzer des Stromnetzes verteilen lassen. Außerdem spechen wir mit ihr über die Frage, wie flexible Netzanschlussvereinbarungen für ",
+      "tags": [],
+      "regions": []
+    },
+    {
+      "id": "64d8141c5dca4c5361a61c15",
+      "title": "Elektroautos: Warum Schnellladen unausweichlich ist",
+      "url": "https://www.heise.de/meinung/Pro-Schnellladefaehigkeit-Fortschritt-laesst-sich-nicht-verhindern-11547334.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "published_at": "2026-12-28T06:33:00Z",
+      "source_id": "heise-news",
+      "language": "de",
+      "summary": "Elektroautos: Warum Schnellladen unausweichlich ist E-Autos laden immer schneller: Christoph M. Schwarzer kommentiert, warum dieser Trend unausweichlich ist und was er für Infrastruktur und Ölkonzerne bedeutet.",
+      "tags": [],
+      "regions": []
+    },
     {
       "id": "82d703809d374c5ec3fe720f",
       "title": "Volkswagen und Xpeng: Chinesische VWs könnten nach Deutschland kommen",
@@ -4597,52 +4641,6 @@
       "language": "de",
       "summary": "Enovos beginnt Bau von Fünf-Stunden-Batteriespeicher im Saarland In Karlsbrunn entsteht ein Batteriespeicher mit 6 Megawatt Leistung und 30 Megawattstunden Kapazität. Enovos Deutschland investiert rund 7,2 Millionen Euro in das Projekt. Die Inbetriebnahme ist für März 2027 geplant.",
       "tags": [],
-      "regions": []
-    },
-    {
-      "id": "140b3231ab20e611b8c99337",
-      "title": "Batterie-Fehler: VW ruft mehr als 70.000 E-Autos zurück",
-      "url": "https://www.zdfheute.de/wirtschaft/unternehmen/volkswagen-e-auto-batterie-rueckruf-id-100.html",
-      "published_at": "2026-10-20T17:15:00Z",
-      "source_id": "zdf-nachrichten",
-      "language": "de",
-      "summary": "Batterie-Fehler: VW ruft mehr als 70.000 E-Autos zurück VW ruft weltweit zehntausende E-Autos wegen defekter Batteriezellen zurück. Mehrere Modelle sind betroffen. Autofahrer sollen ihr Ladeverhalten sofort anpassen.",
-      "tags": [],
-      "regions": []
-    },
-    {
-      "id": "3e94ae89cf544db435db392b",
-      "title": "VW ruft 72.700 E-Autos zurück – Batteriefehler kann zu Bränden führen",
-      "url": "https://www.rnd.de/wirtschaft/vw-ruft-72-700-e-autos-zurueck-batteriefehler-kann-zu-braenden-fuehren-S7DRWAIUM5HRJOJV2OYRMFU3MA.html",
-      "published_at": "2026-10-20T14:51:56Z",
-      "source_id": "rnd-wirtschaft",
-      "language": "de",
-      "summary": "VW ruft 72.700 E-Autos zurück – Batteriefehler kann zu Bränden führen Volkswagen ruft weltweit fast 72.700 E-Autos in die Werkstätten. Betroffen sind die Modelle ID.3, ID.4, ID.7, ID. Buzz und Cupra Born aus den Baujahren 2022 bis 2025. Fehlerhafte Batteriezellen könnten im Extremfall einen Brand verursachen.",
-      "tags": [],
-      "regions": []
-    },
-    {
-      "id": "e69bbd90b562220275ca3f44",
-      "title": "Mit Vodafone: Hochtief will KI-Gigafactory bauen",
-      "url": "https://www.golem.de/news/megarechenzentren-hochtief-und-vodafone-planen-bewerbung-fuer-ki-gigafactory-2610-214311.html",
-      "published_at": "2026-10-20T14:19:02Z",
-      "source_id": "golem-rss",
-      "language": "de",
-      "summary": "Mit Vodafone: Hochtief will KI-Gigafactory bauen Die EU fördert den Aufbau europäischer KI-Megarechenzentren mit Milliardensummen. Neben der Telekom, Schwarz Digits und Ionos bringt sich nun auch der Essener Baukonzern Hochtief zusammen mit Vodafone ein. ( Rechenzentrum , Vodafone )",
-      "tags": [],
-      "regions": []
-    },
-    {
-      "id": "1312600ee7711a4a633414fa",
-      "title": "Poweredge steigt in finnischen Großspeicher-Markt ein",
-      "url": "https://www.pv-magazine.de/2026/10/20/poweredge-steigt-in-finnischen-grossspeicher-markt-ein/",
-      "published_at": "2026-10-20T13:54:36Z",
-      "source_id": "pv-magazine-de",
-      "language": "de",
-      "summary": "Poweredge steigt in finnischen Großspeicher-Markt ein Das Schweizer Unternehmen realisiert in Pelkosenniemi einen Batteriespeicher mit 10 Megawatt Leistung und 37 Megawattstunden Kapazität. Für eine flexible Optimierung und Vermarktung wählte es „Gridle“ von Elisa Industriq aus.",
-      "tags": [
-        "industrie"
-      ],
       "regions": []
     }
   ]

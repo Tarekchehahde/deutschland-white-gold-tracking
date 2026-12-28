@@ -2,17 +2,17 @@
   "schema_version": "0.2.0",
   "articles_per_day": {
     "2026-12-22": 2,
-    "2026-12-23": 1,
-    "2026-12-25": 2,
+    "2026-12-25": 1,
     "2026-12-26": 1,
-    "2026-12-27": 1
+    "2026-12-27": 1,
+    "2026-12-28": 4
   },
   "tag_counts": {
     "exploration": 1,
     "industrie": 1
   },
   "by_source_category": {
-    "national": 5,
+    "national": 7,
     "regional": 2
   }
 }

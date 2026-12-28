@@ -2,6 +2,50 @@
   "schema_version": "0.2.0",
   "articles": [
     {
+      "id": "aa42e89a6dc0d4792ffb6474",
+      "title": "Slate Truck: Produktion des E-Pickups ab 24.950 Dollar läuft",
+      "url": "https://www.golem.de/news/slate-truck-produktion-des-e-pickups-ab-24-950-dollar-laeuft-2612-216770.html",
+      "published_at": "2026-12-28T12:17:02Z",
+      "source_id": "golem-rss",
+      "language": "de",
+      "summary": "Slate Truck: Produktion des E-Pickups ab 24.950 Dollar läuft Slate Auto fertigt seinen elektrischen Pickup nun in Indiana. Der Einstiegspreis liegt bei 24.950 US-Dollar. ( Elektroauto , Wirtschaft )",
+      "tags": [],
+      "regions": []
+    },
+    {
+      "id": "2e987fde7fbcc9d231c24376",
+      "title": "Mobilität: Gewinne in Chinas Autobranche brechen um fast 30 Prozent ein",
+      "url": "https://www.golem.de/news/mobilitaet-gewinne-in-chinas-autobranche-brechen-um-fast-30-prozent-ein-2612-216762.html",
+      "published_at": "2026-12-28T09:42:02Z",
+      "source_id": "golem-rss",
+      "language": "de",
+      "summary": "Mobilität: Gewinne in Chinas Autobranche brechen um fast 30 Prozent ein China exportiert so viele Autos wie nie zuvor. Doch auf dem Heimatmarkt steckt die Branche in einer tiefen Krise. ( China , Elektroauto )",
+      "tags": [],
+      "regions": []
+    },
+    {
+      "id": "9e73015fd197ea35f464ad6c",
+      "title": "Jahresrückblick 2026: Stimmen der Energiewende – Bundesnetzagentur-Vize Barbie Haller über steigende Netzkosten und Prosumer-Beiträge",
+      "url": "https://www.pv-magazine.de/2026/12/28/jahresrueckblick-2026-stimmen-der-energiewende-bundesnetzagentur-vize-barbie-haller-ueber-steigende-netzkosten-und-prosumer-beitraege/",
+      "published_at": "2026-12-28T08:20:00Z",
+      "source_id": "pv-magazine-de",
+      "language": "de",
+      "summary": "Jahresrückblick 2026: Stimmen der Energiewende – Bundesnetzagentur-Vize Barbie Haller über steigende Netzkosten und Prosumer-Beiträge Wir diskutieren mit Barbie Haller, Vizepräsidentin der Bundesnetzagentur, wie sich die steigenden Netzkosten senken und besser auf die Nutzer des Stromnetzes verteilen lassen. Außerdem spechen wir mit ihr über die Frage, wie flexible Netzanschlussvereinbarungen für ",
+      "tags": [],
+      "regions": []
+    },
+    {
+      "id": "64d8141c5dca4c5361a61c15",
+      "title": "Elektroautos: Warum Schnellladen unausweichlich ist",
+      "url": "https://www.heise.de/meinung/Pro-Schnellladefaehigkeit-Fortschritt-laesst-sich-nicht-verhindern-11547334.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "published_at": "2026-12-28T06:33:00Z",
+      "source_id": "heise-news",
+      "language": "de",
+      "summary": "Elektroautos: Warum Schnellladen unausweichlich ist E-Autos laden immer schneller: Christoph M. Schwarzer kommentiert, warum dieser Trend unausweichlich ist und was er für Infrastruktur und Ölkonzerne bedeutet.",
+      "tags": [],
+      "regions": []
+    },
+    {
       "id": "82d703809d374c5ec3fe720f",
       "title": "Volkswagen und Xpeng: Chinesische VWs könnten nach Deutschland kommen",
       "url": "https://www.golem.de/news/volkswagen-und-xpeng-chinesische-vws-koennten-nach-deutschland-kommen-2612-216739.html",
@@ -31,28 +75,6 @@
       "source_id": "pv-magazine-de",
       "language": "de",
       "summary": "Jahresrückblick 2026: 54 neue Netzanschlüsse im ersten Reifegradverfahren der Übertragungsnetzbetreiber vergeben – davon 35 für große Batteriespeicher und 12 für Rechenzentren Die Anschlussleistung der Batteriespeicher, die ein Netzanschlussangebot erhalten, liegt bei insgesamt 12,4 Gigawatt. Insgesamt erhielten die Übertragungsnetzbetreiber fast 350 Netzanschlussbegehren und fordern nun von der P",
-      "tags": [],
-      "regions": []
-    },
-    {
-      "id": "ec808e1545c850aef1b4082e",
-      "title": "Jahresrückblick 2026: Netzanschlüsse für Batteriespeicher: 574 Gigawatt angefragt, 54 Gigawatt zugesagt",
-      "url": "https://www.pv-magazine.de/2026/12/25/jahresrueckblick-2026-netzanschluesse-fuer-batteriespeicher-574-gigawatt-angefragt-54-gigawatt-zugesagt/",
-      "published_at": "2026-12-25T09:44:00Z",
-      "source_id": "pv-magazine-de",
-      "language": "de",
-      "summary": "Jahresrückblick 2026: Netzanschlüsse für Batteriespeicher: 574 Gigawatt angefragt, 54 Gigawatt zugesagt Die Zahl der Netzanschlussbegehren für Batteriespeicher ist 2025 stark gestiegen. Bei den Verteil- und Übertragungsnetzbetreibern gingen insgesamt 18.158 Anfragen über rund 574 Gigawatt Leistung und 1583 Gigawattstunden Kapazität ein. Anschlusszusagen erteilten die Netzbetreiber im Jahresverlauf",
-      "tags": [],
-      "regions": []
-    },
-    {
-      "id": "f662c793b5d1d472a7035f2f",
-      "title": "Helmholtz-Forscher entwickeln Salzbatterie ohne kritische Rohstoffe",
-      "url": "https://www.heise.de/news/Forschungsteam-entwickelt-Salzbatterie-ohne-Nickel-11570735.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "published_at": "2026-12-23T11:53:00Z",
-      "source_id": "heise-news",
-      "language": "de",
-      "summary": "Helmholtz-Forscher entwickeln Salzbatterie ohne kritische Rohstoffe Ein deutsch-schweizerisches Team will die bewährten Salzbatterien verbessern, indem es einen kritischen Rohstoff ersetzt.",
       "tags": [],
       "regions": []
     },
