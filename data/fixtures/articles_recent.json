@@ -2,13 +2,35 @@
   "schema_version": "0.2.0",
   "articles": [
     {
+      "id": "69aec3eab49d806eb5ca0e1e",
+      "title": "Akkuprobleme: Wie Tesla seine Autobatterien überwacht",
+      "url": "https://www.golem.de/news/akkuprobleme-wie-tesla-seine-autobatterien-ueberwacht-2612-216820.html",
+      "published_at": "2026-12-29T17:22:01Z",
+      "source_id": "golem-rss",
+      "language": "de",
+      "summary": "Akkuprobleme: Wie Tesla seine Autobatterien überwacht Der VW-Hacker Felix Domke hat nach einem Akkuproblem die Software seines Teslas analysiert. Gab es angebliche Selbstheilung wirklich? Ein Bericht von Friedhelm Greis ( Tesla , Elektroauto )",
+      "tags": [],
+      "regions": []
+    },
+    {
+      "id": "767bfd15904a8c6e5c03a7fd",
+      "title": "Jahresrückblick 2026: FCA-Rechner – je nach Modell sinken Batteriespeicher-Erlöse bis zu 29 Prozent",
+      "url": "https://www.pv-magazine.de/2026/12/29/jahresrueckblick-2026-fca-rechner-je-nach-modell-sinken-batteriespeicher-erloese-bis-zu-29-prozent/",
+      "published_at": "2026-12-29T15:27:00Z",
+      "source_id": "pv-magazine-de",
+      "language": "de",
+      "summary": "Jahresrückblick 2026: FCA-Rechner – je nach Modell sinken Batteriespeicher-Erlöse bis zu 29 Prozent Die Plattform „Regelleistung Online“ hat verschiedene Modelle flexibler Netzanschlussvereinbarungen und ihre Auswirkungen auf die Erlöse für Batteriespeicher berechnet. Bei 2-Stunden-Speichern können die Erlöse um 15 bis 29 Prozent niedriger ausfallen; bei 4-Stunden-Speichern sind es aktuell eher zw",
+      "tags": [],
+      "regions": []
+    },
+    {
       "id": "bd46fdedcf3755ee79332b8f",
       "title": "Elektromobilität: Fabriqué en France: Wie Paris den Verkauf von E-Autos vorantreibt",
       "url": "https://www.sueddeutsche.de/wirtschaft/frankreich-e-autos-sozialleasing-elektromobilitaet-foerderung-li.3594192",
       "published_at": "2026-12-29T13:16:54Z",
       "source_id": "sueddeutsche-wirtschaft",
       "language": "de",
-      "summary": "Elektromobilität: Fabriqué en France: Wie Paris den Verkauf von E-Autos vorantreibt Das Modell des Sozialleasing wurde in Frankreich eingeführt, um den Absatz französischer E-Autos bei Geringverdienern zu fördern. Inzwischen läuft das Programm so gut, dass Hersteller abspringen.",
+      "summary": "Elektromobilität: Fabriqué en France: Wie Paris den Verkauf von E-Autos vorantreibt Das Modell des Sozialleasings wurde in Frankreich eingeführt, um den Absatz französischer E-Autos bei Geringverdienern zu fördern. Inzwischen läuft das Programm so gut, dass Hersteller abspringen.",
       "tags": [],
       "regions": []
     },
@@ -57,17 +79,6 @@
       "regions": []
     },
     {
-      "id": "aa42e89a6dc0d4792ffb6474",
-      "title": "Slate Truck: Produktion des E-Pickups ab 24.950 Dollar läuft",
-      "url": "https://www.golem.de/news/slate-truck-produktion-des-e-pickups-ab-24-950-dollar-laeuft-2612-216770.html",
-      "published_at": "2026-12-28T12:17:02Z",
-      "source_id": "golem-rss",
-      "language": "de",
-      "summary": "Slate Truck: Produktion des E-Pickups ab 24.950 Dollar läuft Slate Auto fertigt seinen elektrischen Pickup nun in Indiana. Der Einstiegspreis liegt bei 24.950 US-Dollar. ( Elektroauto , Wirtschaft )",
-      "tags": [],
-      "regions": []
-    },
-    {
       "id": "64d8141c5dca4c5361a61c15",
       "title": "Elektroautos: Warum Schnellladen unausweichlich ist",
       "url": "https://www.heise.de/meinung/Pro-Schnellladefaehigkeit-Fortschritt-laesst-sich-nicht-verhindern-11547334.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
@@ -88,19 +99,6 @@
       "summary": "Auf gefragte E-Autos gibt es weniger Rabatt Die Nachfrage nach Elektroautos steigt, doch die Preisnachlässe schrumpfen – und manche Modelle haben lange Lieferzeiten.",
       "tags": [],
       "regions": []
-    },
-    {
-      "id": "758704b70d93aaa4ab7a8ea1",
-      "title": "EPH übernimmt Neptune Energy: Folgen für die Altmark",
-      "url": "https://www.tagesschau.de/inland/regional/sachsenanhalt/tschechischer-energiekonzern-uebernahme,eph-neptune-energy-100.html",
-      "published_at": "2026-12-22T14:00:44Z",
-      "source_id": "tagesschau-st",
-      "language": "de",
-      "summary": "EPH übernimmt Neptune Energy: Folgen für die Altmark Neptune Energy wird vom tschechischen Energiekonzern EPH übernommen. In der Altmark geht es dabei um große Lithiumvorkommen und die Giftmüllgrube Brüchau.",
-      "tags": [],
-      "regions": [
-        "DE-ST"
-      ]
     }
   ]
 }
