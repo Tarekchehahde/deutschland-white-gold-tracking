@@ -2,6 +2,17 @@
   "schema_version": "0.2.0",
   "articles": [
     {
+      "id": "0357ee8d4af01cba24171ae9",
+      "title": "Geothermie im Pazifik: Tonga will einen Vulkan unter dem Meer anzapfen",
+      "url": "https://www.golem.de/news/geothermie-im-pazifik-tonga-will-einen-vulkan-unter-dem-meer-anzapfen-2612-216760.html",
+      "published_at": "2026-12-28T15:47:02Z",
+      "source_id": "golem-rss",
+      "language": "de",
+      "summary": "Geothermie im Pazifik: Tonga will einen Vulkan unter dem Meer anzapfen Mit einem Geothermie-Kraftwerk will der pazifische Inselstaat auf dem Meeresboden autarker werden. Ein Test an anderer Stelle scheiterte nach wenigen Sekunden. ( Geothermie , Vulkan )",
+      "tags": [],
+      "regions": []
+    },
+    {
       "id": "aa42e89a6dc0d4792ffb6474",
       "title": "Slate Truck: Produktion des E-Pickups ab 24.950 Dollar läuft",
       "url": "https://www.golem.de/news/slate-truck-produktion-des-e-pickups-ab-24-950-dollar-laeuft-2612-216770.html",
@@ -42,17 +53,6 @@
       "source_id": "heise-news",
       "language": "de",
       "summary": "Elektroautos: Warum Schnellladen unausweichlich ist E-Autos laden immer schneller: Christoph M. Schwarzer kommentiert, warum dieser Trend unausweichlich ist und was er für Infrastruktur und Ölkonzerne bedeutet.",
-      "tags": [],
-      "regions": []
-    },
-    {
-      "id": "82d703809d374c5ec3fe720f",
-      "title": "Volkswagen und Xpeng: Chinesische VWs könnten nach Deutschland kommen",
-      "url": "https://www.golem.de/news/volkswagen-und-xpeng-chinesische-vws-koennten-nach-deutschland-kommen-2612-216739.html",
-      "published_at": "2026-12-27T10:16:02Z",
-      "source_id": "golem-rss",
-      "language": "de",
-      "summary": "Volkswagen und Xpeng: Chinesische VWs könnten nach Deutschland kommen VW prüft, in China entwickelte Autos nach Europa zu holen. Damit könnten in Deutschland zwei technische VW-Welten nebeneinander stehen. ( VW , Elektroauto )",
       "tags": [],
       "regions": []
     },

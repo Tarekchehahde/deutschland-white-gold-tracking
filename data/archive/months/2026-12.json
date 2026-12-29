@@ -1,8 +1,19 @@
 {
   "schema_version": "0.3.0",
   "month": "2026-12",
-  "article_count": 167,
+  "article_count": 168,
   "articles": [
+    {
+      "id": "0357ee8d4af01cba24171ae9",
+      "title": "Geothermie im Pazifik: Tonga will einen Vulkan unter dem Meer anzapfen",
+      "url": "https://www.golem.de/news/geothermie-im-pazifik-tonga-will-einen-vulkan-unter-dem-meer-anzapfen-2612-216760.html",
+      "published_at": "2026-12-28T15:47:02Z",
+      "source_id": "golem-rss",
+      "language": "de",
+      "summary": "Geothermie im Pazifik: Tonga will einen Vulkan unter dem Meer anzapfen Mit einem Geothermie-Kraftwerk will der pazifische Inselstaat auf dem Meeresboden autarker werden. Ein Test an anderer Stelle scheiterte nach wenigen Sekunden. ( Geothermie , Vulkan )",
+      "tags": [],
+      "regions": []
+    },
     {
       "id": "aa42e89a6dc0d4792ffb6474",
       "title": "Slate Truck: Produktion des E-Pickups ab 24.950 Dollar läuft",
