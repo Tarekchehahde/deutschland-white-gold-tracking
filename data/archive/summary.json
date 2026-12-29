@@ -1,8 +1,8 @@
 {
   "schema_version": "0.3.0",
-  "generated_at_utc": "2026-12-29T01:55:46Z",
+  "generated_at_utc": "2026-12-29T13:30:38Z",
   "archive_article_cap": 3500,
-  "total_in_archive": 1256,
+  "total_in_archive": 1260,
   "articles_per_month": {
     "2026-05": 100,
     "2026-06": 162,
@@ -11,9 +11,53 @@
     "2026-09": 175,
     "2026-10": 176,
     "2026-11": 180,
-    "2026-12": 168
+    "2026-12": 172
   },
   "recent_for_ui": [
+    {
+      "id": "bd46fdedcf3755ee79332b8f",
+      "title": "Elektromobilität: Fabriqué en France: Wie Paris den Verkauf von E-Autos vorantreibt",
+      "url": "https://www.sueddeutsche.de/wirtschaft/frankreich-e-autos-sozialleasing-elektromobilitaet-foerderung-li.3594192",
+      "published_at": "2026-12-29T13:16:54Z",
+      "source_id": "sueddeutsche-wirtschaft",
+      "language": "de",
+      "summary": "Elektromobilität: Fabriqué en France: Wie Paris den Verkauf von E-Autos vorantreibt Das Modell des Sozialleasing wurde in Frankreich eingeführt, um den Absatz französischer E-Autos bei Geringverdienern zu fördern. Inzwischen läuft das Programm so gut, dass Hersteller abspringen.",
+      "tags": [],
+      "regions": []
+    },
+    {
+      "id": "871b590b1c9b446df8c6aa9b",
+      "title": "Balkonkraftwerke: Lohnt sich ein Stromspeicher für mein Balkonkraftwerk?",
+      "url": "https://www.zeit.de/wirtschaft/2026-12/balkonkraftwerke-batteriespeicher-private-haushalte-stromkosten",
+      "published_at": "2026-12-29T11:03:35Z",
+      "source_id": "zeit-wirtschaft",
+      "language": "de",
+      "summary": "Balkonkraftwerke: Lohnt sich ein Stromspeicher für mein Balkonkraftwerk? Viele Balkonkraftwerke erzeugen mehr Solarstrom als nötig. Mit einem kleinen Speicher lässt er sich sichern. Das rechnet sich nur nicht immer.",
+      "tags": [],
+      "regions": []
+    },
+    {
+      "id": "b04874f29bacf92741812f30",
+      "title": "VW ID.Up: Volkswagen bestätigt Namen des Einstiegsstromers",
+      "url": "https://www.golem.de/news/vw-id-up-volkswagen-bestaetigt-namen-des-einstiegsstromers-2612-216797.html",
+      "published_at": "2026-12-29T11:00:02Z",
+      "source_id": "golem-rss",
+      "language": "de",
+      "summary": "VW ID.Up: Volkswagen bestätigt Namen des Einstiegsstromers Der ID.Up soll 2027 auf den Markt kommen. Bislang nennt VW nur den Namen, weitere Details folgen in Kürze. ( Volkswagen ID. , Elektroauto )",
+      "tags": [],
+      "regions": []
+    },
+    {
+      "id": "23220d0ed1e78e353ceaf9b8",
+      "title": "Jahresrückblick 2026: Batteriespeicher werden Gaskraftwerke bis 2035 nicht vollständig ersetzen können",
+      "url": "https://www.pv-magazine.de/2026/12/29/jahresrueckblick-2026-batteriespeicher-werden-gaskraftwerke-bis-2035-nicht-vollstaendig-ersetzen-koennen/",
+      "published_at": "2026-12-29T07:00:00Z",
+      "source_id": "pv-magazine-de",
+      "language": "de",
+      "summary": "Jahresrückblick 2026: Batteriespeicher werden Gaskraftwerke bis 2035 nicht vollständig ersetzen können Die Analysten von Thema gehen davon aus, dass die Systemsicherheit mit Batteriespeichern allein nicht zu gewährleisten sein wird. Allerdings kann der Zubau von Speichern den künftigen Gasverbrauch und die CO2-Emissionen reduzieren. Dieser Artikel wurde erstmals am 27. März 2026 veröffentlicht. Er",
+      "tags": [],
+      "regions": []
+    },
     {
       "id": "0357ee8d4af01cba24171ae9",
       "title": "Geothermie im Pazifik: Tonga will einen Vulkan unter dem Meer anzapfen",
@@ -4594,52 +4638,6 @@
       "source_id": "faz-aktuell",
       "language": "de",
       "summary": "Verbrauch von E-Autos: Wahre Werte Das Elektroauto fährt weit, verbraucht wenig, lädt schnell. In der Werbung, unter Idealbedingungen. Die Realität zeigen unsere Fahrberichte. Wir haben einige ausgewertet.",
-      "tags": [],
-      "regions": []
-    },
-    {
-      "id": "691a72af31a5c2115725fac2",
-      "title": "Österreichisches Forschungsprojekt soll Batteriespeicher und Wärmepumpen für Flexibilitätsmärkte vernetzen",
-      "url": "https://www.pv-magazine.de/2026/10/21/oesterreichisches-forschungsprojekt-soll-batteriespeicher-und-waermepumpen-fuer-flexibilitaetsmaerkte-vernetzen/",
-      "published_at": "2026-10-21T12:14:00Z",
-      "source_id": "pv-magazine-de",
-      "language": "de",
-      "summary": "Österreichisches Forschungsprojekt soll Batteriespeicher und Wärmepumpen für Flexibilitätsmärkte vernetzen Batteriespeicher, Wärmepumpen und Elektroautos können Stromnetze entlasten und zusätzliche Erlöse ermöglichen, wenn sie sich herstellerübergreifend steuern lassen. Ein österreichisches Forschungskonsortium mit 18 Partnern will dafür eine offene Software-Infrastruktur entwickeln und in der Pra",
-      "tags": [
-        "exploration"
-      ],
-      "regions": []
-    },
-    {
-      "id": "8b60ebef8ed28622a8310dab",
-      "title": "Siliziumreiche Zellen des Fraunhofer ISE behalten nach 1000 Zyklen über 83 Prozent ihrer Kapazität",
-      "url": "https://www.pv-magazine.de/2026/10/21/siliziumreiche-zellen-des-fraunhofer-ise-behalten-nach-1000-zyklen-ueber-83-prozent-ihrer-kapazitaet/",
-      "published_at": "2026-10-21T11:04:00Z",
-      "source_id": "pv-magazine-de",
-      "language": "de",
-      "summary": "Siliziumreiche Zellen des Fraunhofer ISE behalten nach 1000 Zyklen über 83 Prozent ihrer Kapazität Forschende des Fraunhofer ISE haben Pouch-Batteriezellen mit siliziumreichen Anoden hergestellt, die nach mehr als 1000 Lade- und Entladezyklen noch über 83 Prozent ihrer ursprünglichen Kapazität aufweisen. Entscheidend für das Ergebnis war ein hoher mechanischer Anpressdruck.",
-      "tags": [],
-      "regions": []
-    },
-    {
-      "id": "47e4042b9be458486e45c4d7",
-      "title": "Endurance Energy gewinnt erstmals geothermische Energie aus Unterwasservulkan",
-      "url": "https://www.heise.de/news/Endurance-Energy-gewinnt-erstmals-geothermische-Energie-aus-Unterwasservulkan-11495268.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "published_at": "2026-10-21T10:11:00Z",
-      "source_id": "heise-news",
-      "language": "de",
-      "summary": "Endurance Energy gewinnt erstmals geothermische Energie aus Unterwasservulkan Ein geothermisches Kraftwerk auf einem Vulkan unter Wasser liefert Strom. Der Testbetrieb endete jedoch vorzeitig.",
-      "tags": [],
-      "regions": []
-    },
-    {
-      "id": "0d80d99875710772db078f9a",
-      "title": "ID und Cupra: VW ruft weltweit 70.000 Elektroautos zurück",
-      "url": "https://www.golem.de/news/id-und-cupra-vw-ruft-weltweit-70-000-elektroautos-zurueck-2610-214345.html",
-      "published_at": "2026-10-21T09:01:01Z",
-      "source_id": "golem-rss",
-      "language": "de",
-      "summary": "ID und Cupra: VW ruft weltweit 70.000 Elektroautos zurück Es hat sich angedeutet, nun hat das Kraftfahrt-Bundesamt Rückrufe für mehrere Elektroautos von VW veröffentlicht. Vorerst gilt ein Ladelimit. ( VW , Elektroauto )",
       "tags": [],
       "regions": []
     }
