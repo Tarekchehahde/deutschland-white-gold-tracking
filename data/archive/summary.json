@@ -1,8 +1,8 @@
 {
   "schema_version": "0.3.0",
-  "generated_at_utc": "2026-12-29T13:30:38Z",
+  "generated_at_utc": "2026-12-29T23:41:42Z",
   "archive_article_cap": 3500,
-  "total_in_archive": 1260,
+  "total_in_archive": 1262,
   "articles_per_month": {
     "2026-05": 100,
     "2026-06": 162,
@@ -11,9 +11,31 @@
     "2026-09": 175,
     "2026-10": 176,
     "2026-11": 180,
-    "2026-12": 172
+    "2026-12": 174
   },
   "recent_for_ui": [
+    {
+      "id": "69aec3eab49d806eb5ca0e1e",
+      "title": "Akkuprobleme: Wie Tesla seine Autobatterien überwacht",
+      "url": "https://www.golem.de/news/akkuprobleme-wie-tesla-seine-autobatterien-ueberwacht-2612-216820.html",
+      "published_at": "2026-12-29T17:22:01Z",
+      "source_id": "golem-rss",
+      "language": "de",
+      "summary": "Akkuprobleme: Wie Tesla seine Autobatterien überwacht Der VW-Hacker Felix Domke hat nach einem Akkuproblem die Software seines Teslas analysiert. Gab es angebliche Selbstheilung wirklich? Ein Bericht von Friedhelm Greis ( Tesla , Elektroauto )",
+      "tags": [],
+      "regions": []
+    },
+    {
+      "id": "767bfd15904a8c6e5c03a7fd",
+      "title": "Jahresrückblick 2026: FCA-Rechner – je nach Modell sinken Batteriespeicher-Erlöse bis zu 29 Prozent",
+      "url": "https://www.pv-magazine.de/2026/12/29/jahresrueckblick-2026-fca-rechner-je-nach-modell-sinken-batteriespeicher-erloese-bis-zu-29-prozent/",
+      "published_at": "2026-12-29T15:27:00Z",
+      "source_id": "pv-magazine-de",
+      "language": "de",
+      "summary": "Jahresrückblick 2026: FCA-Rechner – je nach Modell sinken Batteriespeicher-Erlöse bis zu 29 Prozent Die Plattform „Regelleistung Online“ hat verschiedene Modelle flexibler Netzanschlussvereinbarungen und ihre Auswirkungen auf die Erlöse für Batteriespeicher berechnet. Bei 2-Stunden-Speichern können die Erlöse um 15 bis 29 Prozent niedriger ausfallen; bei 4-Stunden-Speichern sind es aktuell eher zw",
+      "tags": [],
+      "regions": []
+    },
     {
       "id": "bd46fdedcf3755ee79332b8f",
       "title": "Elektromobilität: Fabriqué en France: Wie Paris den Verkauf von E-Autos vorantreibt",
@@ -21,7 +43,7 @@
       "published_at": "2026-12-29T13:16:54Z",
       "source_id": "sueddeutsche-wirtschaft",
       "language": "de",
-      "summary": "Elektromobilität: Fabriqué en France: Wie Paris den Verkauf von E-Autos vorantreibt Das Modell des Sozialleasing wurde in Frankreich eingeführt, um den Absatz französischer E-Autos bei Geringverdienern zu fördern. Inzwischen läuft das Programm so gut, dass Hersteller abspringen.",
+      "summary": "Elektromobilität: Fabriqué en France: Wie Paris den Verkauf von E-Autos vorantreibt Das Modell des Sozialleasings wurde in Frankreich eingeführt, um den Absatz französischer E-Autos bei Geringverdienern zu fördern. Inzwischen läuft das Programm so gut, dass Hersteller abspringen.",
       "tags": [],
       "regions": []
     },
@@ -4616,28 +4638,6 @@
       "source_id": "rnd-wirtschaft",
       "language": "de",
       "summary": "Tesla mit Gewinneinbruch und stagnierendem Umsatz Elon Musk will Tesla auf Roboter und Robotaxis ausrichten. Aktuell muss das Geld aber noch mit dem Verkauf von Elektroautos verdient werden – und da gab es zuletzt Rückgänge.",
-      "tags": [],
-      "regions": []
-    },
-    {
-      "id": "f28ebaaddd9353f54fbc4ab5",
-      "title": "Elektroautos: Tesla mit Gewinneinbruch und stagnierendem Umsatz",
-      "url": "https://www.volksfreund.de/nachrichten/wirtschaft/tesla-mit-gewinneinbruch-und-stagnierendem-umsatz_aid-156997095",
-      "published_at": "2026-10-21T20:41:22Z",
-      "source_id": "volksfreund",
-      "language": "de",
-      "summary": "Elektroautos: Tesla mit Gewinneinbruch und stagnierendem Umsatz Elon Musk will Tesla auf Roboter und Robotaxis ausrichten. Aktuell muss das Geld aber noch mit dem Verkauf von Elektroautos verdient werden - und da gab es zuletzt Rückgänge.",
-      "tags": [],
-      "regions": []
-    },
-    {
-      "id": "f44db16975dff434aae7f53b",
-      "title": "Verbrauch von E-Autos: Wahre Werte",
-      "url": "https://www.faz.net/aktuell/technik-motor/elektromobilitaet/verbrauch-reichweite-und-ladeleistung-von-elektroautos-im-vergleich-201311776.html",
-      "published_at": "2026-10-21T13:06:18Z",
-      "source_id": "faz-aktuell",
-      "language": "de",
-      "summary": "Verbrauch von E-Autos: Wahre Werte Das Elektroauto fährt weit, verbraucht wenig, lädt schnell. In der Werbung, unter Idealbedingungen. Die Realität zeigen unsere Fahrberichte. Wir haben einige ausgewertet.",
       "tags": [],
       "regions": []
     }
