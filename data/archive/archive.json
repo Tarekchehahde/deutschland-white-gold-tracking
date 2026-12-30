@@ -2,6 +2,28 @@
   "schema_version": "0.3.0",
   "articles": [
     {
+      "id": "f511ad217c7819caa98f2523",
+      "title": "Jahresrückblick 2026: Fraunhofer-Simulation zeigt, Batteriespeicher könnten EEG-Förderbedarf stark senken",
+      "url": "https://www.pv-magazine.de/2026/12/30/jahresrueckblick-2026-fraunhofer-simulation-zeigt-batteriespeicher-koennten-eeg-foerderbedarf-stark-senken/",
+      "published_at": "2026-12-30T09:37:00Z",
+      "source_id": "pv-magazine-de",
+      "language": "de",
+      "summary": "Jahresrückblick 2026: Fraunhofer-Simulation zeigt, Batteriespeicher könnten EEG-Förderbedarf stark senken Eine Simulation des Fraunhofer ISE zeigt, dass zusätzliche 20 Gigawatt Speicherleistung die Zahl der Stunden mit negativen Strompreisen verglichen mit 2025 mehr als halbieren würden. Der Marktwert Solar stiege um gut ein Drittel. In der Folge würde der EEG-Förderbedarf rechnerisch um bis zu 1,",
+      "tags": [],
+      "regions": []
+    },
+    {
+      "id": "bf4085b4af7716769a306751",
+      "title": "Elektrische Türöffner: US-Behörde weitet Türgriff-Untersuchung auf 3,7 Millionen Teslas aus",
+      "url": "https://www.golem.de/news/elektrische-tueroeffner-us-behoerde-weitet-tuergriff-untersuchung-auf-3-7-millionen-teslas-aus-2612-216825.html",
+      "published_at": "2026-12-30T08:27:02Z",
+      "source_id": "golem-rss",
+      "language": "de",
+      "summary": "Elektrische Türöffner: US-Behörde weitet Türgriff-Untersuchung auf 3,7 Millionen Teslas aus Tesla könnte Probleme wegen seiner elektrischen Türöffner bekommen: Im Zweifel lassen sich die Türen von außen nur mit externem Strom öffnen. ( Tesla , Elektroauto )",
+      "tags": [],
+      "regions": []
+    },
+    {
       "id": "69aec3eab49d806eb5ca0e1e",
       "title": "Akkuprobleme: Wie Tesla seine Autobatterien überwacht",
       "url": "https://www.golem.de/news/akkuprobleme-wie-tesla-seine-autobatterien-ueberwacht-2612-216820.html",
