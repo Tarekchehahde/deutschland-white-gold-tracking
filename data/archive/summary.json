@@ -1,8 +1,8 @@
 {
   "schema_version": "0.3.0",
-  "generated_at_utc": "2026-12-29T23:41:42Z",
+  "generated_at_utc": "2026-12-30T12:50:07Z",
   "archive_article_cap": 3500,
-  "total_in_archive": 1262,
+  "total_in_archive": 1264,
   "articles_per_month": {
     "2026-05": 100,
     "2026-06": 162,
@@ -11,9 +11,31 @@
     "2026-09": 175,
     "2026-10": 176,
     "2026-11": 180,
-    "2026-12": 174
+    "2026-12": 176
   },
   "recent_for_ui": [
+    {
+      "id": "f511ad217c7819caa98f2523",
+      "title": "Jahresrückblick 2026: Fraunhofer-Simulation zeigt, Batteriespeicher könnten EEG-Förderbedarf stark senken",
+      "url": "https://www.pv-magazine.de/2026/12/30/jahresrueckblick-2026-fraunhofer-simulation-zeigt-batteriespeicher-koennten-eeg-foerderbedarf-stark-senken/",
+      "published_at": "2026-12-30T09:37:00Z",
+      "source_id": "pv-magazine-de",
+      "language": "de",
+      "summary": "Jahresrückblick 2026: Fraunhofer-Simulation zeigt, Batteriespeicher könnten EEG-Förderbedarf stark senken Eine Simulation des Fraunhofer ISE zeigt, dass zusätzliche 20 Gigawatt Speicherleistung die Zahl der Stunden mit negativen Strompreisen verglichen mit 2025 mehr als halbieren würden. Der Marktwert Solar stiege um gut ein Drittel. In der Folge würde der EEG-Förderbedarf rechnerisch um bis zu 1,",
+      "tags": [],
+      "regions": []
+    },
+    {
+      "id": "bf4085b4af7716769a306751",
+      "title": "Elektrische Türöffner: US-Behörde weitet Türgriff-Untersuchung auf 3,7 Millionen Teslas aus",
+      "url": "https://www.golem.de/news/elektrische-tueroeffner-us-behoerde-weitet-tuergriff-untersuchung-auf-3-7-millionen-teslas-aus-2612-216825.html",
+      "published_at": "2026-12-30T08:27:02Z",
+      "source_id": "golem-rss",
+      "language": "de",
+      "summary": "Elektrische Türöffner: US-Behörde weitet Türgriff-Untersuchung auf 3,7 Millionen Teslas aus Tesla könnte Probleme wegen seiner elektrischen Türöffner bekommen: Im Zweifel lassen sich die Türen von außen nur mit externem Strom öffnen. ( Tesla , Elektroauto )",
+      "tags": [],
+      "regions": []
+    },
     {
       "id": "69aec3eab49d806eb5ca0e1e",
       "title": "Akkuprobleme: Wie Tesla seine Autobatterien überwacht",
@@ -4616,28 +4638,6 @@
       "source_id": "faz-aktuell",
       "language": "de",
       "summary": "Abhängigkeit von China: Merz fordert EU-Vorräte für kritische Rohstoffe Bundeskanzler Friedrich Merz warnt vor Chinas Griff auf Seltene Erden und wirbt für EU-Reserven. Ein neues Zentrum soll Lagerbestände aufbauen und Engpässe abfedern.",
-      "tags": [],
-      "regions": []
-    },
-    {
-      "id": "3a2f9e458fa4c05d75cbfdcb",
-      "title": "Stromversorgung: Eine halbe Million neuer Batteriespeicher treiben Energiewende voran",
-      "url": "https://rp-online.de/wirtschaft/stromversorgung-eine-halbe-million-neuer-batteriespeicher-in-deutschland_aid-157016835",
-      "published_at": "2026-10-22T02:14:00Z",
-      "source_id": "rp-online-wirtschaft",
-      "language": "de",
-      "summary": "Stromversorgung: Eine halbe Million neuer Batteriespeicher treiben Energiewende voran Die Dunkelflaute schreckt niemanden mehr, wenn der Strom in Batterien lagert. Deutschland hat seine Speicherkapazität gegenüber 2025 fast verdoppelt. Vor allem eine Sorte Batteriespeicher boomt.",
-      "tags": [],
-      "regions": []
-    },
-    {
-      "id": "adaba900def0c16538b1af62",
-      "title": "Tesla mit Gewinneinbruch und stagnierendem Umsatz",
-      "url": "https://www.rnd.de/wirtschaft/tesla-mit-gewinneinbruch-und-stagnierendem-umsatz-Z47SKRML45DY7A42H3JHMNPWFY.html",
-      "published_at": "2026-10-21T22:08:13Z",
-      "source_id": "rnd-wirtschaft",
-      "language": "de",
-      "summary": "Tesla mit Gewinneinbruch und stagnierendem Umsatz Elon Musk will Tesla auf Roboter und Robotaxis ausrichten. Aktuell muss das Geld aber noch mit dem Verkauf von Elektroautos verdient werden – und da gab es zuletzt Rückgänge.",
       "tags": [],
       "regions": []
     }
