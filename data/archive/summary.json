@@ -1,8 +1,8 @@
 {
   "schema_version": "0.3.0",
-  "generated_at_utc": "2026-12-30T12:50:07Z",
+  "generated_at_utc": "2026-12-30T23:39:12Z",
   "archive_article_cap": 3500,
-  "total_in_archive": 1264,
+  "total_in_archive": 1266,
   "articles_per_month": {
     "2026-05": 100,
     "2026-06": 162,
@@ -11,9 +11,33 @@
     "2026-09": 175,
     "2026-10": 176,
     "2026-11": 180,
-    "2026-12": 176
+    "2026-12": 178
   },
   "recent_for_ui": [
+    {
+      "id": "72937a26a8300967c8671fc1",
+      "title": "London besteuert E-Autos: Was tun, wenn die Mineralölsteuer nicht mehr fließt?",
+      "url": "https://www.faz.net/aktuell/wirtschaft/grossbritannien-besteuert-elektroautos-was-tun-wenn-die-mineraloelsteuer-nicht-mehr-fliesst-201745316.html",
+      "published_at": "2026-12-30T17:03:02Z",
+      "source_id": "faz-aktuell",
+      "language": "de",
+      "summary": "London besteuert E-Autos: Was tun, wenn die Mineralölsteuer nicht mehr fließt? Großbritannien führt als erstes großes europäisches Land eine Steuer für Elektroautos ein: Sie beträgt drei Pence je Meile. Die Branche schreit auf, Europas Finanzminister sind neugierig. Doch der Teufel steckt im Detail.",
+      "tags": [
+        "politik"
+      ],
+      "regions": []
+    },
+    {
+      "id": "f177dfd9b197561d44ecd44b",
+      "title": "Jahresrückblick 2026: Langzeit-Batteriespeicher können günstiger als Gaskraftwerke zur Versorgungssicherheit beitragen",
+      "url": "https://www.pv-magazine.de/2026/12/30/jahresrueckblick-2026-langzeit-batteriespeicher-koennen-guenstiger-als-gaskraftwerke-zur-versorgungssicherheit-beitragen/",
+      "published_at": "2026-12-30T13:38:00Z",
+      "source_id": "pv-magazine-de",
+      "language": "de",
+      "summary": "Jahresrückblick 2026: Langzeit-Batteriespeicher können günstiger als Gaskraftwerke zur Versorgungssicherheit beitragen LCP Delta hat in einer Studie analysiert, welchen Beitrag Langzeit-Batteriespeicher innerhalb der Kapazitätsausschreibungen zur Versorgungssicherheit leisten können. Dabei geht es auch um den wirtschaftlichen Vergleich mit Gaskraftwerken und letztendlich die entstehenden Kosten fü",
+      "tags": [],
+      "regions": []
+    },
     {
       "id": "f511ad217c7819caa98f2523",
       "title": "Jahresrückblick 2026: Fraunhofer-Simulation zeigt, Batteriespeicher könnten EEG-Förderbedarf stark senken",
@@ -4616,28 +4640,6 @@
       "source_id": "golem-rss",
       "language": "de",
       "summary": "Neuzulassungen: E-Autos holen in der EU 22,7 Prozent Marktanteil Elektroautos kommen in der EU auf 22,7 Prozent Marktanteil. Benziner und Diesel verlieren jeweils rund 19 Prozent. ( Auto , Elektroauto )",
-      "tags": [],
-      "regions": []
-    },
-    {
-      "id": "df31531e0ca96c245c79157d",
-      "title": "„Das größte Produkt auf der Welt“: Musk schwärmt nach Tesla-Gewinneinbruch von Robotern",
-      "url": "https://rp-online.de/digitales/musk-schwaermt-nach-tesla-gewinneinbruch-von-robotern_aid-157018607",
-      "published_at": "2026-10-22T06:04:00Z",
-      "source_id": "rp-online-wirtschaft",
-      "language": "de",
-      "summary": "„Das größte Produkt auf der Welt“: Musk schwärmt nach Tesla-Gewinneinbruch von Robotern Elon Musk will Tesla auf Roboter und Robotaxis ausrichten. Aktuell muss das Geld aber noch mit dem Verkauf von Elektroautos verdient werden - und da gab es zuletzt Rückgänge.",
-      "tags": [],
-      "regions": []
-    },
-    {
-      "id": "367cff8781f7097a7606a7af",
-      "title": "Abhängigkeit von China: Merz fordert EU-Vorräte für kritische Rohstoffe",
-      "url": "https://www.faz.net/premium/weltwirtschaft/klima-ressourcen/abhaengigkeit-von-china-friedrich-merz-fordert-eu-vorraete-fuer-seltene-erden-accg-201609187.html",
-      "published_at": "2026-10-22T04:50:00Z",
-      "source_id": "faz-aktuell",
-      "language": "de",
-      "summary": "Abhängigkeit von China: Merz fordert EU-Vorräte für kritische Rohstoffe Bundeskanzler Friedrich Merz warnt vor Chinas Griff auf Seltene Erden und wirbt für EU-Reserven. Ein neues Zentrum soll Lagerbestände aufbauen und Engpässe abfedern.",
       "tags": [],
       "regions": []
     }
