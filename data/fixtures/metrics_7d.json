@@ -1,12 +1,13 @@
 {
   "schema_version": "0.2.0",
   "articles_per_day": {
-    "2026-12-28": 1,
-    "2026-12-29": 4,
-    "2026-12-30": 2
+    "2026-12-29": 1,
+    "2026-12-30": 4
   },
-  "tag_counts": {},
+  "tag_counts": {
+    "politik": 1
+  },
   "by_source_category": {
-    "national": 7
+    "national": 5
   }
 }

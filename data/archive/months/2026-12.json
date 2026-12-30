@@ -1,8 +1,32 @@
 {
   "schema_version": "0.3.0",
   "month": "2026-12",
-  "article_count": 176,
+  "article_count": 178,
   "articles": [
+    {
+      "id": "72937a26a8300967c8671fc1",
+      "title": "London besteuert E-Autos: Was tun, wenn die Mineralölsteuer nicht mehr fließt?",
+      "url": "https://www.faz.net/aktuell/wirtschaft/grossbritannien-besteuert-elektroautos-was-tun-wenn-die-mineraloelsteuer-nicht-mehr-fliesst-201745316.html",
+      "published_at": "2026-12-30T17:03:02Z",
+      "source_id": "faz-aktuell",
+      "language": "de",
+      "summary": "London besteuert E-Autos: Was tun, wenn die Mineralölsteuer nicht mehr fließt? Großbritannien führt als erstes großes europäisches Land eine Steuer für Elektroautos ein: Sie beträgt drei Pence je Meile. Die Branche schreit auf, Europas Finanzminister sind neugierig. Doch der Teufel steckt im Detail.",
+      "tags": [
+        "politik"
+      ],
+      "regions": []
+    },
+    {
+      "id": "f177dfd9b197561d44ecd44b",
+      "title": "Jahresrückblick 2026: Langzeit-Batteriespeicher können günstiger als Gaskraftwerke zur Versorgungssicherheit beitragen",
+      "url": "https://www.pv-magazine.de/2026/12/30/jahresrueckblick-2026-langzeit-batteriespeicher-koennen-guenstiger-als-gaskraftwerke-zur-versorgungssicherheit-beitragen/",
+      "published_at": "2026-12-30T13:38:00Z",
+      "source_id": "pv-magazine-de",
+      "language": "de",
+      "summary": "Jahresrückblick 2026: Langzeit-Batteriespeicher können günstiger als Gaskraftwerke zur Versorgungssicherheit beitragen LCP Delta hat in einer Studie analysiert, welchen Beitrag Langzeit-Batteriespeicher innerhalb der Kapazitätsausschreibungen zur Versorgungssicherheit leisten können. Dabei geht es auch um den wirtschaftlichen Vergleich mit Gaskraftwerken und letztendlich die entstehenden Kosten fü",
+      "tags": [],
+      "regions": []
+    },
     {
       "id": "f511ad217c7819caa98f2523",
       "title": "Jahresrückblick 2026: Fraunhofer-Simulation zeigt, Batteriespeicher könnten EEG-Förderbedarf stark senken",

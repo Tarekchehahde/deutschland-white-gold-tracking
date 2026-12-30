@@ -2,6 +2,30 @@
   "schema_version": "0.2.0",
   "articles": [
     {
+      "id": "72937a26a8300967c8671fc1",
+      "title": "London besteuert E-Autos: Was tun, wenn die Mineralölsteuer nicht mehr fließt?",
+      "url": "https://www.faz.net/aktuell/wirtschaft/grossbritannien-besteuert-elektroautos-was-tun-wenn-die-mineraloelsteuer-nicht-mehr-fliesst-201745316.html",
+      "published_at": "2026-12-30T17:03:02Z",
+      "source_id": "faz-aktuell",
+      "language": "de",
+      "summary": "London besteuert E-Autos: Was tun, wenn die Mineralölsteuer nicht mehr fließt? Großbritannien führt als erstes großes europäisches Land eine Steuer für Elektroautos ein: Sie beträgt drei Pence je Meile. Die Branche schreit auf, Europas Finanzminister sind neugierig. Doch der Teufel steckt im Detail.",
+      "tags": [
+        "politik"
+      ],
+      "regions": []
+    },
+    {
+      "id": "f177dfd9b197561d44ecd44b",
+      "title": "Jahresrückblick 2026: Langzeit-Batteriespeicher können günstiger als Gaskraftwerke zur Versorgungssicherheit beitragen",
+      "url": "https://www.pv-magazine.de/2026/12/30/jahresrueckblick-2026-langzeit-batteriespeicher-koennen-guenstiger-als-gaskraftwerke-zur-versorgungssicherheit-beitragen/",
+      "published_at": "2026-12-30T13:38:00Z",
+      "source_id": "pv-magazine-de",
+      "language": "de",
+      "summary": "Jahresrückblick 2026: Langzeit-Batteriespeicher können günstiger als Gaskraftwerke zur Versorgungssicherheit beitragen LCP Delta hat in einer Studie analysiert, welchen Beitrag Langzeit-Batteriespeicher innerhalb der Kapazitätsausschreibungen zur Versorgungssicherheit leisten können. Dabei geht es auch um den wirtschaftlichen Vergleich mit Gaskraftwerken und letztendlich die entstehenden Kosten fü",
+      "tags": [],
+      "regions": []
+    },
+    {
       "id": "f511ad217c7819caa98f2523",
       "title": "Jahresrückblick 2026: Fraunhofer-Simulation zeigt, Batteriespeicher könnten EEG-Förderbedarf stark senken",
       "url": "https://www.pv-magazine.de/2026/12/30/jahresrueckblick-2026-fraunhofer-simulation-zeigt-batteriespeicher-koennten-eeg-foerderbedarf-stark-senken/",
@@ -31,50 +55,6 @@
       "source_id": "golem-rss",
       "language": "de",
       "summary": "Akkuprobleme: Wie Tesla seine Autobatterien überwacht Der VW-Hacker Felix Domke hat nach einem Akkuproblem die Software seines Teslas analysiert. Gab es angebliche Selbstheilung wirklich? Ein Bericht von Friedhelm Greis ( Tesla , Elektroauto )",
-      "tags": [],
-      "regions": []
-    },
-    {
-      "id": "767bfd15904a8c6e5c03a7fd",
-      "title": "Jahresrückblick 2026: FCA-Rechner – je nach Modell sinken Batteriespeicher-Erlöse bis zu 29 Prozent",
-      "url": "https://www.pv-magazine.de/2026/12/29/jahresrueckblick-2026-fca-rechner-je-nach-modell-sinken-batteriespeicher-erloese-bis-zu-29-prozent/",
-      "published_at": "2026-12-29T15:27:00Z",
-      "source_id": "pv-magazine-de",
-      "language": "de",
-      "summary": "Jahresrückblick 2026: FCA-Rechner – je nach Modell sinken Batteriespeicher-Erlöse bis zu 29 Prozent Die Plattform „Regelleistung Online“ hat verschiedene Modelle flexibler Netzanschlussvereinbarungen und ihre Auswirkungen auf die Erlöse für Batteriespeicher berechnet. Bei 2-Stunden-Speichern können die Erlöse um 15 bis 29 Prozent niedriger ausfallen; bei 4-Stunden-Speichern sind es aktuell eher zw",
-      "tags": [],
-      "regions": []
-    },
-    {
-      "id": "871b590b1c9b446df8c6aa9b",
-      "title": "Balkonkraftwerke: Lohnt sich ein Stromspeicher für mein Balkonkraftwerk?",
-      "url": "https://www.zeit.de/wirtschaft/2026-12/balkonkraftwerke-batteriespeicher-private-haushalte-stromkosten",
-      "published_at": "2026-12-29T11:03:35Z",
-      "source_id": "zeit-wirtschaft",
-      "language": "de",
-      "summary": "Balkonkraftwerke: Lohnt sich ein Stromspeicher für mein Balkonkraftwerk? Viele Balkonkraftwerke erzeugen mehr Solarstrom als nötig. Mit einem kleinen Speicher lässt er sich sichern. Das rechnet sich nur nicht immer.",
-      "tags": [],
-      "regions": []
-    },
-    {
-      "id": "b04874f29bacf92741812f30",
-      "title": "VW ID.Up: Volkswagen bestätigt Namen des Einstiegsstromers",
-      "url": "https://www.golem.de/news/vw-id-up-volkswagen-bestaetigt-namen-des-einstiegsstromers-2612-216797.html",
-      "published_at": "2026-12-29T11:00:02Z",
-      "source_id": "golem-rss",
-      "language": "de",
-      "summary": "VW ID.Up: Volkswagen bestätigt Namen des Einstiegsstromers Der ID.Up soll 2027 auf den Markt kommen. Bislang nennt VW nur den Namen, weitere Details folgen in Kürze. ( Volkswagen ID. , Elektroauto )",
-      "tags": [],
-      "regions": []
-    },
-    {
-      "id": "64d8141c5dca4c5361a61c15",
-      "title": "Elektroautos: Warum Schnellladen unausweichlich ist",
-      "url": "https://www.heise.de/meinung/Pro-Schnellladefaehigkeit-Fortschritt-laesst-sich-nicht-verhindern-11547334.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "published_at": "2026-12-28T06:33:00Z",
-      "source_id": "heise-news",
-      "language": "de",
-      "summary": "Elektroautos: Warum Schnellladen unausweichlich ist E-Autos laden immer schneller: Christoph M. Schwarzer kommentiert, warum dieser Trend unausweichlich ist und was er für Infrastruktur und Ölkonzerne bedeutet.",
       "tags": [],
       "regions": []
     }
