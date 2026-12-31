@@ -2,6 +2,89 @@
   "schema_version": "0.3.0",
   "articles": [
     {
+      "id": "b8182eaad164906771585c5f",
+      "title": "Jahresrückblick 2026: Made in Europe: Sungrow baut seine erste europäische Fabrik in Polen",
+      "url": "https://www.pv-magazine.de/2026/12/31/jahresrueckblick-2026-made-in-europe-sungrow-baut-seine-erste-europaeische-fabrik-in-polen/",
+      "published_at": "2026-12-31T11:26:00Z",
+      "source_id": "pv-magazine-de",
+      "language": "de",
+      "summary": "Jahresrückblick 2026: Made in Europe: Sungrow baut seine erste europäische Fabrik in Polen Sungrow investiert 230 Millionen Euro in seine erste europäische Fabrik. Im niederschlesischen Wałbrzych sollen Wechselrichter und Batteriespeicher produziert werden. Dieser Artikel wurde erstmals am 5. 2. 2026 veröffentlicht. Er ist Teil des pv magazine-Jahresrückblicks 2026.",
+      "tags": [
+        "industrie"
+      ],
+      "regions": []
+    },
+    {
+      "id": "f2dc34bd51d2b1551edd6de5",
+      "title": "Jahresrückblick 2026: Neue und mehr Testsieger bei der „Stromspeicher-Inspektion“ 2026: Fox ESS, SMA, SAX Power, Kostal und BYD überzeugen mit hoher Effizienz",
+      "url": "https://www.pv-magazine.de/2026/12/31/neue-und-mehr-testsieger-bei-der-stromspeicher-inspektion-2026-fox-ess-sma-sax-power-kostal-und-byd-ueberzeugen-mit-hoher-effizienz/",
+      "published_at": "2026-12-31T10:13:00Z",
+      "source_id": "pv-magazine-de",
+      "language": "de",
+      "summary": "Jahresrückblick 2026: Neue und mehr Testsieger bei der „Stromspeicher-Inspektion“ 2026: Fox ESS, SMA, SAX Power, Kostal und BYD überzeugen mit hoher Effizienz Zwölf Photovoltaik-Speicher mit fünf oder zehn Kilowatt gingen in den Vergleich, darunter einige neue Produkte, die alle die Effizienzklasse A erreichten. Die Bedeutung von effizienten Batteriespeichern unterstreicht eine neue Untersuchung, ",
+      "tags": [],
+      "regions": []
+    },
+    {
+      "id": "b1defc0304a551acf5edf9df",
+      "title": "Mehr als 800.000 Elektroautos 2026 in Deutschland neu zugelassen",
+      "url": "https://www.pfalz-express.de/mehr-als-800-000-elektroautos-2026-in-deutschland-neu-zugelassen/",
+      "published_at": "2026-12-31T10:09:39Z",
+      "source_id": "pfalz-express",
+      "language": "de",
+      "summary": "Mehr als 800.000 Elektroautos 2026 in Deutschland neu zugelassen Berlin &#8211; Die Zahl der neu zugelassenen Elektroautos in Deutschland hat 2026 nach Angaben von Bundesverkehrsminister Steffen Bilger (CDU) einen Rekordwert erreicht. &#8222;Insgesamt wurden in Deutschland mehr als 800.000 reine Elektroautos neu zugelassen &#8211; so viele wie noch nie&#8220;, sagte der CDU-Politiker dem &#8222;Kö",
+      "tags": [
+        "politik"
+      ],
+      "regions": []
+    },
+    {
+      "id": "0c2bcee6e2fdc507cc7669ad",
+      "title": "BGH-Urteil: Lange Lieferzeit rechtfertigt keinen teureren Tesla nach Unfall",
+      "url": "https://www.golem.de/news/bgh-urteil-lange-lieferzeit-rechtfertigt-keinen-teureren-tesla-nach-unfall-2612-216848.html",
+      "published_at": "2026-12-31T09:54:01Z",
+      "source_id": "golem-rss",
+      "language": "de",
+      "summary": "BGH-Urteil: Lange Lieferzeit rechtfertigt keinen teureren Tesla nach Unfall Neuer Tesla kaputt, baugleicher Ersatz erst in Monaten lieferbar: Wer sich dann für ein teureres Modell entscheidet, bleibt auf dem Aufpreis sitzen. ( Tesla , Elektroauto )",
+      "tags": [],
+      "regions": []
+    },
+    {
+      "id": "fc0cdcf9c512a0feefee5d44",
+      "title": "Jahresrückblick 2026: Natrium-Ionen-Batteriezellen nähern sich der Kostenparität mit Lithium-Eisenphosphat",
+      "url": "https://www.pv-magazine.de/2026/12/31/jahresrueckblick-2026-natrium-ionen-batteriezellen-naehern-sich-der-kostenparitaet-mit-lithium-eisenphosphat/",
+      "published_at": "2026-12-31T07:33:00Z",
+      "source_id": "pv-magazine-de",
+      "language": "de",
+      "summary": "Jahresrückblick 2026: Natrium-Ionen-Batteriezellen nähern sich der Kostenparität mit Lithium-Eisenphosphat Auf Zellenebene haben Natrium-Ionen-Batteriespeicher die Kostenparität mit der Lithium-Eisenphosphat-Technologie fast erreicht, wobei weltweit Lieferverträge über 70 Gigawattstunden abgeschlossen wurden. Trotz höherer Anschaffungskosten könnten sie laut Wood Mackenzie über einen Zeitraum von ",
+      "tags": [],
+      "regions": []
+    },
+    {
+      "id": "3e651246d1987a38bec63c03",
+      "title": "Verkehr: Jeder vierte Neuwagen war 2026 ein Elektroauto",
+      "url": "https://www.sueddeutsche.de/wirtschaft/zulassung-rekord-elektro-praemie-automarkt-li.3603226",
+      "published_at": "2026-12-31T04:24:24Z",
+      "source_id": "sueddeutsche-wirtschaft",
+      "language": "de",
+      "summary": "Verkehr: Jeder vierte Neuwagen war 2026 ein Elektroauto 800 000 neue Elektroautos: Bundesverkehrsminister Steffen Bilger spricht von einem Zulassungsrekord. Auch die Lade-Infrastruktur soll weiter wachsen.",
+      "tags": [
+        "politik"
+      ],
+      "regions": []
+    },
+    {
+      "id": "b308d0ce3e6b744fe9164381",
+      "title": "Deutschland: Mehr als 800.000 neue Elektroautos 2026 zugelassen",
+      "url": "https://www.spiegel.de/mobilitaet/auto/mehr-als-800-000-neue-elektroautos-2026-zugelassen-a-6698de40-453a-4766-a896-9d63b11bbf59",
+      "published_at": "2026-12-31T02:39:00Z",
+      "source_id": "spiegel-schlagzeilen",
+      "language": "de",
+      "summary": "Deutschland: Mehr als 800.000 neue Elektroautos 2026 zugelassen Jedes vierte in diesem Jahr in Deutschland zugelassene Auto war rein elektrisch. Eine Umfrage enthüllt, was hinter dem Boom der E-Mobilität steckt.",
+      "tags": [],
+      "regions": []
+    },
+    {
       "id": "72937a26a8300967c8671fc1",
       "title": "London besteuert E-Autos: Was tun, wenn die Mineralölsteuer nicht mehr fließt?",
       "url": "https://www.faz.net/aktuell/wirtschaft/grossbritannien-besteuert-elektroautos-was-tun-wenn-die-mineraloelsteuer-nicht-mehr-fliesst-201745316.html",

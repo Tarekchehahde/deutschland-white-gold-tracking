@@ -1,8 +1,8 @@
 {
   "schema_version": "0.3.0",
-  "generated_at_utc": "2026-12-30T23:39:12Z",
+  "generated_at_utc": "2026-12-31T13:05:16Z",
   "archive_article_cap": 3500,
-  "total_in_archive": 1266,
+  "total_in_archive": 1273,
   "articles_per_month": {
     "2026-05": 100,
     "2026-06": 162,
@@ -11,9 +11,92 @@
     "2026-09": 175,
     "2026-10": 176,
     "2026-11": 180,
-    "2026-12": 178
+    "2026-12": 185
   },
   "recent_for_ui": [
+    {
+      "id": "b8182eaad164906771585c5f",
+      "title": "Jahresrückblick 2026: Made in Europe: Sungrow baut seine erste europäische Fabrik in Polen",
+      "url": "https://www.pv-magazine.de/2026/12/31/jahresrueckblick-2026-made-in-europe-sungrow-baut-seine-erste-europaeische-fabrik-in-polen/",
+      "published_at": "2026-12-31T11:26:00Z",
+      "source_id": "pv-magazine-de",
+      "language": "de",
+      "summary": "Jahresrückblick 2026: Made in Europe: Sungrow baut seine erste europäische Fabrik in Polen Sungrow investiert 230 Millionen Euro in seine erste europäische Fabrik. Im niederschlesischen Wałbrzych sollen Wechselrichter und Batteriespeicher produziert werden. Dieser Artikel wurde erstmals am 5. 2. 2026 veröffentlicht. Er ist Teil des pv magazine-Jahresrückblicks 2026.",
+      "tags": [
+        "industrie"
+      ],
+      "regions": []
+    },
+    {
+      "id": "f2dc34bd51d2b1551edd6de5",
+      "title": "Jahresrückblick 2026: Neue und mehr Testsieger bei der „Stromspeicher-Inspektion“ 2026: Fox ESS, SMA, SAX Power, Kostal und BYD überzeugen mit hoher Effizienz",
+      "url": "https://www.pv-magazine.de/2026/12/31/neue-und-mehr-testsieger-bei-der-stromspeicher-inspektion-2026-fox-ess-sma-sax-power-kostal-und-byd-ueberzeugen-mit-hoher-effizienz/",
+      "published_at": "2026-12-31T10:13:00Z",
+      "source_id": "pv-magazine-de",
+      "language": "de",
+      "summary": "Jahresrückblick 2026: Neue und mehr Testsieger bei der „Stromspeicher-Inspektion“ 2026: Fox ESS, SMA, SAX Power, Kostal und BYD überzeugen mit hoher Effizienz Zwölf Photovoltaik-Speicher mit fünf oder zehn Kilowatt gingen in den Vergleich, darunter einige neue Produkte, die alle die Effizienzklasse A erreichten. Die Bedeutung von effizienten Batteriespeichern unterstreicht eine neue Untersuchung, ",
+      "tags": [],
+      "regions": []
+    },
+    {
+      "id": "b1defc0304a551acf5edf9df",
+      "title": "Mehr als 800.000 Elektroautos 2026 in Deutschland neu zugelassen",
+      "url": "https://www.pfalz-express.de/mehr-als-800-000-elektroautos-2026-in-deutschland-neu-zugelassen/",
+      "published_at": "2026-12-31T10:09:39Z",
+      "source_id": "pfalz-express",
+      "language": "de",
+      "summary": "Mehr als 800.000 Elektroautos 2026 in Deutschland neu zugelassen Berlin &#8211; Die Zahl der neu zugelassenen Elektroautos in Deutschland hat 2026 nach Angaben von Bundesverkehrsminister Steffen Bilger (CDU) einen Rekordwert erreicht. &#8222;Insgesamt wurden in Deutschland mehr als 800.000 reine Elektroautos neu zugelassen &#8211; so viele wie noch nie&#8220;, sagte der CDU-Politiker dem &#8222;Kö",
+      "tags": [
+        "politik"
+      ],
+      "regions": []
+    },
+    {
+      "id": "0c2bcee6e2fdc507cc7669ad",
+      "title": "BGH-Urteil: Lange Lieferzeit rechtfertigt keinen teureren Tesla nach Unfall",
+      "url": "https://www.golem.de/news/bgh-urteil-lange-lieferzeit-rechtfertigt-keinen-teureren-tesla-nach-unfall-2612-216848.html",
+      "published_at": "2026-12-31T09:54:01Z",
+      "source_id": "golem-rss",
+      "language": "de",
+      "summary": "BGH-Urteil: Lange Lieferzeit rechtfertigt keinen teureren Tesla nach Unfall Neuer Tesla kaputt, baugleicher Ersatz erst in Monaten lieferbar: Wer sich dann für ein teureres Modell entscheidet, bleibt auf dem Aufpreis sitzen. ( Tesla , Elektroauto )",
+      "tags": [],
+      "regions": []
+    },
+    {
+      "id": "fc0cdcf9c512a0feefee5d44",
+      "title": "Jahresrückblick 2026: Natrium-Ionen-Batteriezellen nähern sich der Kostenparität mit Lithium-Eisenphosphat",
+      "url": "https://www.pv-magazine.de/2026/12/31/jahresrueckblick-2026-natrium-ionen-batteriezellen-naehern-sich-der-kostenparitaet-mit-lithium-eisenphosphat/",
+      "published_at": "2026-12-31T07:33:00Z",
+      "source_id": "pv-magazine-de",
+      "language": "de",
+      "summary": "Jahresrückblick 2026: Natrium-Ionen-Batteriezellen nähern sich der Kostenparität mit Lithium-Eisenphosphat Auf Zellenebene haben Natrium-Ionen-Batteriespeicher die Kostenparität mit der Lithium-Eisenphosphat-Technologie fast erreicht, wobei weltweit Lieferverträge über 70 Gigawattstunden abgeschlossen wurden. Trotz höherer Anschaffungskosten könnten sie laut Wood Mackenzie über einen Zeitraum von ",
+      "tags": [],
+      "regions": []
+    },
+    {
+      "id": "3e651246d1987a38bec63c03",
+      "title": "Verkehr: Jeder vierte Neuwagen war 2026 ein Elektroauto",
+      "url": "https://www.sueddeutsche.de/wirtschaft/zulassung-rekord-elektro-praemie-automarkt-li.3603226",
+      "published_at": "2026-12-31T04:24:24Z",
+      "source_id": "sueddeutsche-wirtschaft",
+      "language": "de",
+      "summary": "Verkehr: Jeder vierte Neuwagen war 2026 ein Elektroauto 800 000 neue Elektroautos: Bundesverkehrsminister Steffen Bilger spricht von einem Zulassungsrekord. Auch die Lade-Infrastruktur soll weiter wachsen.",
+      "tags": [
+        "politik"
+      ],
+      "regions": []
+    },
+    {
+      "id": "b308d0ce3e6b744fe9164381",
+      "title": "Deutschland: Mehr als 800.000 neue Elektroautos 2026 zugelassen",
+      "url": "https://www.spiegel.de/mobilitaet/auto/mehr-als-800-000-neue-elektroautos-2026-zugelassen-a-6698de40-453a-4766-a896-9d63b11bbf59",
+      "published_at": "2026-12-31T02:39:00Z",
+      "source_id": "spiegel-schlagzeilen",
+      "language": "de",
+      "summary": "Deutschland: Mehr als 800.000 neue Elektroautos 2026 zugelassen Jedes vierte in diesem Jahr in Deutschland zugelassene Auto war rein elektrisch. Eine Umfrage enthüllt, was hinter dem Boom der E-Mobilität steckt.",
+      "tags": [],
+      "regions": []
+    },
     {
       "id": "72937a26a8300967c8671fc1",
       "title": "London besteuert E-Autos: Was tun, wenn die Mineralölsteuer nicht mehr fließt?",
@@ -4562,85 +4645,6 @@
       "tags": [
         "politik"
       ],
-      "regions": []
-    },
-    {
-      "id": "e2c2643f1e92f5f24873fbe2",
-      "title": "Solarmonitor 2026: Schweizer Photovoltaik-Ausbau bleibt hinter politischen Zielen zurück",
-      "url": "https://www.pv-magazine.de/2026/10/22/solarmonitor-2026-schweizer-photovoltaik-ausbau-bleibt-hinter-politischen-zielen-zurueck/",
-      "published_at": "2026-10-22T12:45:00Z",
-      "source_id": "pv-magazine-de",
-      "language": "de",
-      "summary": "Solarmonitor 2026: Schweizer Photovoltaik-Ausbau bleibt hinter politischen Zielen zurück Die Schweiz dürfte ihr Solarstromziel für 2030 unter den derzeitigen Rahmenbedingungen um rund vier Terawattstunden verfehlen. Das geht aus dem neuen Solarmonitor von Swissolar hervor. Der Branchenverband hat seine Ausbauszenarien nach dem Rückgang der Photovoltaik-Neuinstallationen überarbeitet und berücksich",
-      "tags": [],
-      "regions": []
-    },
-    {
-      "id": "037d4f742ff3fa12a351f49c",
-      "title": "ID. Unyx 08: Warum sich Volkswagens China-Auto so schlecht verkauft",
-      "url": "https://www.sueddeutsche.de/wirtschaft/vw-id-unyx-08-china-elektroauto-xpeng-li.3567047",
-      "published_at": "2026-10-22T11:45:06Z",
-      "source_id": "sueddeutsche-wirtschaft",
-      "language": "de",
-      "summary": "ID. Unyx 08: Warum sich Volkswagens China-Auto so schlecht verkauft Mit dem ID. Unyx 08 wollte VW beweisen, dass der Konzern aus seinen Fehlern gelernt hat. Doch die Verkaufszahlen des Elektroautos in China bleiben weit hinter den Erwartungen zurück. Was ist schiefgelaufen?",
-      "tags": [],
-      "regions": []
-    },
-    {
-      "id": "dc1cb616dd467f023bfeb748",
-      "title": "Autonomes Fahren: Selbstfahrassistent von Mercedes kommt nach Deutschland",
-      "url": "https://www.golem.de/news/autonomes-fahren-mercedes-bringt-fsd-konkurrenten-nach-deutschland-2610-214388.html",
-      "published_at": "2026-10-22T09:48:02Z",
-      "source_id": "golem-rss",
-      "language": "de",
-      "summary": "Autonomes Fahren: Selbstfahrassistent von Mercedes kommt nach Deutschland Mercedes-Benz' Punkt-zu-Punkt-Fahrassistent kann ab Anfang 2027 gebucht werden - inklusive kostenlosem Probemonat. ( Mercedes Benz , Elektroauto )",
-      "tags": [
-        "exploration"
-      ],
-      "regions": []
-    },
-    {
-      "id": "8959effbae4a0d58635d1ebb",
-      "title": "Elektromobilität: Tesla verdient 43 Prozent weniger, Forschungskosten steigen",
-      "url": "https://www.golem.de/news/elektromobilitaet-tesla-verdient-43-prozent-weniger-forschungskosten-steigen-2610-214380.html",
-      "published_at": "2026-10-22T08:52:02Z",
-      "source_id": "golem-rss",
-      "language": "de",
-      "summary": "Elektromobilität: Tesla verdient 43 Prozent weniger, Forschungskosten steigen Tesla hat im dritten Quartal 787 Millionen US-Dollar verdient. Der Umsatz stagniert und die Forschungskosten steigen um 69 Prozent. ( Tesla , Elektroauto )",
-      "tags": [],
-      "regions": []
-    },
-    {
-      "id": "b14cf3e81ad61d7d94f64cc1",
-      "title": "BSW-Solar: Batteriespeicher-Zubau in Deutschland erreicht in ersten neun Monaten 8,2 Gigawattstunden",
-      "url": "https://www.pv-magazine.de/2026/10/22/bsw-solar-batteriespeicher-zubau-in-deutschland-erreicht-in-ersten-neun-monaten-82-gigawattstunden/",
-      "published_at": "2026-10-22T08:36:40Z",
-      "source_id": "pv-magazine-de",
-      "language": "de",
-      "summary": "BSW-Solar: Batteriespeicher-Zubau in Deutschland erreicht in ersten neun Monaten 8,2 Gigawattstunden Die bislang im Jahr 2026 neu installierte Speicherkapazität liegt 91 Prozent über dem Vorjahreswert. Besonders stark wächst das Segment der Großspeicher. Der BSW-Solar fordert 15 Reformmaßnahmen, um den weiteren Ausbau zu beschleunigen.",
-      "tags": [],
-      "regions": []
-    },
-    {
-      "id": "4deaf59471669e1e3bb532bd",
-      "title": "EU: Elektroautos legen bei Neuzulassungen stark zu",
-      "url": "https://www.heise.de/news/E-Auto-Zulassungen-in-der-EU-steigen-deutlich-11496336.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "published_at": "2026-10-22T07:16:00Z",
-      "source_id": "heise-news",
-      "language": "de",
-      "summary": "EU: Elektroautos legen bei Neuzulassungen stark zu Batterieelektrische Autos kommen in der EU in den ersten neun Monaten 2026 auf einen Marktanteil von 22,7 Prozent, während Benziner und Diesel weiter verlieren.",
-      "tags": [],
-      "regions": []
-    },
-    {
-      "id": "9cd9542f7a8a903430936d07",
-      "title": "Neuzulassungen: E-Autos holen in der EU 22,7 Prozent Marktanteil",
-      "url": "https://www.golem.de/news/neuzulassungen-e-autos-holen-in-der-eu-22-7-prozent-marktanteil-2610-214375.html",
-      "published_at": "2026-10-22T07:13:01Z",
-      "source_id": "golem-rss",
-      "language": "de",
-      "summary": "Neuzulassungen: E-Autos holen in der EU 22,7 Prozent Marktanteil Elektroautos kommen in der EU auf 22,7 Prozent Marktanteil. Benziner und Diesel verlieren jeweils rund 19 Prozent. ( Auto , Elektroauto )",
-      "tags": [],
       "regions": []
     }
   ]
