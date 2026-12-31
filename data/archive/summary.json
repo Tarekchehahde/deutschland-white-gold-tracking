@@ -1,8 +1,8 @@
 {
   "schema_version": "0.3.0",
-  "generated_at_utc": "2026-12-31T13:05:16Z",
+  "generated_at_utc": "2026-12-31T23:37:59Z",
   "archive_article_cap": 3500,
-  "total_in_archive": 1273,
+  "total_in_archive": 1274,
   "articles_per_month": {
     "2026-05": 100,
     "2026-06": 162,
@@ -11,9 +11,20 @@
     "2026-09": 175,
     "2026-10": 176,
     "2026-11": 180,
-    "2026-12": 185
+    "2026-12": 186
   },
   "recent_for_ui": [
+    {
+      "id": "1ee8d474743ebe9e5fa54611",
+      "title": "Aiways U5: Dieser China-SUV drohte Elektroschrott zu werden – nicht mit diesem Hacker",
+      "url": "https://www.spiegel.de/netzwelt/gadgets/aiways-u5-dieser-china-suv-drohte-elektoschrott-zu-werden-nicht-mit-diesem-hacker-a-0d6e3974-577d-4d85-8fe8-71ea3f054e9b",
+      "published_at": "2026-12-31T13:14:00Z",
+      "source_id": "spiegel-schlagzeilen",
+      "language": "de",
+      "summary": "Aiways U5: Dieser China-SUV drohte Elektroschrott zu werden – nicht mit diesem Hacker Plötzlich hatten die Käufer des Elektroautos Aiways U5 ein Problem: Der Hersteller war verschwunden, Ersatzteile und Hilfe bei Softwarefehlern gab es nicht mehr. Die Rettung: Hacker »Steini« vom Chaos Computer Club.",
+      "tags": [],
+      "regions": []
+    },
     {
       "id": "b8182eaad164906771585c5f",
       "title": "Jahresrückblick 2026: Made in Europe: Sungrow baut seine erste europäische Fabrik in Polen",
@@ -4632,19 +4643,6 @@
       "language": "de",
       "summary": "Illegales Tuning: Bei manchen E-Scootern reicht ein Haken in der App Polizei und Unfallforscher warnen vor illegal getunten E-Scootern. Jugendliche verunglücken laut Landesverkehrswacht mit bis zu 80 km/h. ( Polizei , Elektromobilität )",
       "tags": [],
-      "regions": []
-    },
-    {
-      "id": "c6d0ceff4c6fe2c1fae60e3d",
-      "title": "Tesla: Echtes FSD soll 2027 kommen, diesmal wirklich",
-      "url": "https://www.golem.de/news/autonomes-fahren-tesla-macht-neue-versprechungen-zu-echtem-fsd-2610-214404.html",
-      "published_at": "2026-10-22T13:49:05Z",
-      "source_id": "golem-rss",
-      "language": "de",
-      "summary": "Tesla: Echtes FSD soll 2027 kommen, diesmal wirklich Mitte 2027 soll FSD ohne Aufsicht endlich kommen - mal wieder. Benutzen können es Tesla-Fahrer nur in Robotaxi-Zonen, auch mit einem eigenen Cybercab. ( Cybercab , Elektroauto )",
-      "tags": [
-        "politik"
-      ],
       "regions": []
     }
   ]
