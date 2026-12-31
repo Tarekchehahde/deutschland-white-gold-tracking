@@ -2,6 +2,17 @@
   "schema_version": "0.2.0",
   "articles": [
     {
+      "id": "1ee8d474743ebe9e5fa54611",
+      "title": "Aiways U5: Dieser China-SUV drohte Elektroschrott zu werden – nicht mit diesem Hacker",
+      "url": "https://www.spiegel.de/netzwelt/gadgets/aiways-u5-dieser-china-suv-drohte-elektoschrott-zu-werden-nicht-mit-diesem-hacker-a-0d6e3974-577d-4d85-8fe8-71ea3f054e9b",
+      "published_at": "2026-12-31T13:14:00Z",
+      "source_id": "spiegel-schlagzeilen",
+      "language": "de",
+      "summary": "Aiways U5: Dieser China-SUV drohte Elektroschrott zu werden – nicht mit diesem Hacker Plötzlich hatten die Käufer des Elektroautos Aiways U5 ein Problem: Der Hersteller war verschwunden, Ersatzteile und Hilfe bei Softwarefehlern gab es nicht mehr. Die Rettung: Hacker »Steini« vom Chaos Computer Club.",
+      "tags": [],
+      "regions": []
+    },
+    {
       "id": "b8182eaad164906771585c5f",
       "title": "Jahresrückblick 2026: Made in Europe: Sungrow baut seine erste europäische Fabrik in Polen",
       "url": "https://www.pv-magazine.de/2026/12/31/jahresrueckblick-2026-made-in-europe-sungrow-baut-seine-erste-europaeische-fabrik-in-polen/",
@@ -71,28 +82,6 @@
       "tags": [
         "politik"
       ],
-      "regions": []
-    },
-    {
-      "id": "b308d0ce3e6b744fe9164381",
-      "title": "Deutschland: Mehr als 800.000 neue Elektroautos 2026 zugelassen",
-      "url": "https://www.spiegel.de/mobilitaet/auto/mehr-als-800-000-neue-elektroautos-2026-zugelassen-a-6698de40-453a-4766-a896-9d63b11bbf59",
-      "published_at": "2026-12-31T02:39:00Z",
-      "source_id": "spiegel-schlagzeilen",
-      "language": "de",
-      "summary": "Deutschland: Mehr als 800.000 neue Elektroautos 2026 zugelassen Jedes vierte in diesem Jahr in Deutschland zugelassene Auto war rein elektrisch. Eine Umfrage enthüllt, was hinter dem Boom der E-Mobilität steckt.",
-      "tags": [],
-      "regions": []
-    },
-    {
-      "id": "f177dfd9b197561d44ecd44b",
-      "title": "Jahresrückblick 2026: Langzeit-Batteriespeicher können günstiger als Gaskraftwerke zur Versorgungssicherheit beitragen",
-      "url": "https://www.pv-magazine.de/2026/12/30/jahresrueckblick-2026-langzeit-batteriespeicher-koennen-guenstiger-als-gaskraftwerke-zur-versorgungssicherheit-beitragen/",
-      "published_at": "2026-12-30T13:38:00Z",
-      "source_id": "pv-magazine-de",
-      "language": "de",
-      "summary": "Jahresrückblick 2026: Langzeit-Batteriespeicher können günstiger als Gaskraftwerke zur Versorgungssicherheit beitragen LCP Delta hat in einer Studie analysiert, welchen Beitrag Langzeit-Batteriespeicher innerhalb der Kapazitätsausschreibungen zur Versorgungssicherheit leisten können. Dabei geht es auch um den wirtschaftlichen Vergleich mit Gaskraftwerken und letztendlich die entstehenden Kosten fü",
-      "tags": [],
       "regions": []
     },
     {

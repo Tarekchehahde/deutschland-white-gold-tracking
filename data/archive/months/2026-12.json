@@ -1,8 +1,19 @@
 {
   "schema_version": "0.3.0",
   "month": "2026-12",
-  "article_count": 185,
+  "article_count": 186,
   "articles": [
+    {
+      "id": "1ee8d474743ebe9e5fa54611",
+      "title": "Aiways U5: Dieser China-SUV drohte Elektroschrott zu werden – nicht mit diesem Hacker",
+      "url": "https://www.spiegel.de/netzwelt/gadgets/aiways-u5-dieser-china-suv-drohte-elektoschrott-zu-werden-nicht-mit-diesem-hacker-a-0d6e3974-577d-4d85-8fe8-71ea3f054e9b",
+      "published_at": "2026-12-31T13:14:00Z",
+      "source_id": "spiegel-schlagzeilen",
+      "language": "de",
+      "summary": "Aiways U5: Dieser China-SUV drohte Elektroschrott zu werden – nicht mit diesem Hacker Plötzlich hatten die Käufer des Elektroautos Aiways U5 ein Problem: Der Hersteller war verschwunden, Ersatzteile und Hilfe bei Softwarefehlern gab es nicht mehr. Die Rettung: Hacker »Steini« vom Chaos Computer Club.",
+      "tags": [],
+      "regions": []
+    },
     {
       "id": "b8182eaad164906771585c5f",
       "title": "Jahresrückblick 2026: Made in Europe: Sungrow baut seine erste europäische Fabrik in Polen",
