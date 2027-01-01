@@ -1,0 +1,18 @@
+{
+  "schema_version": "0.3.0",
+  "month": "2027-01",
+  "article_count": 1,
+  "articles": [
+    {
+      "id": "b16bf96f1d7215dc1f90a9f4",
+      "title": "Kritische Rohstoffe: Der Stoff, aus dem die Panzer und Raketen sind",
+      "url": "https://www.sueddeutsche.de/wirtschaft/wolfram-china-ruestungsindustrie-kritische-rohstoffe-geopolitik-li.3596135",
+      "published_at": "2027-01-01T11:11:22Z",
+      "source_id": "sueddeutsche-wirtschaft",
+      "language": "de",
+      "summary": "Kritische Rohstoffe: Der Stoff, aus dem die Panzer und Raketen sind Wolfram ist ein sehr hartes und hitzebeständiges Metall und wird deshalb im Panzer- und Raketenbau benötigt. Weil aber 80 Prozent davon aus China kommen, wird der Rohstoff immer mehr zu einem Instrument der Geopolitik.",
+      "tags": [],
+      "regions": []
+    }
+  ]
+}
