@@ -2,13 +2,13 @@
   "schema_version": "0.2.0",
   "articles": [
     {
-      "id": "1ee8d474743ebe9e5fa54611",
-      "title": "Aiways U5: Dieser China-SUV drohte Elektroschrott zu werden – nicht mit diesem Hacker",
-      "url": "https://www.spiegel.de/netzwelt/gadgets/aiways-u5-dieser-china-suv-drohte-elektoschrott-zu-werden-nicht-mit-diesem-hacker-a-0d6e3974-577d-4d85-8fe8-71ea3f054e9b",
-      "published_at": "2026-12-31T13:14:00Z",
-      "source_id": "spiegel-schlagzeilen",
+      "id": "b16bf96f1d7215dc1f90a9f4",
+      "title": "Kritische Rohstoffe: Der Stoff, aus dem die Panzer und Raketen sind",
+      "url": "https://www.sueddeutsche.de/wirtschaft/wolfram-china-ruestungsindustrie-kritische-rohstoffe-geopolitik-li.3596135",
+      "published_at": "2027-01-01T11:11:22Z",
+      "source_id": "sueddeutsche-wirtschaft",
       "language": "de",
-      "summary": "Aiways U5: Dieser China-SUV drohte Elektroschrott zu werden – nicht mit diesem Hacker Plötzlich hatten die Käufer des Elektroautos Aiways U5 ein Problem: Der Hersteller war verschwunden, Ersatzteile und Hilfe bei Softwarefehlern gab es nicht mehr. Die Rettung: Hacker »Steini« vom Chaos Computer Club.",
+      "summary": "Kritische Rohstoffe: Der Stoff, aus dem die Panzer und Raketen sind Wolfram ist ein sehr hartes und hitzebeständiges Metall und wird deshalb im Panzer- und Raketenbau benötigt. Weil aber 80 Prozent davon aus China kommen, wird der Rohstoff immer mehr zu einem Instrument der Geopolitik.",
       "tags": [],
       "regions": []
     },
@@ -34,19 +34,6 @@
       "language": "de",
       "summary": "Jahresrückblick 2026: Neue und mehr Testsieger bei der „Stromspeicher-Inspektion“ 2026: Fox ESS, SMA, SAX Power, Kostal und BYD überzeugen mit hoher Effizienz Zwölf Photovoltaik-Speicher mit fünf oder zehn Kilowatt gingen in den Vergleich, darunter einige neue Produkte, die alle die Effizienzklasse A erreichten. Die Bedeutung von effizienten Batteriespeichern unterstreicht eine neue Untersuchung, ",
       "tags": [],
-      "regions": []
-    },
-    {
-      "id": "b1defc0304a551acf5edf9df",
-      "title": "Mehr als 800.000 Elektroautos 2026 in Deutschland neu zugelassen",
-      "url": "https://www.pfalz-express.de/mehr-als-800-000-elektroautos-2026-in-deutschland-neu-zugelassen/",
-      "published_at": "2026-12-31T10:09:39Z",
-      "source_id": "pfalz-express",
-      "language": "de",
-      "summary": "Mehr als 800.000 Elektroautos 2026 in Deutschland neu zugelassen Berlin &#8211; Die Zahl der neu zugelassenen Elektroautos in Deutschland hat 2026 nach Angaben von Bundesverkehrsminister Steffen Bilger (CDU) einen Rekordwert erreicht. &#8222;Insgesamt wurden in Deutschland mehr als 800.000 reine Elektroautos neu zugelassen &#8211; so viele wie noch nie&#8220;, sagte der CDU-Politiker dem &#8222;Kö",
-      "tags": [
-        "politik"
-      ],
       "regions": []
     },
     {
@@ -82,17 +69,6 @@
       "tags": [
         "politik"
       ],
-      "regions": []
-    },
-    {
-      "id": "bf4085b4af7716769a306751",
-      "title": "Elektrische Türöffner: US-Behörde weitet Türgriff-Untersuchung auf 3,7 Millionen Teslas aus",
-      "url": "https://www.golem.de/news/elektrische-tueroeffner-us-behoerde-weitet-tuergriff-untersuchung-auf-3-7-millionen-teslas-aus-2612-216825.html",
-      "published_at": "2026-12-30T08:27:02Z",
-      "source_id": "golem-rss",
-      "language": "de",
-      "summary": "Elektrische Türöffner: US-Behörde weitet Türgriff-Untersuchung auf 3,7 Millionen Teslas aus Tesla könnte Probleme wegen seiner elektrischen Türöffner bekommen: Im Zweifel lassen sich die Türen von außen nur mit externem Strom öffnen. ( Tesla , Elektroauto )",
-      "tags": [],
       "regions": []
     }
   ]
